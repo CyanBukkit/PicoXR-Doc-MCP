@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.crawl4ai/
+.crawl4ai_home/
+.omc/
+build/
+*.log
+.env
+.venv/
+venv/

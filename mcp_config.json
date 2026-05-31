@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pico-xr-docs": {
+      "command": "C:\\Users\\SmallXY\\.workbuddy\\binaries\\python\\envs\\pico-mcp\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\SmallXY\\WorkBuddy\\2026-05-31-18-09-09\\pico-mcp-server\\server.py"
+      ],
+      "description": "Pico XR 开发文档知识库 - 提供 Unity/Unreal/Native/OpenXR SDK 文档搜索与查询"
+    }
+  }
+}

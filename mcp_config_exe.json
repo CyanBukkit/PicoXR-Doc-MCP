@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pico-xr-docs": {
+      "command": "G:\\Ai_Agent\\pico-mcp-server\\dist\\pico-xr-docs-mcp.exe",
+      "args": [],
+      "description": "Windows standalone Pico XR docs MCP server. Target machine does not need Python installed."
+    }
+  }
+}

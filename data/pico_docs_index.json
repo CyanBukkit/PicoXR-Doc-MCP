@@ -1,0 +1,1850 @@
+[
+  {
+    "id": "document_discover_faqs-for-project-swan-and-pico-os-6",
+    "url": "https://developer-cn.pico-interactive.com/document/discover/faqs-for-project-swan-and-pico-os-6",
+    "title": "Project Swan & PICO OS 6 常见问题",
+    "category": "设备介绍",
+    "summary": "Project Swan & PICO OS 6 常见问题\n\n\n本文解释 Project Swan & PICO OS 6 相关的常见问题。​\n\nProject Swan 设备​\n\n问：Project Swan 是一款一体机吗？规格是怎样的？ ​\n\n\n答：我们已经在开发者网站上公布了 Project Swan 部分硬件规格，包括： ​\n\n\n4K Micro-OLED 双眼显示 ​\n\n\n性能升级的 CPU 和 GPU ​\n\n\n12 毫秒混合现实（MR）感知到成像延迟​\n\n\n问：我何时可以购买或测试新的头显？ ​\n\n\n答：Project Swan 将在 2026年全球发布，目前可以报名全球先锋体验..."
+  },
+  {
+    "id": "document_distribute_app-distribution-overview",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/app-distribution-overview",
+    "title": "应用分发概览",
+    "category": "分发上架",
+    "summary": "应用分发概览\n\n\n本文介绍 PICO 应用的完整分发流程。​\n\n提示\n自 2025 年 4 月起，个人开发者也可以线上自助完成应用上架过程，也可以分发付费内容。​\n\n\n分发流程​\n\n请按照以下流程完成应用的创建、分发与发布。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272368%27%20height=%27959.810650887574%27/%3e)\n\n\n具体步骤说明如下：​\n\n序号​\n\n\n关键流程​\n\n\n重要说明​\n\n\n1..."
+  },
+  {
+    "id": "document_distribute_app-information-review",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/app-information-review",
+    "title": "应用信息审核标准",
+    "category": "分发上架",
+    "summary": "应用信息审核标准\n\n\n应用信息​\n\n您在上传审核应用（包括但不限于包体、IAP、DLC等）时需提供完善和满足下列要求的应用信息，包括但不限于应用名称、应用图标、应用介绍（包括一句话简介、新版本特性）、应用截图和视频、应用分类、语言、内容分级、开发者信息、隐私政策。同时应确保所提交的应用信息符合实际功能、用途，能够准确反映应用的核心体验。并请及时更新，以保持与新版本相应的最新状态。​\n\n目前中国大陆地区暂时不支持IAP、DLC功能。​\n\n应用名称​\n\n应用名称长度不得超过 15 个汉字字符或 30 个其他语言字符。​\n\n\n应用名称不得为广义归纳、普遍且不具辨识性的词汇或热门搜索词，避免误导用户。..."
+  },
+  {
+    "id": "document_distribute_content-review-for-mainland-china",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/content-review-for-mainland-china",
+    "title": "中国大陆应用内容准则",
+    "category": "分发上架",
+    "summary": "中国大陆应用内容准则\n\n\n如果您的应用计划在中国大陆地区上线，请您详细阅读本页内容。​\n\n如果您的应用计划在非中国大陆地区上线，请您详细阅读此文档。​\n\n如果您的应用在上架和运营过程中，违反其中的相关要求和规定，可能会面临应用下架、限期整改、帐号冻结等处罚。​\n\n提示\n若主管部门下发停止开发者或应用服务、下架或整改应用等要求时，则按相关部门条例执行。​\n\n\n以上处理措施适用于应用所显示或跳转到的任何内容，包括应用广告及用户生成的内容，以及开发者帐号名下公开显示或跳转到的任何内容，包括开发者名称及开发者网址。​\n\n\n中国大陆内容安全​\n\n中国大陆游戏内容安全​\n\n游戏中不能含有发布、传送、传播、..."
+  },
+  {
+    "id": "document_distribute_content-review-for-non-mainland-china",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/content-review-for-non-mainland-china",
+    "title": "非中国大陆应用内容准则",
+    "category": "分发上架",
+    "summary": "非中国大陆应用内容准则\n\n\n如果您的应用计划在非中国大陆地区上线，请您详细阅读本页内容。​\n\n如果您的应用计划在中国大陆地区上线，请您详细阅读此文档。​\n\n如果您的应用在上架和运营过程中，违反其中的相关要求和规定，可能会面临应用下架、限期整改、帐号冻结等处罚。​\n\n提示\n若主管部门下发停止开发者或应用服务、下架或整改应用等要求时，则按相关部门条例执行。​\n\n\n以上处理措施适用于应用所显示或跳转到的任何内容，包括应用广告及用户生成的内容，以及开发者帐号名下公开显示或跳转到的任何内容，包括开发者名称及开发者网址。​\n\n\n简介​\n\nPICO最重视安全性、多样性、包容性和真实性。我们鼓励开发者发挥创造..."
+  },
+  {
+    "id": "document_distribute_create-a-developer-account",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/create-a-developer-account",
+    "title": "注册开发者帐号",
+    "category": "分发上架",
+    "summary": "注册开发者帐号\n\n\n若需要在 PICO 开发者平台管理你的组织和应用，首先需要创建一个 PICO 开发者帐号。本文介绍如何注册开发者帐号，修改帐号密码和邮箱地址。​\n\n注册帐号​\n\n将应用发布到 PICO 商店前，你需要在 PICO 开发者平台创建免费的开发者帐号并登录具体步骤如下：​\n\n1.前往 PICO 开发者平台。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27900%27%20height=%27493.8628158844..."
+  },
+  {
+    "id": "document_distribute_create-an-app",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/create-an-app",
+    "title": "创建应用",
+    "category": "分发上架",
+    "summary": "创建应用\n\n\n本文档介绍如何在 PICO 开发者平台上创建一个应用。​\n\n前置条件​\n\n创建应用前，你需要确认：​\n\n已注册开发者账户。​\n\n\n已创建组织。​\n\n\n创建应用​\n\n创建组织后，你可以创建新的应用。具体步骤如下：​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.在左侧导航栏中，选择 我的应用。​\n\n\n你将进入 我的应用 页。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272520%27%20..."
+  },
+  {
+    "id": "document_distribute_create-organization",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/create-organization",
+    "title": "管理组织",
+    "category": "分发上架",
+    "summary": "管理组织\n\n\n本文介绍如何在 PICO 开发者平台中创建组织、编辑组织基础信息、转让组织、退出组织。​\n\n在 PICO 开发者平台中，组织是指在 PICO 商店发布应用的主体。组织名称将被默认作为发行商，显示在 PICO 商店中的应用详情页面。一个开发者帐号可创建多个组织。​\n\n重要提示​\n\n对于民办非企业单位（例如学校），创建组织时需将开发者类型设置为企业开发者，然后完成主体资质认证和对公验证。​\n\n前置条件​\n\n创建组织前，你需要确保已注册开发者帐号。​\n\n创建组织并完成资质认证（中国大陆地区）​\n\n若你的 PICO 开发者账号注册地区为中国大陆，参考以下步骤创建组织并完成资质认证。​\n\n..."
+  },
+  {
+    "id": "document_distribute_edit-app-information",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/edit-app-information",
+    "title": "创建应用信息版本",
+    "category": "分发上架",
+    "summary": "创建应用信息版本\n\n\n本文档介绍如何创建一个应用信息版本，并编辑正式应用或即将上线应用的信息。​\n\n前提条件​\n\n你已经创建了一个应用。详情参考创建应用。​\n\n创建应用信息版本​\n\n以下为创建一个应用信息版本的详细步骤，应用信息版本可被关联到正式应用的提交流程中。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.进入 我的应用，点击目标应用卡片，进入 概览 页面。​\n\n\n4.左侧导航栏处，选择 应用发布 > 应用信息，进入 应用信息 页面。​\n\n\n5.在 应用信息 页面，选择并点击应用发布渠道的标签。​\n\n\n![](data:image/svg+xml,%3csv..."
+  },
+  {
+    "id": "document_distribute_formal-app",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/formal-app",
+    "title": "发布正式应用",
+    "category": "分发上架",
+    "summary": "发布正式应用\n\n\n上传应用版本至分发渠道并编辑应用信息后，你可以填写应用提交信息，将应用提交审核，最终发布应用。本文档介绍如何首次发布正式应用。​\n\n基本概念​\n\n发布应用前，你需要了解即将上线应用和正式应用的概念，以选择合适的应用类型。​\n\n即将上线应用：应用在 PICO 商店还未正式上线，但是确定会在未来某个时间（段）上线。即将上线应用无需构建版本，当审核通过并上线后，用户可在 PICO 商店预约该应用，并在正式应用上架后得到通知，但无法购买和下载。其作用是，你可以在应用上线前进行公开宣传和传播，提前锁定目标用户，为正式应用的上线预热。​\n\n正式应用：在 PICO 商店正式上线的应用。如果..."
+  },
+  {
+    "id": "document_distribute_manage-member",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/manage-member",
+    "title": "管理组织成员",
+    "category": "分发上架",
+    "summary": "管理组织成员\n\n\n组织中的成员有不同的角色，对应不同的管理权限。PICO 开发者平台支持 5 类角色：组织所有者、组织管理员、应用管理员、财务管理员、数据管理员。角色的具体操作权限请参考本文末尾 “角色权限” 部分。本文介绍如何在 PICO 开发者平台中管理组织内的成员，包括邀请成员、编辑成员信息、移除成员。​\n\n邀请成员​\n\n组织所有者和组织管理员可以邀请其他 PICO 开发者成为组织的新成员。​\n\n邀请其他开发者时，有如下限制：​\n\n若组织所有者的帐号为中国大陆区，则只能邀请中国大陆区帐号（中国大陆区手机号）加入组织；​\n\n\n若组织所有者为非中国大陆区帐号（邮箱帐号），则只可以邀请非中国大..."
+  },
+  {
+    "id": "document_distribute_upload-a-build",
+    "url": "https://developer-cn.pico-interactive.com/document/distribute/upload-a-build",
+    "title": "上传版本（普通 XR 应用）",
+    "category": "分发上架",
+    "summary": "上传版本（普通 XR 应用）\n\n\n发布应用前，你需要在 PICO 开发者平台中将你的应用版本上传至目标分发渠道。​\n\n重要提示​\n\n对于同一款应用，你需要保证：​\n\n若非首次上传，需确保每次上传的版本号（Bundle Version Code）高于该应用当前在所有渠道的已存在版本号。​\n\n\n每次上传的包的包名（Package Name）相同。包名为打包发布时填写的包名，非文件名。​\n\n\n每次上传包的签名一致。​\n\n\n操作步骤​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.进入 我的应用，点击目标应用卡片。​\n\n\n4.左侧导航栏处，点击 应用发布 > 分发渠道，进..."
+  },
+  {
+    "id": "document_safe-info",
+    "url": "https://developer-cn.pico-interactive.com/document/safe-info",
+    "title": "网络安全信息披露",
+    "category": "安全信息",
+    "summary": "网络安全信息披露\n\n\nReport Vulnerabilities​\n\nWe welcome potential vulnerability reports from all security researchers to improve the security of our products and services. The following methods are provided for vulnerabilities report:​\n\n Mailbox      ​\n\n security@picoxr.com​\n\n​\n\n\n![](data:image/svg+xml,%3csv..."
+  },
+  {
+    "id": "document_ue4_pdc-tool",
+    "url": "https://developer-cn.pico-interactive.com/document/ue4/pdc-tool",
+    "title": "PICO 开发者中心概览",
+    "category": "其他",
+    "summary": "PICO 开发者中心概览\n\n\n提示\n若你使用的是 PICO Unity Integration SDK，请阅读此文档。​\n\n\nPICO 开发者中心（PICO Developer Center，下文简称 PDC 工具）是集成 ADB 指令调试工具、实时预览工具等核心工具的开发者服务平台。你可以通过 PDC 工具快速管理、开发、调试你的应用。​\n\n环境要求​\n\n操作系统：Windows 10 20H2 及以上、macOS Intel、macOS Apple Silicon​\n\n\nCPU：Intel Core i5-4590 / AMD Fx8350 及以上​\n\n\nRAM：8GB 及以上​\n\n\n显卡..."
+  },
+  {
+    "id": "document_ue4_set-up-development-environment",
+    "url": "https://developer-cn.pico-interactive.com/document/ue4/set-up-development-environment",
+    "title": "准备开发环境",
+    "category": "其他",
+    "summary": "准备开发环境\n\n\nPICO Unreal Integration SDK 支持基于虚幻引擎开发运行在 PICO 设备上的 XR 应用。本文档介绍置开发环境的具体步骤。​\n\n准备软硬件​\n\n你需要按照开发 PICO 应用的硬件和软件规格要求准备开发环境。​\n\n准备安卓开发环境​\n\nPICO VR 一体机基于安卓系统，你需要将项目打包成 APK 文件，再安装到一体机中进行测试。为了确保你能在虚幻引擎中成功打包 APK 文件，请参考 UE 官方文档 Android 开发要求和设置 Android SDK 和 NDK 配置。以下为示例步骤。​\n\n安装 Android Studio ​\n\n根据 UE 官..."
+  },
+  {
+    "id": "document_unity-avatar_body-tracking",
+    "url": "https://developer-cn.pico-interactive.com/document/unity-avatar/body-tracking",
+    "title": "全身动捕",
+    "category": "Unity SDK",
+    "summary": "全身动捕\n\n\n全身动捕功能利用动作捕捉技术，通过收集用户的身体位置和动作信息，实现 Avatar 的全身运动。该功能使用户能够在场景中进行奔跑、踢腿、踩踏等动作，从而丰富用户的动作体验。​\n\n要使用全身动捕功能，需要搭配 PICO 体感追踪器一同使用。PICO 体感追踪器是一款运动追踪配件，能够实时获取用户的身体位置和动作信息。​\n\n本文以 BodyTrackingSample 为例，说明全身动捕功能的用法。​\n\n技术原理​\n\n通过来自头戴、左右手柄、以及佩戴在左右腿部的 PICO 体感追踪器的输入，人体追踪算法可以计算出全身 24 根基础骨骼的位置和姿态信息，从而驱动 Avatar 做出相应..."
+  },
+  {
+    "id": "document_unity-swan_live-preview-tool",
+    "url": "https://developer-cn.pico-interactive.com/document/unity-swan/live-preview-tool",
+    "title": "实时预览工具：Live Preview",
+    "category": "Unity SDK",
+    "summary": "实时预览工具：Live Preview\n\n\nLive Preview 是一个实时预览和调试工具，可以在 PICO XR 模式下使用。​\n\n支持预览的内容​\n\n手柄​\n\n\n手势​\n\n\n空间锚点​\n\n\n空间网格​\n\n\n场景标定​\n\n\n使用限制​\n\n仅适用于 Windows 操作系统。​\n\n准备工作​\n\n安装 PICO 开发者中心。​\n\n操作步骤​\n\n1.安装并启动 PICO 开发者中心。​\n\n\n2.使用数据线连接 HMD 和电脑。​\n\n\n3.在 Unity 编辑器内，前往 Edit > Project Settings > XR Plug-in Management > Settings for ..."
+  },
+  {
+    "id": "document_unity_242767",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/242767",
+    "title": "骁龙分析器",
+    "category": "Unity SDK",
+    "summary": "骁龙分析器\n\n\n骁龙分析器（Snapdragon Profiler）是一款可在 Windows、Mac 和 Linux 平台上运行的分析软件。它通过 USB 连接由骁龙处理器供电的安卓设备。你可以通过它来分析 CPU、GPU、DSP、内存、功耗、散热和网络数据，从而发现并修复性能瓶颈。主要功能和优势如下：​\n\n实时预览系统资源使用情况​\n\n\n通过 Trace Capture 模式将内核与系统事件可视化，协助开发者进行事件分析​\n\n\n通过 Snapshot Capture*** 模式来协助开发者捕捉和调试渲染帧​\n\n\n提供以下 GPU 接口：OpenGL ES 3.1、OpenCL 2.1 以及..."
+  },
+  {
+    "id": "document_unity_accounts-and-friends",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/accounts-and-friends",
+    "title": "帐号&好友",
+    "category": "Unity SDK",
+    "summary": "帐号&好友\n\n\n“帐号&好友” 服务为开发者提供了用户验证、好友关系管理等功能，包括获取指定帐号信息、获取当前登录用户的好友列表、发送好友申请等。 ​\n\n基本概念 ​\n\n概念​\n\n\n说明​\n\n\nPICO 帐号​\n\n\n可在 PICO 官网、PICO VR 一体机、PICO VR 助手中登录的帐号。​\n\n\nopenID​\n\n\n基于 PICO 帐号授权生成的用户唯一标识。每位用户在不同应用中的 openID 是唯一且固定的。​\n\n\nAccess Token​\n\n\n基于 PICO 帐号和 APP ID 生成的 Token。验证成功的 Token 可以访问 PICO 平台服务。​\n\n\nID Token​..."
+  },
+  {
+    "id": "document_unity_achievements",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/achievements",
+    "title": "概览",
+    "category": "Unity SDK",
+    "summary": "概览\n\n\n成就可以帮助你在应用中建立一个正反馈机制。你可以为应用创建一系列成就和奖品，例如奖杯和徽章。玩家在应用内取得阶段性成果后，例如：完成新手教程、达到 X 级、完成隐藏任务，系统可以向玩家发放对应的奖品。对于高级别的成就，需要与游戏内容紧密结合，同时配合宝石、装备、道具等奖励，可以进一步提升游戏的趣味性和玩家的积极性。​\n\n相关文档如下：​\n\n功能设计：了解 “成就” 服务的功能设计。​\n\n\n平台接入：完成平台服务通用配置，并为应用创建成就。​\n\n\n场景教学 & 代码示例：了解 “成就” 服务的使用场景，查看场景化代码示例，为实际开发提供参考。​\n\n\n接口列表：总览 “成就” 服务提供的..."
+  },
+  {
+    "id": "document_unity_achievements-api-list",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/achievements-api-list",
+    "title": "接口列表",
+    "category": "Unity SDK",
+    "summary": "接口列表\n\n\n本文罗列 “成就” 服务涉及的主要接口，包括客户端接口和服务端接口，并提供接口功能说明。​\n\n客户端接口​\n\n以下为 AchievementsService 类中封装的函数。若想了解入参和返回值等详细说明，可阅读 API 参考。​\n\n函数​\n\n\n说明​\n\n\nAchievementsService.GetDefinitionsByName​\n\n\n获取指定成就的基础信息，包括成就类型、成就描述、是否解锁等。​\n\n\nAchievementsService.GetAllDefinitions​\n\n\n获取所有成就的基础信息。​\n\n\nAchievementsService.GetProgre..."
+  },
+  {
+    "id": "document_unity_achievements-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/achievements-demo",
+    "title": "Demo",
+    "category": "Unity SDK",
+    "summary": "Demo\n\n\n你可以在 PICO Github 上获取 “GameAPITest” Demo。Demo 包含成就服务的全部接口，可用来进行接口调试。Demo 拥有图形化界面（如下图所示），相关部分位于 DebugPanel 文件夹中。此外，Log 文件夹中包含用于输出日志的脚本文件。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27317.94871794871796%27/%3e)\n\n\n按以下步..."
+  },
+  {
+    "id": "document_unity_achievements-platform-service-setups",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/achievements-platform-service-setups",
+    "title": "实现流程",
+    "category": "Unity SDK",
+    "summary": "实现流程\n\n\n本文档介绍如何为你的应用接入成就服务。​\n\n重要提示​\n\n目前暂不支持在 Unity 编辑器中测试成就服务。​\n\n前提条件​\n\n已在项目中导入 PICO Unity Integration SDK 并完成项目配置。若未完成，参考以下文档完成该任务：​\n\n导入 SDK​\n\n\n完成项目配置​\n\n\n接入流程​\n\n第一步：创建成就​\n\n在 PICO 开发者平台上为应用创建一个或多个成就。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在 我的应用 页面上，点击目标应用卡片，进入其 概览 页。​\n\n\n3.在左侧导航栏中，点击 平台服务。​\n\n\n你将前往 PPS 开发平台。​\n\n\n4.在左..."
+  },
+  {
+    "id": "document_unity_achievements-service-design",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/achievements-service-design",
+    "title": "功能设计",
+    "category": "Unity SDK",
+    "summary": "功能设计\n\n\n成就可以帮助你在应用中建立一个正反馈机制。你可以为应用创建一系列成就和奖品，例如奖杯和徽章。玩家在应用内取得阶段性成果后，系统可以向玩家发放对应的奖品。本文为 “成就” 服务的功能设计说明文档，包括成就类型说明、成就数据结构说明、隐藏成就说明等。​\n\n成就类型​\n\n你可以为应用创建简单、计数和完成率类成就。​\n\n类型​\n\n\n说明​\n\n\n简单​\n\n\n简单成就。以单个事件的完成度为解锁标准，完成该事件则可解锁对应的成就。例如，完成新手教程或达到特定等级后，即可解锁一个简单成就。​\n\n\n计数​\n\n\n计数类成就。当计数器达到目标定义值时，则可解锁对应成就。例如，总杀敌人数达到 100 后..."
+  },
+  {
+    "id": "document_unity_achievements-use-cases-and-code-samples",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/achievements-use-cases-and-code-samples",
+    "title": "场景教学 & 代码示例",
+    "category": "Unity SDK",
+    "summary": "场景教学 & 代码示例\n\n\n本文介绍 “成就服务” 在不同场景下的应用并提供相应的代码示例。​\n\n示例成就​\n\n以下示例中，你预先在 PICO 开发者平台上创建了一个计数类成就，名为“COLLECT_SEVEN_RINGS”（收集 7 枚戒指）。当玩家成功收集 7 枚戒指之后，则解锁成就。否则，游戏持续进行，系统将持续统计并更新玩家的戒指收集情况。代码示例如下：​\n\nC#\n\n\n复制\n\nusing UnityEngine;​\n\n\nusing System.Collections;​\n\n\nusing Pico.Platform;​\n\n\nusing Pico.Platform.Models;​\n\n\n..."
+  },
+  {
+    "id": "document_unity_application-spacewarp",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/application-spacewarp",
+    "title": "应用空间扭曲",
+    "category": "Unity SDK",
+    "summary": "应用空间扭曲\n\n\n应用空间扭曲 (Application SpaceWarp，AppSW) 是一项能够显著降低渲染延迟、提高性能的功能，可以为 PICO 应用提供额外算力。​\n\n技术原理​\n\n通过使用 AppSW 功能，PICO 应用能以实际屏幕刷新率的一半刷新率来渲染画面，而不会影响显示质量。例如，你的应用可以以 36 FPS 的帧率进行渲染，但仍可以达到 72 FPS 的显示效果。要使用此技术，应用需要在渲染 Eye Buffer（眼部缓冲区）的基础上额外提供 Motion Vector Buffer（运动矢量缓冲区）和 Depth Buffer（深度缓冲区），用于合成新帧。​\n\n\n![]..."
+  },
+  {
+    "id": "document_unity_body-tracking",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/body-tracking",
+    "title": "全身动捕",
+    "category": "Unity SDK",
+    "summary": "全身动捕\n\n\n全身动捕是一种动作捕捉技术，用于收集用户的身体位置和动作信息，并将其转换为可再现的姿态数据。全身动捕技术能够支持用户在 XR 场景中进行跑、踢、踩、躺、扭腰等动作，丰富用户的动作体验。​\n\nPICO 的全身动捕功能需要结合 PICO 体感追踪器进行使用。PICO 体感追踪器可以获取用户身体位置和动作信息。全身动捕相关的接口会将这些信息转换为多个人体节点的姿态数据，作为应用的输入。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width..."
+  },
+  {
+    "id": "document_unity_build-and-run-the-scene",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/build-and-run-the-scene",
+    "title": "6. 打包并运行场景",
+    "category": "Unity SDK",
+    "summary": "6. 打包并运行场景\n\n\n预计阅读和完成时间：3 分钟（不包括编译时间）​\n\n\n场景创建完毕后，让我们将其打包为可在 PICO 设备上运行的应用（即 .apk 文件）。​\n\n第一步：切换开发平台​\n\nPICO XR 应用的目标编译平台是 Android 平台。​\n\n1.从上方菜单栏处，选择 File > Build Settings。​\n\n\n2.在 Build Settings 窗口中，从 Platform 列表处选择 Android。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20ver..."
+  },
+  {
+    "id": "document_unity_challenge-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/challenge-demo",
+    "title": "挑战示例",
+    "category": "Unity SDK",
+    "summary": "挑战示例\n\n\n你可以在 PICO GitHub 上获取 Chanllenges Demo，然后在 Unity 编辑器中打开 Demo，调试 “挑战” 服务接口。Demo 说明如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27315.3846153846154%27/%3e)\n\n\n编号​\n\n\n说明​\n\n\n1​\n\n\n用于定义 pageIndex 和 pageSize 参数。在此处可输入想查询的挑..."
+  },
+  {
+    "id": "document_unity_challenges",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/challenges",
+    "title": "挑战",
+    "category": "Unity SDK",
+    "summary": "挑战\n\n\n挑战（Challenge）可在玩家间创造趣味性竞争，增强玩家之间的互动。开发者和玩家都可以为应用创建挑战，配置挑战信息（包括名称、可见性、开始和结束时间），然后邀请好友参与挑战，玩家也可以参与平台所创建的官方挑战。挑战为异步进行，即参与者无需同时上线进行挑战。​\n\n功能说明​\n\n获取挑战信息​\n\n创建挑战时，可配置挑战的可见性。若挑战为公开可见，创建后将在应用中进行展示。用户可浏览挑战列表和具体的挑战信息。相关接口如下：​\n\n主动加入/离开挑战​\n\n创建挑战后，用户可浏览挑战，并选择感兴趣的挑战加入。若不想继续某一挑战，可退出。​\n\n邀请好友加入挑战​\n\n用户可邀请好友加入挑战，包括..."
+  },
+  {
+    "id": "document_unity_cloud-storage",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/cloud-storage",
+    "title": "云存档",
+    "category": "Unity SDK",
+    "summary": "云存档\n\n\n云存档服务可用来备份和恢复用户设备上的应用数据，例如用户在应用内的身份、自定义设置、偏好设置、游戏进度等。你可以在 PICO 开发者平台为应用开启/关闭云存档服务。​\n\n环境要求​\n\nSDK 版本：2.0.5 及以上​\n\n\nPICO 设备型号：PICO Neo3 和 PICO 4 系列​\n\n\nPICO 设备系统版本：​\n\n\n中国大陆用户​\n\n\n非中国大陆用户​\n\n\n4.7.4 及以上。​\n\n\n4.7.1.7 及以上。​\n\n\n重要提示​\n\n“云存档” 功能仅用于简单文件的备份和恢复，并不涉及数据检索逻辑。​\n\n\n仅当用户使用新设备、重置设备或重装应用后，才可以恢复备份数据。​\n\n\n云..."
+  },
+  {
+    "id": "document_unity_command-line-utility",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/command-line-utility",
+    "title": "CLI 命令行工具",
+    "category": "Unity SDK",
+    "summary": "CLI 命令行工具\n\n\nPICO CLI 命令行工具（PICO Command Line Utility）是面向开发者的一款命令行工具，以帮助 PICO 开发者更轻松地管理 PICO 开发者平台的文件。使用 CLI 工具，你可以：​\n\n上传 APK、OBB文件、资源文件​\n\n\n管理 DLC 文件​\n\n\n下载 APK 文件​\n\n\n跨渠道复制 Build​\n\n\n更新历史​\n\n日期\n\n\n版本\n\n\n说明\n\n\n2023-06-21​\n\n\n1.0.3​\n\n\n上调上传 Build 时支持添加的资源文件数量至 1000。​\n\n\n2023-02-16​\n\n\n1.0.2​\n\n\n支持为单个 Add-on 上传多个 ..."
+  },
+  {
+    "id": "document_unity_complete-project-settings",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/complete-project-settings",
+    "title": "4. 完成项目配置",
+    "category": "Unity SDK",
+    "summary": "4. 完成项目配置\n\n\n预计阅读和完成时间：8 分钟​\n\n\n本文介绍如何完成必要的项目配置，以保证你的应用能成功接入 XR 和 OpenXR 能力，完成构建并在 PICO 设备上正常运行。​\n\nSDK 导入完成后，Unity 会弹出 PICO Integration SDK 窗口。你可以点击 Apply All 完成项目配置。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272160%27%20height=%271380.98360..."
+  },
+  {
+    "id": "document_unity_content-protection",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/content-protection",
+    "title": "内容保护",
+    "category": "Unity SDK",
+    "summary": "内容保护\n\n\n开启内容保护后，若用户在应用内截屏、录屏或投屏，相关画面将呈现为黑色。​\n\n开启步骤​\n\n1.在 Unity 编辑器中打开已有场景或新建一个场景。​\n\n\n2.为场景添加 XR Origin。若场景中已存在 XR Origin，则跳过此步骤。若未升级 XR Interaction Toolkit 至最新版本，则对象名称为 XR Rig。XR Interaction Toolkit 升级步骤可参考《快速开始》指南。​\n\n\n3.选中 XR Origin，然后为其添加 PXR_Manager 脚本。​\n\n\n4.勾选 Use Content Protect。​\n\n\n![](data:ima..."
+  },
+  {
+    "id": "document_unity_create-a-developer-account",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-a-developer-account",
+    "title": "注册开发者帐号",
+    "category": "Unity SDK",
+    "summary": "注册开发者帐号\n\n\n若需要在 PICO 开发者平台管理你的组织和应用，首先需要创建一个 PICO 开发者帐号。本文介绍如何注册开发者帐号，修改帐号密码和邮箱地址。​\n\n注册帐号​\n\n将应用发布到 PICO 商店前，你需要在 PICO 开发者平台创建免费的开发者帐号并登录具体步骤如下：​\n\n1.前往 PICO 开发者平台。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27900%27%20height=%27493.8628158844..."
+  },
+  {
+    "id": "document_unity_create-a-developer-account-organization-and-app",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-a-developer-account-organization-and-app",
+    "title": "1. 创建开发者帐号、组织和应用",
+    "category": "Unity SDK",
+    "summary": "1. 创建开发者帐号、组织和应用\n\n\n预计阅读和完成时间：6 分钟（不包括组织资质认证部分）​\n\n\n本文介绍如何在 PICO 开发者平台上注册开发者帐号、创建组织、创建应用。​\n\n第一步：注册 PICO 开发者帐号​\n\n你需要注册一个 PICO 开发者帐号，以便在 PICO 开发者平台管理应用。对于中国大陆地区，目前仅支持通过手机号进行注册。​\n\n1.前往 PICO 开发者平台。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27524..."
+  },
+  {
+    "id": "document_unity_create-an-app",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-an-app",
+    "title": "创建应用",
+    "category": "Unity SDK",
+    "summary": "创建应用\n\n\n本文档介绍如何在 PICO 开发者平台上创建一个应用。​\n\n前置条件​\n\n创建应用前，你需要确认：​\n\n已注册开发者账户。​\n\n\n已创建组织。​\n\n\n创建应用​\n\n创建组织后，你可以创建新的应用。具体步骤如下：​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.在左侧导航栏中，选择 我的应用。​\n\n\n你将进入 我的应用 页。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272520%27%20..."
+  },
+  {
+    "id": "document_unity_create-an-xr-scene",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-an-xr-scene",
+    "title": "5. 创建一个 XR 场景",
+    "category": "Unity SDK",
+    "summary": "5. 创建一个 XR 场景\n\n\n预计阅读和完成时间：15 分钟​\n\n\n本文档介绍如何创建一个包含 XR 摄像机、地面、手柄和射线的基础 XR 场景（下图所示）。此外，文档也会介绍用户权限校验和场景预览相关内容。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271920%27/%3e)\n\n\n第一步：导入 XR Interaction Toolkit 提供的示例文件​\n\n搭建基础 XR 场景需要用到..."
+  },
+  {
+    "id": "document_unity_create-and-debug-adb-commands",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-and-debug-adb-commands",
+    "title": "创建和调试 adb 命令",
+    "category": "Unity SDK",
+    "summary": "创建和调试 adb 命令\n\n\n你可以使用 PDC 工具来调试系统默认命令或创建并调试自定义命令。​\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n调试系统默认命令​\n\nPDC 工具提供以下默认 adb 命令：​\n\n功能​\n\n\n命令​\n\n\n开启/关闭 Wi-Fi​\n\n\n开启：adb shell svc wifi enable​\n\n关闭：adb shell svc wifi disable​\n\n\n开启/关闭静音​\n\n\n开启：adb shell media volume --..."
+  },
+  {
+    "id": "document_unity_create-interactive-ui",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-interactive-ui",
+    "title": "实现手柄射线和画布间的交互",
+    "category": "Unity SDK",
+    "summary": "实现手柄射线和画布间的交互\n\n\nPICO 应用中的所有 UI 元素须添加至画布（Canvas）上进行展示。此文档介绍如何在场景内创建一个画布，并实现手柄射线和画布之间的交互。​\n\n操作步骤​\n\n创建交互性 UI 的步骤如下：​\n\n1.在 Unity 编辑器中打开项目。​\n\n\n2.在 Hierarchy 窗口中，点击 + > XR > UI Canvas。​\n\n\n场景中新增 Canvas 对象。​\n\n\n3.选中 Canvas。​\n\n\nInspector 窗口中显示配置 Canvas 对象挂载的脚本和组件。​\n\n\n4.在 Canvas 面板处，将 Render Mode 设置为 World Spa..."
+  },
+  {
+    "id": "document_unity_create-organization",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/create-organization",
+    "title": "管理组织",
+    "category": "Unity SDK",
+    "summary": "管理组织\n\n\n本文介绍如何在 PICO 开发者平台中创建组织、编辑组织基础信息、转让组织、退出组织。​\n\n在 PICO 开发者平台中，组织是指在 PICO 商店发布应用的主体。组织名称将被默认作为发行商，显示在 PICO 商店中的应用详情页面。一个开发者帐号可创建多个组织。​\n\n重要提示​\n\n对于民办非企业单位（例如学校），创建组织时需将开发者类型设置为企业开发者，然后完成主体资质认证和对公验证。​\n\n前置条件​\n\n创建组织前，你需要确保已注册开发者帐号。​\n\n创建组织并完成资质认证（中国大陆地区）​\n\n若你的 PICO 开发者账号注册地区为中国大陆，参考以下步骤创建组织并完成资质认证。​\n\n..."
+  },
+  {
+    "id": "document_unity_dlc-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/dlc-demo",
+    "title": "可下载内容（DLC）示例",
+    "category": "Unity SDK",
+    "summary": "可下载内容（DLC）示例\n\n\n你可以在 PICO GitHub 上获取 DLC Demo。该 Demo 展示了 DLC 服务的基本用法，界面如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27362.8205128205129%27/%3e)\n\n\n前置条件​\n\n设备的 ROM 版本为 4.8.0 或以上。​\n\n\n初始化平台服务。​\n\n\n操作步骤​\n\n顶部操作栏使用说明如下：​\n\nUI​\n\n\n说..."
+  },
+  {
+    "id": "document_unity_download-developer-tools",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/download-developer-tools",
+    "title": "下载开发资源",
+    "category": "Unity SDK",
+    "summary": "下载开发资源\n\n\n你可以在 PICO 开发者中心的 下载中心 模块获取开发资源，包括开发者工具、SDK 和示例。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27837%27%20height=%27445%27/%3e)\n\n\n开发者工具​\n\n工具概览​\n\n名称​\n\n\n说明​\n\n\nRenderDoc for PICO​\n\n\nRenderDoc for PICO 是一款图像分析和调试工具，可以帮助你调试应用中目标帧、追踪渲染阶段、分析绘..."
+  },
+  {
+    "id": "document_unity_download-streaming-service",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/download-streaming-service",
+    "title": "安装串流服务",
+    "category": "Unity SDK",
+    "summary": "安装串流服务\n\n\n通过串流服务，你可以监控 PICO 设备的性能数据。若你使用的是 Windows 操作系统，还可以搭配 PICO Unity Live Preview Plugin 来实时预览 Unity 项目。​\n\n安装串流服务的步骤如下：​\n\n1.使用 USB 数据线连接 PC 和 PICO 设备。​\n\n\n2.打开 PDC 工具。​\n\n\n3.从左侧导航栏中，选择 下载中心。​\n\n\n4.在 工具包 页面，根据设备型号选择对应版本的串流服务：​\n\n\nProject Swan 设备：选择 串流服务 for Swan。​\n\n\n其他设备型号：选择 串流服务。​\n\n\n![](data:image/s..."
+  },
+  {
+    "id": "document_unity_downloadable-content",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/downloadable-content",
+    "title": "可下载内容（DLC）",
+    "category": "Unity SDK",
+    "summary": "可下载内容（DLC）\n\n\nDLC 是一种特殊的商品属性，表示可下载的内容/文件，如游戏的后续拓展包，可为你带来新的收益途径。DLC 与 Add-on 商品关联，每个 DLC 都拥有独立的 SKU 作为其唯一标识。​\n\nDLC 提供了一种更加灵活轻量的应用更新方式。应用上线后，若需要对应用内容进行更新，你只需将关卡、皮肤等新资源以 DLC 的形式与 Add-on 商品关联，无需发布新版本。通过这种形式，用户不需要升级或重装应用就能够购买、下载和体验最新游戏资源。​\n\n基本概念​\n\n名称\n\n\n说明\n\n\nAdd-ons\n\n\n应用的附加商品，可以在应用内和 PICO 商店出售。\n\n\nIn-App Pu..."
+  },
+  {
+    "id": "document_unity_enable-interactions-between-hands-and-3d-objects-using-xr-interaction-toolkit",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/enable-interactions-between-hands-and-3d-objects-using-xr-interaction-toolkit",
+    "title": "使用 XR Interaction Toolkit 实现手和 3D 物体交互",
+    "category": "Unity SDK",
+    "summary": "使用 XR Interaction Toolkit 实现手和 3D 物体交互\n\n\nXR Interaction Toolkit 插件提供了手势交互的示例工程（Hands Interaction Demo）。本文介绍如何在你的 Unity 项目中适配该示例工程提供的交互方式，从而实现手和 3D 物体之间的交互。​\n\n效果展示​\n\n用手抓取物体，调整物体位置和大小等。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    ..."
+  },
+  {
+    "id": "document_unity_formal-app",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/formal-app",
+    "title": "发布正式应用",
+    "category": "Unity SDK",
+    "summary": "发布正式应用\n\n\n上传应用版本至分发渠道并编辑应用信息后，你可以填写应用提交信息，将应用提交审核，最终发布应用。本文档介绍如何首次发布正式应用。​\n\n基本概念​\n\n发布应用前，你需要了解即将上线应用和正式应用的概念，以选择合适的应用类型。​\n\n即将上线应用：应用在 PICO 商店还未正式上线，但是确定会在未来某个时间（段）上线。即将上线应用无需构建版本，当审核通过并上线后，用户可在 PICO 商店预约该应用，并在正式应用上架后得到通知，但无法购买和下载。其作用是，你可以在应用上线前进行公开宣传和传播，提前锁定目标用户，为正式应用的上线预热。​\n\n正式应用：在 PICO 商店正式上线的应用。如果..."
+  },
+  {
+    "id": "document_unity_hand-tracking",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/hand-tracking",
+    "title": "接入手势追踪",
+    "category": "Unity SDK",
+    "summary": "接入手势追踪\n\n\n手势追踪功能将用户的手部动作作为 PICO 设备的输入。开启后，PICO 系统会实时跟踪用户手部 26 个关节点的位置。将手部作为应用的主要输入源时，不同的手部姿态会触发不同的事件，例如：当大拇指指尖与食指指尖捏合时，会启用射线指针（即 Ray Pointer，作用等同于手柄射线）。用户可使用射线指针进行点击、选中、拖放等操作。你可以使用手势生成器为应用创建不同的手势，例如：戳、捏、握等，并为手势配置不同的事件，丰富交互体验。​\n\n环境要求​\n\nPICO 设备型号：PICO Neo3 系列、PICO 4 系列 和 PICO 4 Ultra 系列（手部模型自适应功能仅支持 PI..."
+  },
+  {
+    "id": "document_unity_hardware-and-software-requirements",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/hardware-and-software-requirements",
+    "title": "硬件和软件要求",
+    "category": "Unity SDK",
+    "summary": "硬件和软件要求\n\n\n本文档介绍 PICO 应用开发的硬件和软件要求。​\n\nPICO 设备​\n\n型号​\n\n使用 PICO Neo3 系列、PICO 4 系列和 PICO 4 Ultra 系列设备。下表为 SDK 各功能的设备型号要求。√ 表示支持该设备型号，ⅹ 表示不支持。​\n\nSDK 功能​\n\n\n​\n\n\nPICO Neo3 系列​\n\n\n​\n\n\n​\n\n\nPICO 4 系列​\n\n\n​\n\n\n​\n\n\nPICO 4 Ultra​\n\n\n​\n\n\n​\n\n\nPICO Neo3​\n\n\nPICO Neo3 Pro​\n\n\nPICO Neo3 Pro Eye​\n\n\nPICO 4​\n\n\nPICO 4 Pro​\n\n\nPIC..."
+  },
+  {
+    "id": "document_unity_iap-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/iap-demo",
+    "title": "应用内购（IAP）示例",
+    "category": "Unity SDK",
+    "summary": "应用内购（IAP）示例\n\n\n你可以在 PICO Github 上获取 IAP Demo。Demo 集成了应用内购服务的所有接口，并展示了接口的基本实现原理。你可以使用 Demo 来调试 IAP 服务。Demo 的 UI 界面如下图所示：​\n\n左侧面板展示可购买的商品列表​\n\n\n右侧面板展示已购买的商品列表​\n\n\n底部面板展示接口调用日志​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27542%27%20height=%27542%27..."
+  },
+  {
+    "id": "document_unity_import-the-sdk",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/import-the-sdk",
+    "title": "3. 导入 SDK",
+    "category": "Unity SDK",
+    "summary": "3. 导入 SDK\n\n\n预计阅读和完成时间：4 分钟​\n\n\nPICO Unity Integration SDK 是 PICO 官方基于 Unity XR 提供的开发工具，其中包含开发 PICO XR 应用所需的功能、组件、插件和脚本。本文档介绍如何在 Unity Hub 中创建项目，然后在项目中导入 SDK。​\n\n第一步：创建项目​\n\n导入 SDK 前，需要在 Unity Hub 中创建项目。步骤如下：​\n\n1.在 Unity Hub 主页，点击 Projects > New Project。​\n\n\n你将进入创建项目页。​\n\n\n2.选择一个 Unity 提供的模板。在这个入门教程中，选择 3..."
+  },
+  {
+    "id": "document_unity_in-app-purchase",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/in-app-purchase",
+    "title": "应用内购（IAP）",
+    "category": "Unity SDK",
+    "summary": "应用内购（IAP）\n\n\n提示\n对于中国大陆地区，若应用类型为“游戏”且未取得版号，则无法在应用中使用 IAP 服务。非中国大陆地区可正常使用。​\n\n\n你可以在应用内提供皮肤、道具、金币/钻石等付费商品，丰富用户的应用体验，拓宽盈利渠道。PICO Unity Integration SDK 提供应用内购（In-App Purchase，IAP）服务，允许用户在不返回 PICO 应用商店的情况下，直接在应用内购买付费商品。服务封装了支付宝、银行卡、Paypal 等支付系统，为你带来支持多种支付方式的一站式解决方案。​\n\n基本概念​\n\n名称\n\n\n说明\n\n\nAdd-on\n\n\n应用的附加商品，可以在应用..."
+  },
+  {
+    "id": "document_unity_initialization",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/initialization",
+    "title": "初始化",
+    "category": "Unity SDK",
+    "summary": "初始化\n\n\n你可以通过同步初始化和异步初始化两种方式来初始化平台服务。无论采用哪种方式，都需确保在初始化成功后再调用其他平台服务接口。 ​\n\n初始化平台服务​\n\n同步初始化 ​\n\n调用 CoreService.Initialize() 同步初始化平台服务。若同步初始化失败，则会抛出异常，需要在 catch 部分进行错误处理。 ​\n\n提示​\n\n同步初始化过程中涉及到网络请求，使用该方式可能会导致应用启动时短暂卡顿。​\n\n\nC#\n\n\n复制\n\ntry​\n\n\n{​\n\n\n    CoreService.Initialize();​\n\n\n    UserService.GetLoggedInUser()...."
+  },
+  {
+    "id": "document_unity_input-mapping",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/input-mapping",
+    "title": "手柄&头戴输入映射",
+    "category": "Unity SDK",
+    "summary": "手柄&头戴输入映射\n\n\n手柄和头戴是用户与应用交互的媒介。通过操作手柄或头戴，用户可在系统或应用内完成一系列操作，例如：按下返回键，退出当前场景；点击按钮，确认相关设置。每个手柄/头戴操作都会被映射为输入事件。PICO Unity Integration SDK 使用 Unity 官方键值进行手柄和头戴的输入事件映射。​\n\n手柄映射​\n\n目前手柄按键映射使用的是 Unity XR 输入系统提供的键值。​\n\nPICO 4 Ultra​\n\n以下为 PICO 4 Ultra 手柄按键示意图：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www..."
+  },
+  {
+    "id": "document_unity_interaction",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/interaction",
+    "title": "概览",
+    "category": "Unity SDK",
+    "summary": "概览\n\n\n社交互动是应用体验的重要组成部分。通过 “社交互动” 服务，用户可以找到兴趣相投的人一起体验应用，也可以将自己的应用体验分享至社交平台。​\n\n应用场景​\n\n你可以在应用内为用户提供各式各样的 “社交互动” 体验，包括：​\n\n好友互动​\n\n\n用户可以邀请好友加入当前位置​\n\n\n用户可以主动加入好友所在位置​\n\n\n应用跳转​\n\n\n用户可以从当前应用跳转至指定应用​\n\n\n用户可以跳转至当前应用在 PICO 商店的详情页​\n\n\n内容分享​\n\n\n用户可将应用内的截图或视频分享至 “抖音” APP​\n\n\n了解更多​\n\n若想了解更多 “社交互动” 服务相关信息，可阅读以下文档：​\n\n核心概念：了解..."
+  },
+  {
+    "id": "document_unity_late-latching",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/late-latching",
+    "title": "延迟锁定",
+    "category": "Unity SDK",
+    "summary": "延迟锁定\n\n\n延迟锁定（Late Latching）是一种降低运动的光子延迟（motion-to-photon latency，MTP）的技术。运动的光子延迟是指从用户开始运动，一直到对应的图像发生变化、并通过头显映射到人眼上面的全部时间。在画面传输过程中，Late Latching 可以帮助应用消除 1 帧的头戴和手柄动作延迟。若你既需要保证画面渲染质量，又需要尽可能地降低画面延迟，则可以为应用开启 Late Latching。​\n\n环境要求​\n\n设备型号：PICO Neo3 系列、PICO 4 系列、PICO 4 Ultra 系列​\n\n\nPICO 设备系统版本：5.6.0 及以上​\n\n\n原..."
+  },
+  {
+    "id": "document_unity_leaderboard",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboard",
+    "title": "概览",
+    "category": "Unity SDK",
+    "summary": "概览\n\n\n排行榜是应用内基础且重要的功能之一，可以从多维度展示玩家在应用中的排名，激发玩家间的趣味性竞争。​\n\n应用场景​\n\n获取排行榜信息和条目​\n\n\n支持获取排行榜的基础信息和条目数据。​\n\n\n更新排行榜条目​\n\n\n当用户在应用内获得新的得分/成绩时，可更新该用户在排行榜中的排名。​\n\n\n相关文档​\n\n功能设计：了解 “排行榜” 服务的功能设计。​\n\n\n平台接入：完成平台服务通用配置，并为应用创建排行榜。​\n\n\n场景教学 & 代码示例：了解 “排行榜” 服务的使用场景，查看场景化代码示例，为实际开发提供参考。​\n\n\n参数详解：详细了解获取排行榜条目时需要传入的 filter、startAt..."
+  },
+  {
+    "id": "document_unity_leaderboards-api-list",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboards-api-list",
+    "title": "接口列表",
+    "category": "Unity SDK",
+    "summary": "接口列表\n\n\n本文罗列 “排行榜” 服务涉及的主要接口，包括客户端接口和服务端接口，并提供接口功能说明。​\n\n客户端接口​\n\n下表罗列 LeaderboardService 类中封装的接口。若想了解更多接口说明，可阅读 API 参考。​\n\n接口​\n\n\n说明​\n\n\nLeaderboardService.Get​\n\n\n获取指定排行榜的信息。​\n\n\nLeaderboardService.GetEntries​\n\n\n获取排行榜的条目数据，包括排行榜条目的显示分数、排行榜条目的补充数据、排行榜条目的ID、排行榜条目的排位等。​\n\n\nLeaderboardService.GetEntriesAfterRa..."
+  },
+  {
+    "id": "document_unity_leaderboards-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboards-demo",
+    "title": "Demo",
+    "category": "Unity SDK",
+    "summary": "Demo\n\n\n你可以在 PICO Github 上获取 “GameAPITest” Demo。Demo 包含排行榜服务的全部接口，可用来进行接口调试。Demo 拥有图形化界面（如下图所示），相关部分位于 DebugPanel 文件夹中。此外，Log 文件夹中包含用于输出日志的脚本文件。 ​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27330.7692307692308%27/%3e)\n\n\n使用条..."
+  },
+  {
+    "id": "document_unity_leaderboards-parameter-details",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboards-parameter-details",
+    "title": "参数详解",
+    "category": "Unity SDK",
+    "summary": "参数详解\n\n\n获取排行榜条目时，需传入 filter、startAt、pageSize 和 pageIdx 参数。​\n\n参数的定义和枚举说明见 “参数说明” 部分。​\n\n\n若想了解 filter 和 startAt 参数共同定义的返回结果范围，可参考 “filter & startAt 组合” 部分。​\n\n\n若想了解组合使用 startAt、pageSize 和 pageIdx 参数的返回情况和返回结果举例说明，可参考 “startAt、pageSize & pageIdx 组合” 部分。​\n\n\n参数说明​\n\n以下为参数 filter、startAt、pageSize 和 pageIdx 的含..."
+  },
+  {
+    "id": "document_unity_leaderboards-platform-service-setups",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboards-platform-service-setups",
+    "title": "实现流程",
+    "category": "Unity SDK",
+    "summary": "实现流程\n\n\n本文档介绍如何在应用内实现排行榜服务。​\n\n重要提示​\n\n目前暂不支持在 Unity 编辑器中测试排行榜服务。​\n\n前提条件​\n\n已在项目中导入 PICO Unity Integration SDK 并完成项目配置。若未完成，参考以下文档完成该任务：​\n\n导入 SDK​\n\n\n完成项目配置​\n\n\n实现流程​\n\n第一步：创建排行榜 ​\n\n在 PICO 开发者平台上为应用创建一个或多个排行榜，并根据实际需求配置排行榜参数。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在 我的应用 页面上，点击目标应用卡片，进入其 概览 页。​\n\n\n3.在左侧导航栏中，点击 平台服务。 ​\n\n\n你将..."
+  },
+  {
+    "id": "document_unity_leaderboards-service-design",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboards-service-design",
+    "title": "功能设计",
+    "category": "Unity SDK",
+    "summary": "功能设计\n\n\n排行榜是应用内基础且重要的功能之一，可以从多维度展示玩家在应用中的排名，激发玩家间的趣味性竞争。本文为 “排行榜” 服务的功能设计说明文档，涉及排行榜标识、排行榜条目、排行榜超越通知等。​\n\n排行榜标识​\n\nAPI Name 是排行榜的唯一标识，在创建排行榜时进行配置。在获取排行榜信息以及获取和更新排行榜条目时，你可以根据 API Name 指定目标排行榜。​\n\n排行榜条目​\n\n每个用户在一个排行榜中仅拥有一个条目，条目与用户 ID 关联，默认保留和展示用户的最好成绩。你可以将排行榜服务与成就服务进行联动，当用户取得特定的成绩或者排名时，为其解锁相应的成就。​\n\n排行榜超越通知​..."
+  },
+  {
+    "id": "document_unity_leaderboards-use-cases-and-code-samples",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/leaderboards-use-cases-and-code-samples",
+    "title": "场景教学 & 代码示例",
+    "category": "Unity SDK",
+    "summary": "场景教学 & 代码示例\n\n\n本文档具体介绍 “排行榜” 服务的使用场景并提供对应的代码示例。​\n\n获取排行榜信息​\n\n你可以调用 LeaderboardService.Get 接口获取应用内的排行榜信息，返回数据包括排行榜的 API Name、与排行榜关联的 Destination、排行榜的条目总数。​\n\nC#\n\n\n复制\n\nLeaderboardService.Get(\"排行榜的 API Name\").OnComplete(OnLeaderboardGet);​\n\n\n​\n\n\nvoid OnLeaderboardGet(Message<LeaderboardList> message)​\n\n\n{..."
+  },
+  {
+    "id": "document_unity_manage-member",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/manage-member",
+    "title": "管理组织成员",
+    "category": "Unity SDK",
+    "summary": "管理组织成员\n\n\n组织中的成员有不同的角色，对应不同的管理权限。PICO 开发者平台支持 5 类角色：组织所有者、组织管理员、应用管理员、财务管理员、数据管理员。角色的具体操作权限请参考本文末尾 “角色权限” 部分。本文介绍如何在 PICO 开发者平台中管理组织内的成员，包括邀请成员、编辑成员信息、移除成员。​\n\n邀请成员​\n\n组织所有者和组织管理员可以邀请其他 PICO 开发者成为组织的新成员。​\n\n邀请其他开发者时，有如下限制：​\n\n若组织所有者的帐号为中国大陆区，则只能邀请中国大陆区帐号（中国大陆区手机号）加入组织；​\n\n\n若组织所有者为非中国大陆区帐号（邮箱帐号），则只可以邀请非中国大..."
+  },
+  {
+    "id": "document_unity_matchmaking",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/matchmaking",
+    "title": "房间&匹配",
+    "category": "Unity SDK",
+    "summary": "房间&匹配\n\n\n“房间&匹配” 服务为开发者提供了联网游戏、在线匹配、房间管理、房间内用户互动等能力，主要包括房间功能、匹配功能和消息收发功能。​\n\n应用场景​\n\n“房间&匹配” 服务的主要应用场景如下：​\n\n实时对战​\n\n\n支持匹配和房间功能，玩家匹配后可加入同一房间，进行实时游戏对战。​\n\n\n实时交流​\n\n\n支持消息收发功能。同一房间内玩家可发送和接收消息，进行实时交流。​\n\n\n基本概念​\n\n“房间&匹配” 服务涉及的基本概念如下：​\n\n概念\n\n\n说明\n\n\n匹配池\n\n\n匹配池由开发者创建，用于匹配玩家。开发者可为匹配池配置匹配条件，使匹配结果更符合预期。\n\n\n房间\n\n\n房间支持玩家或系统创..."
+  },
+  {
+    "id": "document_unity_metrics-hud",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/metrics-hud",
+    "title": "头戴端性能监测工具 (Metrics HUD)",
+    "category": "Unity SDK",
+    "summary": "头戴端性能监测工具 (Metrics HUD)\n\n\n你可以使用 Metrics HUD 在头戴端实时监测设备的性能指标。​\n\n环境要求​\n\n设备的系统版本为 5.4.0 及以上。​\n\n准备工作​\n\n为设备开启 “开发者” 模式，详细步骤可参考此文档。​\n\n启用 Metrics HUD​\n\n1.启动 VR 一体机。​\n\n\n2.前往 设置 > 开发者。​\n\n\n3.打开 开启 Metrics HUD 开关。​\n\n\n参数配置​\n\n基础设置​\n\n在 SETTINGS 面板处，设置 Metrics HUD 显示相关参数：​\n\n参数​\n\n\n说明​\n\n\nQuick-set Enabled Stats​\n\n\nN..."
+  },
+  {
+    "id": "document_unity_monitor-device-performance",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/monitor-device-performance",
+    "title": "监测设备性能",
+    "category": "Unity SDK",
+    "summary": "监测设备性能\n\n\nPDC 工具支持在 PC 端实时监测设备的性能指标。你可以选择需监测的指标，为指标配置阈值预警规则。其中，阈值预警是 PDC 工具提供的指标数据异常提示机制。为指标配置阈值预警规则后，当该指标满足预警规则时，阈值预警 面板处将显示该指标、报警次数、对应的预警规则。​\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n操作步骤​\n\n体验完整的性能指标配置和监测流程。​\n\n第一步：启用需监测指标 ​\n\n选择需在 性能监测 面板上展示的指标。​\n\n1.在左侧导航..."
+  },
+  {
+    "id": "document_unity_object-tracking",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/object-tracking",
+    "title": "独立追踪",
+    "category": "Unity SDK",
+    "summary": "独立追踪\n\n\nPICO 体感追踪器（正式版）可被绑定于物体上进行位置追踪。在独立追踪模式下，如已连接配对的体感追踪器在 PICO VR 一体机的可见范围内，则可实时追踪并输出体感追踪器的 6DoF 信息，用于追踪体感追踪器本体或绑定的物体。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27408%27%20height=%27412%27/%3e)\n\n\n应用场景​\n\n以下为 “独立追踪” 功能的部分应用场景。这些场景需要开发者自行开发..."
+  },
+  {
+    "id": "document_unity_optimize-buffer-discards",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/optimize-buffer-discards",
+    "title": "缓冲区丢弃优化",
+    "category": "Unity SDK",
+    "summary": "缓冲区丢弃优化\n\n\n缓冲区丢弃优化（Optimize Buffer Discards）可用来降低功耗，提升应用性能。启用后，深度缓冲区的内容将被丢弃，不会被解析；MSAA 颜色缓冲区将被解析，不会在渲染后被存储。​\n\n环境要求​\n\nPICO 设备型号：PICO Neo3 系列、PICO 4 系列、PICO 4 Ultra 系列​\n\n\nPICO 设备系统版本：5.3.0 及以上​\n\n\n图形接口：Vulkan​\n\n\n开启步骤​\n\n1.在 Unity 编辑器中打开一个场景或创建一个新场景。​\n\n\n2.前往 Edit > Project Settings > XR Plug-in Management..."
+  },
+  {
+    "id": "document_unity_pdc-basic-info",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/pdc-basic-info",
+    "title": "PICO 开发者中心快速开始",
+    "category": "Unity SDK",
+    "summary": "PICO 开发者中心快速开始\n\n\n提示\n若你使用的是 PICO Unreal Integration SDK，请阅读此文档。​\n\n\nPICO 开发者中心（PICO Developer Center，下文简称 PDC 工具）是集成 ADB 指令调试工具、实时预览工具等核心工具的开发者服务平台。你可以通过 PDC 工具快速管理、开发、调试你的应用。​\n\n环境要求​\n\n操作系统：Windows 10 20H2 及以上、macOS Intel、macOS Apple Silicon​\n\n\nCPU：Intel Core i5-4590 / AMD Fx8350 及以上​\n\n\nRAM：8GB 及以上​\n\n..."
+  },
+  {
+    "id": "document_unity_pdc-troubleshooting",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/pdc-troubleshooting",
+    "title": "PDC 问题排查指南",
+    "category": "Unity SDK",
+    "summary": "PDC 问题排查指南\n\n\n本文档介绍使用 PICO Developer Center 工具时可能遇到的问题及解决方法。​\n\n客户端问题​\n\nPICO 设备无法连接 PDC 工具​\n\n如果你无法成功连接 PICO 设备与 PDC 工具，请参考以下步骤：​\n\n1.确认你的 PICO 设备系统版本为 5.11.0 或以上版本，使用的 SDK 为 2.5.0 或以上版本。​\n\n\n2.检查 USB 连接线是否存在端口松动、线材破损等问题。​\n\n\n如何获取 PDC 日志​\n\n按照以下路径获取 PDC 日志：​\n\n操作系统​\n\n\n日志路径​\n\n\nWindows​\n\n\nPDC：C:\\Users\\${user}..."
+  },
+  {
+    "id": "document_unity_pico-building-blocks",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/pico-building-blocks",
+    "title": "PICO Building Blocks",
+    "category": "Unity SDK",
+    "summary": "PICO Building Blocks\n\n\nPICO Building Blocks 系统可以帮助你在项目里一键完成功能配置，包括 PICO Unity Integration SDK 和 Unity 官方提供的功能。​\n\nXR Interaction Toolkit 版本​\n\n3.x.x​\n\n支持配置的功能​\n\nPICO Building Blocks 支持配置以下功能。​\n\n模块​\n\n\n功能​\n\n\n说明​\n\n\n手柄（PICO Controller）​\n\n\nPICO 手柄追踪（PICO Controller Tracking）​\n\n\n在场景内添加 PICO SDK 提供的手柄模型并配置交互..."
+  },
+  {
+    "id": "document_unity_pico-haptic-editor",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/pico-haptic-editor",
+    "title": "PICO 触觉编辑器",
+    "category": "Unity SDK",
+    "summary": "PICO 触觉编辑器\n\n\nPICO 触觉编辑器（PICO Haptic Editor）支持编辑宽频、多通道的触觉反馈。你可以通过导入 PHF 文件（.phf）、音频文件（.wav）、视频文件（.mp4），或使用 PICO 提供的素材库来快速编辑触觉反馈，然后在 PICO 设备上体验效果。编辑完成后，你可以导出文件，然后将文件内的触觉反馈设置应用于不同的 PICO 设备。​\n\n准备工作​\n\n下载并安装 PICO Developer Center 至本地电脑。PDC 工具安装包需以管理员身份运行，安装时会弹出授权窗口，需授予权限。​\n\n安装 PICO 触觉编辑器​\n\n1.启动 PICO Devel..."
+  },
+  {
+    "id": "document_unity_platform-services-overview",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/platform-services-overview",
+    "title": "平台服务概览",
+    "category": "Unity SDK",
+    "summary": "平台服务概览\n\n\n本文介绍平台服务的应用场景、PICO 提供的平台服务、平台服务使用流程以及异步接口调用相关信息。​\n\n应用场景​\n\n平台服务提供应用内不可或缺的基本能力。通过单独使用某个平台服务，或组合使用多个平台服务，你可以为用户带来独一无二的游戏体验。平台服务的核心使用场景如下：​\n\n安全​\n\n\n 通过身份认证和用户权限校验等手段，保护你的应用和用户。​\n\n\n营收​\n\n\n通过应用内购、订阅等能力，为你拓宽盈利渠道。​\n\n\n社交​\n\n\n支持添加好友、匹配组队等能力，让用户在应用中体验社交的乐趣。​\n\n\n活跃度​\n\n\n通过成就、排行榜等能力，在应用内创造趣味性竞争氛围，调动玩家的积极性。​\n..."
+  },
+  {
+    "id": "document_unity_preview-app-scenes",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/preview-app-scenes",
+    "title": "实时预览场景",
+    "category": "Unity SDK",
+    "summary": "实时预览场景\n\n\n基于串流能力，你可以通过 PDC 工具在头戴上实时预览应用内场景。​\n\n支持预览的内容​\n\n虚拟场景​\n\n\n手势追踪​\n\n\n支持的操作系统​\n\n仅支持 Windows。​\n\n注意事项​\n\n使用 “PICO 互联” APP 会导致 PDC 串流服务异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” APP。​\n\n\n同时使用 PDC 工具和 “PICO 互联” 软件会导致 PDC 工具运行异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” 软件。​\n\n\n提示\nPICO 4 Ultra 或 Project Sw..."
+  },
+  {
+    "id": "document_unity_push-url-to-pico-device",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/push-url-to-pico-device",
+    "title": "推送 URL 到 PICO 设备",
+    "category": "Unity SDK",
+    "summary": "推送 URL 到 PICO 设备\n\n\n你可以使用 PICO 开发者中心所提供的快捷工具将指定 URL 推送到 PICO 设备，设备中的 PICO 浏览器应用将打开该 URL。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27372.1624850657108%27/%3e)\n\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发..."
+  },
+  {
+    "id": "document_unity_quick-tools",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/quick-tools",
+    "title": "截屏、录屏与投屏",
+    "category": "Unity SDK",
+    "summary": "截屏、录屏与投屏\n\n\nPDC 工具提供一系列快捷工具。你可以使用它们对应用内画面进行截屏、录屏和投屏。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27372.1624850657108%27/%3e)\n\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n截屏​\n\n点击 截屏 ..."
+  },
+  {
+    "id": "document_unity_renderdoc-for-pico",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/renderdoc-for-pico",
+    "title": "RenderDoc for PICO",
+    "category": "Unity SDK",
+    "summary": "RenderDoc for PICO\n\n\nRenderDoc for PICO 是一款图像分析和调试工具。​\n\n更新历史​\n\n版本​\n\n\n发布时间​\n\n\n更新内容​\n\n\n1.3​\n\n\n2025 年 08 月​\n\n\n集成了官方 RenderDoc v1.38 的更新。 ​\n\n\n启用了渲染阶段和绘制调用追踪功能。​\n\n\n1.2​\n\n\n2024 年 03 月​\n\n\n移除绘制调用追踪和渲染阶段追踪功能。​\n\n\n应用场景​\n\n查看目标帧所调用的 OpenGLES 或 Vulkan 函数，分析纹理、图像网格、Pipeline 等信息，调试着色器等。​\n\n环境要求​\n\n操作系统：Windows​\n\n\nPIC..."
+  },
+  {
+    "id": "document_unity_room-and-matchmaking-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/room-and-matchmaking-demo",
+    "title": "房间&匹配示例",
+    "category": "Unity SDK",
+    "summary": "房间&匹配示例\n\n\n你可以在 PICO Github 上获取 “房间&匹配” 服务和游戏模块相关 Demo，包括 RoomAndMatchmakingEntry 和 GameAPITest。​\n\n以上两个 Demo 都拥有图形化界面，相关部分位于 DebugPanel 文件夹中。此外，Log 文件夹中包含用于输出日志的脚本文件。两个 Demo 的具体说明如下。​\n\nRoomAndMatchmakingEntry​\n\nRoomAndMatchmakingEntry 的界面如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.o..."
+  },
+  {
+    "id": "document_unity_rtc",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/rtc",
+    "title": "实时语音",
+    "category": "Unity SDK",
+    "summary": "实时语音\n\n\n实时语音服务由实时音视频技术（real-time communication，RTC）实现。同一个房间内的用户可通过实时语音服务（以下简称 “RTC 服务”）互相通信。​\n\nPICO 提供的 RTC 服务采用中心化构架，非点对点通信。用户进入房间并开启通话后，麦克风会持续采集音频数据，并将音频数据上报至 RTC 服务器。随后，RTC 服务器将音频数据传送至房间内的每一个客户端，接收到音频数据的客户端将会播放音频数据。​\n\n基本概念​\n\nRTC 服务涉及的基本概念如下：​\n\n概念念念\n\n\n说明明明\n\n\nRTC（Real-Time Communication）））\n\n\n实时音视频技术..."
+  },
+  {
+    "id": "document_unity_rtc-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/rtc-demo",
+    "title": "实时语音示例",
+    "category": "Unity SDK",
+    "summary": "实时语音示例\n\n\n你可以在 PICO Github 上获取 RtcDemo。RtcDemo 包含了实时语音服务的大部分功能，你可以使用该 Demo 来调试 RTC 服务。RtcDemo 的图形化界面如下图所示：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27350%27/%3e)\n\n\n按以下步骤使用 RtcDemo：​\n\n1.输入 UserId 和 RoomId。​\n\n\n2.点击 JoinRoo..."
+  },
+  {
+    "id": "document_unity_seethrough",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/seethrough",
+    "title": "视频透视",
+    "category": "Unity SDK",
+    "summary": "视频透视\n\n\n视频透视（Video Seethrough）技术可以打破 VR 头显提供的全封闭式虚拟环境。其通过头显上的摄像机实时采集周围环境的视图，然后通过图像处理算法将真实场景画面呈现在头显屏幕上，使用户可以直接在头显屏幕上浏览现实场景。最终，透视画面可以与应用内的虚拟场景融合，呈现混合现实效果。​\n\n视频透视画面由 PICO 系统直接处理并上屏展示，应用程序无法获取用户的任何物理环境信息。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20widt..."
+  },
+  {
+    "id": "document_unity_set-up-the-development-environment",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/set-up-the-development-environment",
+    "title": "2. 配置开发环境",
+    "category": "Unity SDK",
+    "summary": "2. 配置开发环境\n\n\n预计阅读和完成时间：5 分钟（不包括 Unity Hub 和 Unity 编辑器安装耗时）​\n\n\n本文介绍如何配置 PICO 应用所需的开发环境，包括设备端设置和工具安装。正式开始前，先了解 PICO 应用开发的软件和硬件要求。​\n\n第一步：为设备端开启 “开发者” 模式​\n\n开发 PICO XR 应用无需额外购买开发机，只需为市售 PICO VR 一体机开启 “开发者” 模式即可将设备转换为开发机使用。​\n\nPICO Neo3 & PICO 4 系列\nPICO 4 Ultra 系列\n\n\n1.开启 PICO VR 一体机。​\n\n\n2.前往 设置 > 通用 > 关于本机。..."
+  },
+  {
+    "id": "document_unity_sign-your-app",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/sign-your-app",
+    "title": "关于应用签名",
+    "category": "Unity SDK",
+    "summary": "关于应用签名\n\n\nPICO 要求所有应用开发者必须对应用的发布版本进行应用签名。​\n\nAndroid 使用数字证书以加密方式验证应用开发者身份。所有开发者都必须对 Android 应用进行数字签名，应用才能在 Android 设备上安装和运行。更多信息请查看 Android 开发者文档中的为应用签名和 apksigner。​\n\n签名一致性​\n\n你需要妥善保管你的签名，你的应用程序的所有后续更新都必须使用相同的证书文件进行签名。若你因为不可抗力需要更换应用签名，可联系我们。​\n\nUnity 签名​\n\n默认情况下，Unity 会自动使用临时调试证书对 Android 应用程序进行签名。在构建最终版..."
+  },
+  {
+    "id": "document_unity_simple-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/simple-demo",
+    "title": "平台服务简单示例",
+    "category": "Unity SDK",
+    "summary": "平台服务简单示例\n\n\nSimpleDemo 是一个简单的平台服务使用示例。实例中展示了如何初始化平台服务，申请用户权限，然后获取当前登录用户的信息。​\n\n你可以在 PICO 的 GitHub 上获取 SimpleDemo，也可以在项目中导入 SDK，然后在 Packages\\PICO Integration\\Platform\\Samples 目录下获取该 Demo。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20h..."
+  },
+  {
+    "id": "document_unity_social-interaction-api-list",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/social-interaction-api-list",
+    "title": "接口列表",
+    "category": "Unity SDK",
+    "summary": "接口列表\n\n\n本文罗列 “社交互动” 服务涉及的主要接口，并提供接口功能说明。若想了解各个接口的入参和返回说明，请阅读 API 参考。​\n\n好友互动​\n\n接口​\n\n\n功能​\n\n\n备注​\n\n\nPresenceService.Set​\n\n\n设置用户的所有 Presence 信息，包括 Destination、可加入状态、Lobby Session ID、Match Session ID 和额外信息。​\n\n\n-​\n\n\nPresenceService.Clear​\n\n\n清空用户的 Presence 信息。​\n\n\n-​\n\n\nPresenceService.GetInvitableUsers​\n\n\n获取可..."
+  },
+  {
+    "id": "document_unity_social-interaction-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/social-interaction-demo",
+    "title": "Demo",
+    "category": "Unity SDK",
+    "summary": "Demo\n\n\nSpace Arena Party 是一个多人社交游戏 Demo，集成了 PICO 平台服务中的 “好友” 服务、“社交互动” 服务以及 “房间&匹配” 服务。你可以在 Demo 中体验以下能力：​\n\nAvatar 和角色移动​\n\n\n创建和加入虚拟房间​\n\n\n实时多人互动​\n\n\n好友系统，包括查看好友列表、邀请好友​\n\n\n视频展示​\n\n以下为 Demo 展示视频。你可以通过视频浏览 Demo 场景并了解 Demo 的主要功能。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n  ..."
+  },
+  {
+    "id": "document_unity_social-interaction-key-concepts",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/social-interaction-key-concepts",
+    "title": "核心概念",
+    "category": "Unity SDK",
+    "summary": "核心概念\n\n\n本文档介绍 “社交互动” 功能涉及的核心概念，如 Destination、Presence、Deeplink 等。​\n\nDestination​\n\n在真实世界中，人们的社交活动通常需要一个具体的聚会场所，例如餐馆、音乐厅等。在 VR 应用里，这种聚会场所被称为 Destination，即跳转目的地。更具象地说，Destination 可以是游戏大厅、游戏关卡、房间等地点。用户可以向好友展示和分享自己的 Destination，并邀请对方加入。​\n\n你可在 PICO 开发者平台中为应用创建多个 Destination，并为 Destination 配置图片、简介、API Name、..."
+  },
+  {
+    "id": "document_unity_social-interaction-platform-service-setups",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/social-interaction-platform-service-setups",
+    "title": "实现流程",
+    "category": "Unity SDK",
+    "summary": "实现流程\n\n\n本文档介绍如何为你的应用实现社交互动体验。​\n\n前提条件​\n\n已在项目中导入 PICO Unity Integration SDK 并完成项目配置。若未完成，参考以下文档完成该任务：​\n\n导入 SDK​\n\n\n完成项目配置​\n\n\n实现流程​\n\n第一步：创建 Destination​\n\n你可以在开发者平台中为应用创建多个 Destination，并配置图片、描述、Deeplink 等。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在左侧导航栏中，点击 我的应用。​\n\n\n你将前往 我的应用 页。​\n\n\n3.点击目标应用，进入其 概览 页。​\n\n\n4.在左侧导航栏中，点击 平台服务。..."
+  },
+  {
+    "id": "document_unity_social-interaction-use-cases",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/social-interaction-use-cases",
+    "title": "场景教学 & 代码示例",
+    "category": "Unity SDK",
+    "summary": "场景教学 & 代码示例\n\n\n本文档具体介绍 “社交互动” 服务的使用场景并提供对应的代码示例。​\n\n设置/更新/清空 Presence 信息​\n\n调用 PresenceService.Set 接口设置用户的所有 Presence 信息。调用时，需先创建 PresenceOptions，然后设置 Presence 信息，最后在请求成功之后打印当前用户的 Presence 信息。当玩家离开房间或退出应用时，需调用 PresenceService.Clear 接口及时清空相应玩家的 Presence 信息。​\n\nC#\n\n\n复制\n\n// 设置、更新 Presence 信息​\n\n\nvar options..."
+  },
+  {
+    "id": "document_unity_space-arena-party",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/space-arena-party",
+    "title": "太空竞技场",
+    "category": "Unity SDK",
+    "summary": "太空竞技场\n\n\nSpace Arena Party 是一个多人社交游戏 Demo，集成了 PICO 平台服务中的 “好友” 服务、“社交互动” 服务以及 “房间&匹配” 服务。你可以在 Demo 中体验以下能力：​\n\nAvatar 和角色移动​\n\n\n创建和加入虚拟房间​\n\n\n实时多人互动​\n\n\n好友系统，包括查看好友列表、邀请好友​\n\n\n视频展示​\n\n以下为 Demo 展示视频。你可以通过视频浏览 Demo 场景并了解 Demo 的主要功能。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n ..."
+  },
+  {
+    "id": "document_unity_spatial-audio",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/spatial-audio",
+    "title": "空间音频",
+    "category": "Unity SDK",
+    "summary": "空间音频\n\n\n相较于传统立体声技术，空间音频渲染赋予声音更强大的空间感，可覆盖听者四周的所有声源，包括水平面上的声源和上下方的声源。此外，空间音频场景下，用户感知到的声音变化更加贴合实际，例如：当用户靠近声源时，音量将会变大。​\n\n环境要求​\n\n设备型号：PICO Neo3、PICO 4 和 PICO 4 Ultra 系列​\n\n\n设备系统版本：5.12.0 及以上​\n\n\nUnity 版本：经测试，空间音频渲染器在以下 Unity 版本中可用：​\n\n\n2021.1.9f1c1​\n\n\n2020.3.21f1 LTS​\n\n\n  若你在其他 Unity 版本中成功使用空间音频渲染器，请告知我们，谢谢。..."
+  },
+  {
+    "id": "document_unity_spatial-audio-sample",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/spatial-audio-sample",
+    "title": "空间音频示例",
+    "category": "Unity SDK",
+    "summary": "空间音频示例\n\n\nPICOSpatialAudioSample 展示了 PICO Unity Integration SDK 所提供的空间音频功能。你可以在该示例之中配置空间音频参数、在场景内移动、播放声源等。​\n\n预览视频​\n\n以下为该示例的完整预览视频：​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    \n    \n  \n\n  \n\n\n     播放\n\n    \n    00:00\n    /\n    01:40..."
+  },
+  {
+    "id": "document_unity_spatial-mesh",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/spatial-mesh",
+    "title": "空间网格",
+    "category": "Unity SDK",
+    "summary": "空间网格\n\n\n空间网格功能可以实时动态扫描现实场景，然后将场景中的内容转换成空间网格。​\n\n什么是空间网格？​\n\n空间网格是对于空间表面信息的捕捉和重建。应用开始网格扫描后，将在用户看过的地方逐步生成三角网格。空间网格数据中还包含网格包围盒、语义等信息。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271082.181818181818%27/%3e)\n\n\n![](data:image/svg+..."
+  },
+  {
+    "id": "document_unity_splash-screen",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/splash-screen",
+    "title": "启动画面",
+    "category": "Unity SDK",
+    "summary": "启动画面\n\n\n用户点击一款应用的图标后，PICO 系统需要一段时间来初始化渲染系统和 XR 系统，然后才启动应用。自 2.1.5 版本起，PICO SDK 缩短了初始化所需时间，并支持自定义添加图片作为应用的启动画面（即 Unity 商标和 “MADE WITH Unity” 文案出现前的画面）。你可以在 Unity 编辑器内设置启动画面图片。​\n\n效果预览​\n\n以下视频中，Unity 商标出现之前的画面为应用的启动画面。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重..."
+  },
+  {
+    "id": "document_unity_subscription",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/subscription",
+    "title": "订阅",
+    "category": "Unity SDK",
+    "summary": "订阅\n\n\n说明\n对于中国大陆地区，若应用类型为“游戏”且未取得版号，则无法在应用中使用 IAP 服务。非中国大陆地区可正常使用。​\n\n\n订阅（Subscription）是一种周期性支付的机制，可让用户购买应用中的付费内容。PICO 提供的订阅服务为“自动续订类订阅 (Auto-Renewable Subscription)”。为应用接入订阅服务后，自动履约与扣款的过程将由 PICO 系统完成。​\n\n订阅服务是 IAP 服务的一部分，当前 IAP 服务已支持创建“消耗类”、“非消耗类”和“订阅类” Add-on。订阅类 Add-on 拥有有效期，例如月度 VIP 会员，购买了订阅类 Add-On..."
+  },
+  {
+    "id": "document_unity_subscription-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/subscription-demo",
+    "title": "订阅示例",
+    "category": "Unity SDK",
+    "summary": "订阅示例\n\n\n你可以在 PICO GitHub 上获取 Demo 文件（IAPDemo.cs）。以下为 Demo 的图形化界面。若想调试订阅功能，需勾选 UseV2。左侧面板展示可购买的 Add-on 列表，右侧面板展示已购买的 Add-on 列表，底部面板展示接口调用日志。点击 Next 获取下一页数据，点击 Refresh 刷新列表数据。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20height=%27546..."
+  },
+  {
+    "id": "document_unity_universal-render-pipeline",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/universal-render-pipeline",
+    "title": "通用渲染管线（URP）",
+    "category": "Unity SDK",
+    "summary": "通用渲染管线（URP）\n\n\n本文以 Unity 2020.3.30f1 为例介绍如何使用通用渲染管线。​\n\n通用渲染管线（Universal Render Pipeline，URP）是一个预建的可编写脚本的渲染管线，由 Unity 制作。URP 提供开发者友好的工作流，让开发者快速而轻松地创建优化后的图形。更多信息请参考 Unity 官方文档。​\n\n安装 URP​\n\n按以下步骤安装通用渲染管线。​\n\n1.在 Unity 编辑器中打开项目。​\n\n\n2.在上方菜单栏处，选择 Window > Package Manager。​\n\n\n你将看到 Package Manager 弹窗。​\n\n\n3.将 P..."
+  },
+  {
+    "id": "document_unity_upload-a-build",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/upload-a-build",
+    "title": "上传版本（普通 XR 应用）",
+    "category": "Unity SDK",
+    "summary": "上传版本（普通 XR 应用）\n\n\n发布应用前，你需要在 PICO 开发者平台中将你的应用版本上传至目标分发渠道。​\n\n重要提示​\n\n对于同一款应用，你需要保证：​\n\n若非首次上传，需确保每次上传的版本号（Bundle Version Code）高于该应用当前在所有渠道的已存在版本号。​\n\n\n每次上传的包的包名（Package Name）相同。包名为打包发布时填写的包名，非文件名。​\n\n\n每次上传包的签名一致。​\n\n\n操作步骤​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.进入 我的应用，点击目标应用卡片。​\n\n\n4.左侧导航栏处，点击 应用发布 > 分发渠道，进..."
+  },
+  {
+    "id": "document_unity_user-demo",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/user-demo",
+    "title": "帐号&好友示例",
+    "category": "Unity SDK",
+    "summary": "帐号&好友示例\n\n\n你可以在 PICO Github 上获取 UserDemo，然后使用该 Demo 在 VR 一体机上调试 “账号&好友” 服务。Demo 的图形化界面如下图所示： ​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27426.92307692307696%27/%3e)\n\n\n运行该脚本后，你可以输入不同的命令和参数来执行相应的动作。例如：输入 anotherUserId 后，系统就..."
+  },
+  {
+    "id": "document_unity_user-entitlement-check",
+    "url": "https://developer-cn.pico-interactive.com/document/unity/user-entitlement-check",
+    "title": "用户权限校验",
+    "category": "Unity SDK",
+    "summary": "用户权限校验\n\n\n用户权限校验功能可以用来验证用户是否有权限使用你的应用，即：用户是否购买该应用或是否通过其他合法手段获得该应用的使用权。若权限校验成功，用户可正常使用应用；若权限校验失败，用户会收到弹窗提示，系统将退出应用。​\n\n应用场景​\n\n应用上架后，系统自动进行用户权限校验​\n\n\nPICO 为已上架 PICO 商店的应用提供了自动校验用户权限的能力，具体的应用覆盖范围为：​\n\n\n用户从 PICO 商店内下载和安装的应用。​\n\n\n用户通过兑换码、赠送、运营直充等合法方式获得使用权的应用。​\n\n\n对于以上应用，PICO 系统会在应用启动时进行用户权限校验，校验通过后，应用才可以正常启动；若..."
+  },
+  {
+    "id": "document_unreal_capture-record-and-cast",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/capture-record-and-cast",
+    "title": "截屏、录屏与投屏",
+    "category": "Unreal SDK",
+    "summary": "截屏、录屏与投屏\n\n\nPDC 提供一系列快捷工具。在快捷工具中，你可以对应用内画面进行截屏、录屏和投屏。本文档介绍使用 PDC 工具截屏、录屏与投屏的具体步骤和注意事项。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20height=%27290%27/%3e)\n\n\n前提条件​\n\n你已经安装了 PDC 工具并连接到你的 PICO 设备。详细步骤可参考安装 PDC 并连接设备。​\n\n截屏​\n\n打开 PDC 工具，点击 ..."
+  },
+  {
+    "id": "document_unreal_create-and-debug-adb-commands",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/create-and-debug-adb-commands",
+    "title": "创建和调试 adb 命令",
+    "category": "Unreal SDK",
+    "summary": "创建和调试 adb 命令\n\n\n你可以使用 PDC 工具来调试系统默认命令或创建并调试自定义命令。​\n\n前提条件​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n调试系统默认命令​\n\nPDC 工具提供以下默认 adb 命令：​\n\n功能​\n\n\n命令​\n\n\n开启/关闭 Wi-Fi​\n\n\n开启：adb shell svc wifi enable​\n\n关闭：adb shell svc wifi disable​\n\n\n开启/关闭静音​\n\n\n开启：adb shell media volume --..."
+  },
+  {
+    "id": "document_unreal_download-developer-tools",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/download-developer-tools",
+    "title": "下载开发资源",
+    "category": "Unreal SDK",
+    "summary": "下载开发资源\n\n\n你可以在 PICO 开发者中心的 下载中心 模块获取开发者工具。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27372.1624850657108%27/%3e)\n\n\n工具介绍​\n\n名称​\n\n\n说明​\n\n\nRenderDoc for PICO​\n\n\nRenderDoc for PICO 是一款图像分析和调试工具，可以帮助你调试应用中目标帧、追踪渲染阶段、分析绘制调用等。​\n\n\n..."
+  },
+  {
+    "id": "document_unreal_enable-platform-services",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/enable-platform-services",
+    "title": "配置平台服务",
+    "category": "Unreal SDK",
+    "summary": "配置平台服务\n\n\n在使用平台服务之前，你需要在虚幻引擎中为你的 UE 项目配置配置平台服务能力。本文档介绍配置平台服务能力的具体步骤。​\n\n环境要求​\n\nPICO 设备：PICO Neo3 和 PICO 4系列​\n\n\nPICO 设备系统版本：4.7.2 及以上版本​\n\n\n前提条件​\n\n请确保你已经：​\n\n在 PICO 开发者平台创建了开发者账号和应用。详情参考创建开发者账号和应用；​\n\n\n在 UE 项目中导入了 PICO Unreal Integration SDK 并启用相关插件。详情参考导入 PICO SDK。​\n\n\n在 UE 项目中配置平台服务​\n\n1.打开 UE 编辑器，在界面左上方，..."
+  },
+  {
+    "id": "document_unreal_monitor-performance-metrics",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/monitor-performance-metrics",
+    "title": "监测设备性能",
+    "category": "Unreal SDK",
+    "summary": "监测设备性能\n\n\nPDC 工具支持在 PC 端实时监测设备的性能指标。你可以选择需监测的指标，为指标配置阈值预警规则。其中，阈值预警是 PDC 工具提供的指标数据异常提示机制。为指标配置阈值预警规则后，当该指标满足预警规则时，阈值预警 面板处将显示该指标、报警次数、对应的预警规则。本文档介绍如何检测设备的性能。​\n\n前提条件​\n\n你已经安装了 PDC 工具并连接到你的 PICO 设备。详细步骤可参考安装 PDC 并连接设备。​\n\n具体步骤 ​\n\n打开 PDC 工具，参考以下步骤完成对设备的监测。​\n\n第一步：启用需监测指标 ​\n\n选择需在 性能监测 面板上展示的指标。​\n\n1.在左侧导航栏处，..."
+  },
+  {
+    "id": "document_unreal_preview-app-scenes",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/preview-app-scenes",
+    "title": "实时预览场景",
+    "category": "Unreal SDK",
+    "summary": "实时预览场景\n\n\n基于串流能力，你可以通过 PDC 工具在头戴上实时预览应用内场景。​\n\n支持预览的内容​\n\n虚拟场景​\n\n\n手势追踪​\n\n\n支持的操作系统​\n\n仅 Windows。​\n\n注意事项​\n\n使用 “PICO 互联” APP 会导致 PDC 串流服务异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” APP。​\n\n\n同时使用 PDC 工具和 “PICO 互联” 软件会导致 PDC 工具运行异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” 软件。​\n\n\n提示\nPICO 4 Ultra 或 Project Swan..."
+  },
+  {
+    "id": "document_unreal_push-url-to-pico-device",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/push-url-to-pico-device",
+    "title": "推送 URL 到 PICO 设备",
+    "category": "Unreal SDK",
+    "summary": "推送 URL 到 PICO 设备\n\n\nPDC 提供一系列快捷工具。在快捷工具卡片中，你可以推送指定 URL 到 PICO 设备，该 URL 将在设备中的 PICO 浏览器应用内打开。本文档介绍使用 PDC 推送 URL 的具体步骤。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20height=%27310%27/%3e)\n\n\n前提条件​\n\n你已经安装了 PDC 工具并连接到你的 PICO 设备。详细步骤可参考安装 ..."
+  },
+  {
+    "id": "document_unreal_social-interaction-platform-service-setups",
+    "url": "https://developer-cn.pico-interactive.com/document/unreal/social-interaction-platform-service-setups",
+    "title": "社交互动-平台接入",
+    "category": "Unreal SDK",
+    "summary": "社交互动-平台接入\n\n\n使用 “社交互动” 服务前，你需要在 PICO 开发者平台完成平台接入，具体包括创建 Destination 和上传应用包。本文档主要介绍如何创建 Destination。​\n\n前提条件​\n\n创建 Destination 前，你需要先为 UE 项目配置平台服务。参考配置平台服务。​\n\n创建 Destination​\n\n在真实世界中，人们的社交活动通常需要一个具体的聚会场所，例如餐馆、音乐厅等。在 VR 应用里，这种聚会场所被称为 Destination，即跳转目的地。更具象地说，Destination 可以是游戏大厅、游戏关卡、房间等地点。用户可以向好友展示和分享自己的..."
+  },
+  {
+    "id": "document_discover_faqs-for-project-swan-and-pico-os-6",
+    "url": "https://developer-cn.picoxr.com/document/discover/faqs-for-project-swan-and-pico-os-6",
+    "title": "Project Swan & PICO OS 6 常见问题",
+    "category": "设备介绍",
+    "summary": "Project Swan & PICO OS 6 常见问题\n\n\n本文解释 Project Swan & PICO OS 6 相关的常见问题。​\n\nProject Swan 设备​\n\n问：Project Swan 是一款一体机吗？规格是怎样的？ ​\n\n\n答：我们已经在开发者网站上公布了 Project Swan 部分硬件规格，包括： ​\n\n\n4K Micro-OLED 双眼显示 ​\n\n\n性能升级的 CPU 和 GPU ​\n\n\n12 毫秒混合现实（MR）感知到成像延迟​\n\n\n问：我何时可以购买或测试新的头显？ ​\n\n\n答：Project Swan 将在 2026年全球发布，目前可以报名全球先锋体验..."
+  },
+  {
+    "id": "document_discover_xr-devices",
+    "url": "https://developer-cn.picoxr.com/document/discover/xr-devices",
+    "title": "PICO 设备",
+    "category": "设备介绍",
+    "summary": "PICO 设备\n\n\n最主要的两种 XR 硬件是：​\n\nVR/MR 头显（HMD，主流开发平台）​\n\n\nAR 眼镜​\n\n\n​\n\n其中头显又包括以下类型：​\n\n一体机（Standalone VR/MR，主流开发平台）​\n\n\nPC VR（Tethered VR）​\n\n\n手机 VR（Mobile VR）​\n\n\n​\n\n虽然真正的 XR 需要新一代硬件，但传统硬件也有部分 XR 兼容能力，包括：​\n\n手机 AR（Mobile AR，包括 Web AR）：利用部分手机型号的传感器（摄像头、激光雷达、陀螺仪、GPS）和 2D 屏幕，可以实现 AR 效果（从技术上来说其实属于 MR）。在能力和开发方面跟 MR ..."
+  },
+  {
+    "id": "document_distribute_analytics-IAP",
+    "url": "https://developer-cn.picoxr.com/document/distribute/analytics-IAP",
+    "title": "应用内购数据",
+    "category": "分发上架",
+    "summary": "应用内购数据\n\n\nPICO 开发者平台提供应用内购数据看板，展示应用内各个产品的销售额。示例如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272210%27%20height=%271277.65625%27/%3e)\n\n\n按以下步骤查看应用内购数据：​\n\n1.登录 PICO 开发者平台。​\n\n\n2.从左侧导航栏中，选择 我的应用。​\n\n\n你将前往 我的应用 页。​\n\n\n3.点击目标应用，进入其 概览 页。​\n\n\n4.从左侧导航..."
+  },
+  {
+    "id": "document_distribute_app-distribution-overview",
+    "url": "https://developer-cn.picoxr.com/document/distribute/app-distribution-overview",
+    "title": "应用分发概览",
+    "category": "分发上架",
+    "summary": "应用分发概览\n\n\n本文介绍 PICO 应用的完整分发流程。​\n\n提示\n自 2025 年 4 月起，个人开发者也可以线上自助完成应用上架过程，也可以分发付费内容。​\n\n\n分发流程​\n\n请按照以下流程完成应用的创建、分发与发布。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272368%27%20height=%27959.810650887574%27/%3e)\n\n\n具体步骤说明如下：​\n\n序号​\n\n\n关键流程​\n\n\n重要说明​\n\n\n1..."
+  },
+  {
+    "id": "document_distribute_app-information-review",
+    "url": "https://developer-cn.picoxr.com/document/distribute/app-information-review",
+    "title": "应用信息审核标准",
+    "category": "分发上架",
+    "summary": "应用信息审核标准\n\n\n应用信息​\n\n您在上传审核应用（包括但不限于包体、IAP、DLC等）时需提供完善和满足下列要求的应用信息，包括但不限于应用名称、应用图标、应用介绍（包括一句话简介、新版本特性）、应用截图和视频、应用分类、语言、内容分级、开发者信息、隐私政策。同时应确保所提交的应用信息符合实际功能、用途，能够准确反映应用的核心体验。并请及时更新，以保持与新版本相应的最新状态。​\n\n目前中国大陆地区暂时不支持IAP、DLC功能。​\n\n应用名称​\n\n应用名称长度不得超过 15 个汉字字符或 30 个其他语言字符。​\n\n\n应用名称不得为广义归纳、普遍且不具辨识性的词汇或热门搜索词，避免误导用户。..."
+  },
+  {
+    "id": "document_distribute_app-review-overview",
+    "url": "https://developer-cn.picoxr.com/document/distribute/app-review-overview",
+    "title": "PICO XR 检查（PXRC）指南",
+    "category": "分发上架",
+    "summary": "PICO XR 检查（PXRC）指南\n\n\n《PICO XR 检查指南》旨在帮助PICO开发者快速了解PICO消费者商店的审核标准，确保其应用符合PICO的上架要求。并帮助开发者构建高质量的应用，为用户带来更好的体验。​\n\nPICO XR 检查主要分为应用信息、应用内容以及应用功能的检查。​\n\n为保障您的应用按计划顺利上架和分发，请为应用首次上线前的审核预留充足的时间。​\n\n应用信息审核标准​\n\n您在上传审核应用（包括但不限于包体、IAP、DLC等）时需提供完善和满足下列要求的应用信息，包括但不限于应用名称、应用图标、应用介绍（包括一句话简介、新版本特性）、应用截图和视频、应用分类、语言、内容分..."
+  },
+  {
+    "id": "document_distribute_automatic-settlement-and-payment",
+    "url": "https://developer-cn.picoxr.com/document/distribute/automatic-settlement-and-payment",
+    "title": "自动结算和打款",
+    "category": "分发上架",
+    "summary": "自动结算和打款\n\n\n中国大陆开发者​\n\n财务报告披露​\n\n中国大陆、非中国大陆商店的月度财务报告（含结算确认函与清算明细）将于次月15日前分别发送至贵司财务邮箱，同时支持通过 PICO 开发者平台查询历史财务数据。​\n\n查询步骤​\n\n说明\n系统仅展示 2023 年 7 月系统更新后的财务报告，历史数据请查阅财务邮箱存档或联系我们调取。​\n\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择对应组织账号。​\n\n\n3.通过左侧导航栏进入 财务信息 > 财务报告 模块。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/200..."
+  },
+  {
+    "id": "document_distribute_channel-types",
+    "url": "https://developer-cn.picoxr.com/document/distribute/channel-types",
+    "title": "渠道类型",
+    "category": "分发上架",
+    "summary": "渠道类型\n\n\nPICO 开发者平台提供 PICO 消费者商店、PICO 企业商店和测试渠道。你可根据以下说明选择你的分发渠道。​\n\nPICO 消费者商店​\n\nPICO 消费者商店是面向消费者分发应用的商店。​\n\n渠道名称​\n\n\n说明​\n\n\n消费者商店（非中国大陆）​\n\n\n此渠道构建版本审核通过后，可分发到非中国大陆区的消费者商店。​\n\n\n消费者商店（中国大陆）​\n\n\n此渠道构建版本审核通过后，可分发到中国大陆的消费者商店。​\n\n\nPICO 企业商店​\n\nPICO 企业商店是面向企业用户分发应用的商店。​\n\n渠道名称​\n\n\n说明​\n\n\n企业商店（非中国大陆）​\n\n\n此渠道构建版本审核通过后，可分..."
+  },
+  {
+    "id": "document_distribute_complete-payment-information",
+    "url": "https://developer-cn.picoxr.com/document/distribute/complete-payment-information",
+    "title": "填写收款信息",
+    "category": "分发上架",
+    "summary": "填写收款信息\n\n\n为确保可以顺利为你的应用进行营收结算，你需要在 PICO 开发者平台上填写收款信息，包括收款主体信息和收款账号信息。信息审核通过后，收款方式将正式启用。​\n\n重要提示​\n\n收款主体信息和收款账号信息审核通过后，均不支持在 PICO 开发者平台上自主修改。若有需要，可以通过提交工单来联系 PICO 侧协助你修改。修改后，新信息将在下一个结算周期生效。​\n\n前提条件​\n\n已填写组织基础信息，并完成组织资质认证。具体操作参考《创建组织》文档。​\n\n操作步骤​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择目标组织。​\n\n\n3.从左侧导航栏处，选择 财务信息 > 收款信息。​\n\n..."
+  },
+  {
+    "id": "document_distribute_content-review-for-mainland-china",
+    "url": "https://developer-cn.picoxr.com/document/distribute/content-review-for-mainland-china",
+    "title": "中国大陆应用内容准则",
+    "category": "分发上架",
+    "summary": "中国大陆应用内容准则\n\n\n如果您的应用计划在中国大陆地区上线，请您详细阅读本页内容。​\n\n如果您的应用计划在非中国大陆地区上线，请您详细阅读此文档。​\n\n如果您的应用在上架和运营过程中，违反其中的相关要求和规定，可能会面临应用下架、限期整改、帐号冻结等处罚。​\n\n提示\n若主管部门下发停止开发者或应用服务、下架或整改应用等要求时，则按相关部门条例执行。​\n\n\n以上处理措施适用于应用所显示或跳转到的任何内容，包括应用广告及用户生成的内容，以及开发者帐号名下公开显示或跳转到的任何内容，包括开发者名称及开发者网址。​\n\n\n中国大陆内容安全​\n\n中国大陆游戏内容安全​\n\n游戏中不能含有发布、传送、传播、..."
+  },
+  {
+    "id": "document_distribute_content-review-for-non-mainland-china",
+    "url": "https://developer-cn.picoxr.com/document/distribute/content-review-for-non-mainland-china",
+    "title": "非中国大陆应用内容准则",
+    "category": "分发上架",
+    "summary": "非中国大陆应用内容准则\n\n\n如果您的应用计划在非中国大陆地区上线，请您详细阅读本页内容。​\n\n如果您的应用计划在中国大陆地区上线，请您详细阅读此文档。​\n\n如果您的应用在上架和运营过程中，违反其中的相关要求和规定，可能会面临应用下架、限期整改、帐号冻结等处罚。​\n\n提示\n若主管部门下发停止开发者或应用服务、下架或整改应用等要求时，则按相关部门条例执行。​\n\n\n以上处理措施适用于应用所显示或跳转到的任何内容，包括应用广告及用户生成的内容，以及开发者帐号名下公开显示或跳转到的任何内容，包括开发者名称及开发者网址。​\n\n\n简介​\n\nPICO最重视安全性、多样性、包容性和真实性。我们鼓励开发者发挥创造..."
+  },
+  {
+    "id": "document_distribute_create-a-developer-account",
+    "url": "https://developer-cn.picoxr.com/document/distribute/create-a-developer-account",
+    "title": "注册开发者帐号",
+    "category": "分发上架",
+    "summary": "注册开发者帐号\n\n\n若需要在 PICO 开发者平台管理你的组织和应用，首先需要创建一个 PICO 开发者帐号。本文介绍如何注册开发者帐号，修改帐号密码和邮箱地址。​\n\n注册帐号​\n\n将应用发布到 PICO 商店前，你需要在 PICO 开发者平台创建免费的开发者帐号并登录具体步骤如下：​\n\n1.前往 PICO 开发者平台。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27900%27%20height=%27493.8628158844..."
+  },
+  {
+    "id": "document_distribute_create-an-app",
+    "url": "https://developer-cn.picoxr.com/document/distribute/create-an-app",
+    "title": "创建应用",
+    "category": "分发上架",
+    "summary": "创建应用\n\n\n本文档介绍如何在 PICO 开发者平台上创建一个应用。​\n\n前置条件​\n\n创建应用前，你需要确认：​\n\n已注册开发者账户。​\n\n\n已创建组织。​\n\n\n创建应用​\n\n创建组织后，你可以创建新的应用。具体步骤如下：​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.在左侧导航栏中，选择 我的应用。​\n\n\n你将进入 我的应用 页。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272520%27%20..."
+  },
+  {
+    "id": "document_distribute_create-organization",
+    "url": "https://developer-cn.picoxr.com/document/distribute/create-organization",
+    "title": "管理组织",
+    "category": "分发上架",
+    "summary": "管理组织\n\n\n本文介绍如何在 PICO 开发者平台中创建组织、编辑组织基础信息、转让组织、退出组织。​\n\n在 PICO 开发者平台中，组织是指在 PICO 商店发布应用的主体。组织名称将被默认作为发行商，显示在 PICO 商店中的应用详情页面。一个开发者帐号可创建多个组织。​\n\n重要提示​\n\n对于民办非企业单位（例如学校），创建组织时需将开发者类型设置为企业开发者，然后完成主体资质认证和对公验证。​\n\n前置条件​\n\n创建组织前，你需要确保已注册开发者帐号。​\n\n创建组织并完成资质认证（中国大陆地区）​\n\n若你的 PICO 开发者账号注册地区为中国大陆，参考以下步骤创建组织并完成资质认证。​\n\n..."
+  },
+  {
+    "id": "document_distribute_edit-app-information",
+    "url": "https://developer-cn.picoxr.com/document/distribute/edit-app-information",
+    "title": "创建应用信息版本",
+    "category": "分发上架",
+    "summary": "创建应用信息版本\n\n\n本文档介绍如何创建一个应用信息版本，并编辑正式应用或即将上线应用的信息。​\n\n前提条件​\n\n你已经创建了一个应用。详情参考创建应用。​\n\n创建应用信息版本​\n\n以下为创建一个应用信息版本的详细步骤，应用信息版本可被关联到正式应用的提交流程中。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.进入 我的应用，点击目标应用卡片，进入 概览 页面。​\n\n\n4.左侧导航栏处，选择 应用发布 > 应用信息，进入 应用信息 页面。​\n\n\n5.在 应用信息 页面，选择并点击应用发布渠道的标签。​\n\n\n![](data:image/svg+xml,%3csv..."
+  },
+  {
+    "id": "document_distribute_formal-app",
+    "url": "https://developer-cn.picoxr.com/document/distribute/formal-app",
+    "title": "发布正式应用",
+    "category": "分发上架",
+    "summary": "发布正式应用\n\n\n上传应用版本至分发渠道并编辑应用信息后，你可以填写应用提交信息，将应用提交审核，最终发布应用。本文档介绍如何首次发布正式应用。​\n\n基本概念​\n\n发布应用前，你需要了解即将上线应用和正式应用的概念，以选择合适的应用类型。​\n\n即将上线应用：应用在 PICO 商店还未正式上线，但是确定会在未来某个时间（段）上线。即将上线应用无需构建版本，当审核通过并上线后，用户可在 PICO 商店预约该应用，并在正式应用上架后得到通知，但无法购买和下载。其作用是，你可以在应用上线前进行公开宣传和传播，提前锁定目标用户，为正式应用的上线预热。​\n\n正式应用：在 PICO 商店正式上线的应用。如果..."
+  },
+  {
+    "id": "document_distribute_functional-requirement-checklist-for-official-apps",
+    "url": "https://developer-cn.picoxr.com/document/distribute/functional-requirement-checklist-for-official-apps",
+    "title": "PICO XR 检查（PXRC）",
+    "category": "分发上架",
+    "summary": "PICO XR 检查（PXRC）\n\n\n《PICO XR 检查》包括应用程序上架PICO商店必须遵守的内容功能要求。当PXRC中的所有检查项均达成后，才能在PICO消费者商店发布您的应用程序。您可以遵照PXRC进行自检，以确保您的应用能以高质量的水平通过审核。​\n\n应用包体​\n\nR1001 ​\n\n标准项​\n\n应用包体可正确安装。​\n\n\n测试用例​\n\n操作步骤：​\n\n1.（测试环境下）将应用全部资源文件放置至头戴操作系统中的应用子路径，并运行.apk文件进行安装；​\n\n\n2.安装正确完成后，从头戴操作系统-主界面-资源库中查看应用。​\n\n\n期望结果：​\n\n应用可顺利完成安装，不会出现崩溃、卡死、无..."
+  },
+  {
+    "id": "document_distribute_manage-member",
+    "url": "https://developer-cn.picoxr.com/document/distribute/manage-member",
+    "title": "管理组织成员",
+    "category": "分发上架",
+    "summary": "管理组织成员\n\n\n组织中的成员有不同的角色，对应不同的管理权限。PICO 开发者平台支持 5 类角色：组织所有者、组织管理员、应用管理员、财务管理员、数据管理员。角色的具体操作权限请参考本文末尾 “角色权限” 部分。本文介绍如何在 PICO 开发者平台中管理组织内的成员，包括邀请成员、编辑成员信息、移除成员。​\n\n邀请成员​\n\n组织所有者和组织管理员可以邀请其他 PICO 开发者成为组织的新成员。​\n\n邀请其他开发者时，有如下限制：​\n\n若组织所有者的帐号为中国大陆区，则只能邀请中国大陆区帐号（中国大陆区手机号）加入组织；​\n\n\n若组织所有者为非中国大陆区帐号（邮箱帐号），则只可以邀请非中国大..."
+  },
+  {
+    "id": "document_distribute_sign-the-pico-developer-product-distribution-agreement",
+    "url": "https://developer-cn.picoxr.com/document/distribute/sign-the-pico-developer-product-distribution-agreement",
+    "title": "自主签署《PICO 开发者产品分发协议》",
+    "category": "分发上架",
+    "summary": "自主签署《PICO 开发者产品分发协议》\n\n\n本文介绍如何在 “电子牵” 系统中自主为应用签署《PICO 开发者产品分发协议》。​\n\n前置条件​\n\n开发者类型为 “企业开发者”。​\n\n\n应用待发布的商店为 “消费者商店”，且未在线下或线上为该应用签署《PICO 开发者产品分发协议》。​\n\n\n已录入组织资质信息。若未完成，可参考《创建组织》文档中的相关内容进行操作。​\n\n\n已录入收款主体信息。若未完成，可参考《填写收款信息》文档进行操作。​\n\n\n重要提示​\n\n签署人为在财务主体信息中填写的联系人，请输入该联系人实名认证的手机号。​\n\n\n签署时，需要保证姓名、身份证、手机号的所有者均为同一人。​\n..."
+  },
+  {
+    "id": "document_distribute_sign-your-app",
+    "url": "https://developer-cn.picoxr.com/document/distribute/sign-your-app",
+    "title": "关于应用签名",
+    "category": "分发上架",
+    "summary": "关于应用签名\n\n\nPICO 要求所有应用开发者必须对应用的发布版本进行应用签名。​\n\nAndroid 使用数字证书以加密方式验证应用开发者身份。所有开发者都必须对 Android 应用进行数字签名，应用才能在 Android 设备上安装和运行。更多信息请查看 Android 开发者文档中的为应用签名和 apksigner。​\n\n签名一致性​\n\n你需要妥善保管你的签名，你的应用程序的所有后续更新都必须使用相同的证书文件进行签名。若你因为不可抗力需要更换应用签名，可联系我们。​\n\nUnity 签名​\n\n默认情况下，Unity 会自动使用临时调试证书对 Android 应用程序进行签名。在构建最终版..."
+  },
+  {
+    "id": "document_distribute_upload-a-build",
+    "url": "https://developer-cn.picoxr.com/document/distribute/upload-a-build",
+    "title": "上传版本（普通 XR 应用）",
+    "category": "分发上架",
+    "summary": "上传版本（普通 XR 应用）\n\n\n发布应用前，你需要在 PICO 开发者平台中将你的应用版本上传至目标分发渠道。​\n\n重要提示​\n\n对于同一款应用，你需要保证：​\n\n若非首次上传，需确保每次上传的版本号（Bundle Version Code）高于该应用当前在所有渠道的已存在版本号。​\n\n\n每次上传的包的包名（Package Name）相同。包名为打包发布时填写的包名，非文件名。​\n\n\n每次上传包的签名一致。​\n\n\n操作步骤​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.进入 我的应用，点击目标应用卡片。​\n\n\n4.左侧导航栏处，点击 应用发布 > 分发渠道，进..."
+  },
+  {
+    "id": "document_distribute_use-the-testing-channel",
+    "url": "https://developer-cn.picoxr.com/document/distribute/use-the-testing-channel",
+    "title": "测试应用",
+    "category": "分发上架",
+    "summary": "测试应用\n\n\n对于上传到测试渠道的应用版本，你可以通过添加测试用户来对其进行测试。​\n\n添加测试用户​\n\n你可以在测试渠道中添加测试用户手机号。测试用户收到短信并接受邀请后，可在设备端的资源库中获取最新应用版本的安装推送。​\n\n前提条件​\n\n添加测试用户前，你需要确保测试用户已注册 PICO 帐号。​\n\n重要提示​\n\n如果你是中国大陆区开发者帐号，只能邀请中国大陆区测试用户。如果你是其他地区开发者帐号，只能邀请其他地区测试用户。​\n\n\n每个测试渠道最多可邀请 300 位测试用户（未接受邀请的测试用户也会计入数量）。​\n\n\n操作步骤​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组..."
+  },
+  {
+    "id": "document_native_performance",
+    "url": "https://developer-cn.picoxr.com/document/native/performance",
+    "title": "性能",
+    "category": "Native SDK",
+    "summary": "性能\n\n\nPxr_GetDisplayRefreshRatesAvailable​\n\n函数名： int Pxr_GetDisplayRefreshRatesAvailable(uint32_t* count, float** rateArray)​\n\n\n功能： 获取可使用的屏幕刷新率​\n\n\n参数： count： 可使用的屏幕刷新率个数​\n\n\nrateArray： 可使用的屏幕刷新率​\n\n\n返回值： 0：成功；其他：失败​\n\n\n调用方式：Pxr_GetDisplayRefreshRatesAvailable(&count, &rateArray) // float* rateArray​\n\n\nP..."
+  },
+  {
+    "id": "document_safe-info",
+    "url": "https://developer-cn.picoxr.com/document/safe-info",
+    "title": "网络安全信息披露",
+    "category": "安全信息",
+    "summary": "网络安全信息披露\n\n\nReport Vulnerabilities​\n\nWe welcome potential vulnerability reports from all security researchers to improve the security of our products and services. The following methods are provided for vulnerabilities report:​\n\n Mailbox      ​\n\n security@picoxr.com​\n\n​\n\n\n![](data:image/svg+xml,%3csv..."
+  },
+  {
+    "id": "document_unity-avatar",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar",
+    "title": "关于 PICO Unity Avatar SDK",
+    "category": "Unity SDK",
+    "summary": "关于 PICO Unity Avatar SDK\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272448%27%20height=%27798.4137931034483%27/%3e)\n\n\nPICO Unity Avatar SDK 提供高度可定制的 Avatar 解决方案。SDK 提供了丰富的功能，帮助开发者在应用中打造逼真的 Avatar，提升用户的交互体验。​\n\n应用场景​\n\n社交体验​\n\n\nAvatar 可以在应用中代表用户..."
+  },
+  {
+    "id": "document_unity-avatar_about-ik-driving",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/about-ik-driving",
+    "title": "了解 IK 驱动",
+    "category": "Unity SDK",
+    "summary": "了解 IK 驱动\n\n\nVR 场景中一般将头戴设备和左右手柄作为目标点位进行驱动。IK 驱动功能结合用户输入的目标点位、人体解剖结构和运动学原则，最终通过 IK 算法精确计算每个关节的旋转角度，从而保证 Avatar 动作与用户动作的一致性，使用户能够以更加真实且沉浸的方式与虚拟环境进行互动。​\n\n效果展示​\n\n以下视频中，Avatar 全身跟随用户身体动作而运动的效果。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n ..."
+  },
+  {
+    "id": "document_unity-avatar_auto-height-fit",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/auto-height-fit",
+    "title": "身高自适应",
+    "category": "Unity SDK",
+    "summary": "身高自适应\n\n\n身高自适应功能旨在解决用户真实身高与 Avatar 身高不匹配的问题，从而避免 Avatar 在场景内悬空或持续半蹲。​\n\n技术原理​\n\nSDK 提供身高变动监听功能。你可以注册相应的回调函数。在回调函数中，你可以利用 SDK 内部自动调整后的 Avatar 身高值来调整相机位置，以确保相机始终处于正确的位置。​\n\n由于头戴和左右手柄的跟踪坐标系继承自相机（你可以在 XR Origin 内查看他们之间的层级关系），所以调整相机的位置会同步调整头戴和左右手柄的跟踪位置，从而进一步修正 Avatar 的姿态，即错误的悬空或持续半蹲姿态。​\n\n重要提示​\n\n身高自适应时，以 Avat..."
+  },
+  {
+    "id": "document_unity-avatar_body-tracking",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/body-tracking",
+    "title": "全身动捕",
+    "category": "Unity SDK",
+    "summary": "全身动捕\n\n\n全身动捕功能利用动作捕捉技术，通过收集用户的身体位置和动作信息，实现 Avatar 的全身运动。该功能使用户能够在场景中进行奔跑、踢腿、踩踏等动作，从而丰富用户的动作体验。​\n\n要使用全身动捕功能，需要搭配 PICO 体感追踪器一同使用。PICO 体感追踪器是一款运动追踪配件，能够实时获取用户的身体位置和动作信息。​\n\n本文以 BodyTrackingSample 为例，说明全身动捕功能的用法。​\n\n技术原理​\n\n通过来自头戴、左右手柄、以及佩戴在左右腿部的 PICO 体感追踪器的输入，人体追踪算法可以计算出全身 24 根基础骨骼的位置和姿态信息，从而驱动 Avatar 做出相应..."
+  },
+  {
+    "id": "document_unity-avatar_custom-animation",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/custom-animation",
+    "title": "自定义动画",
+    "category": "Unity SDK",
+    "summary": "自定义动画\n\n\n你可以为 Avatar 定制肢体、手势和表情动画，并配置动画播放规则。​\n\n基本概念​\n\n概念​\n\n\n说明​\n\n\n角色遮罩​\n\n\n角色遮罩（Avatar Mask）用于选择性地控制动画对 Avatar 的作用范围，即指定哪些骨骼或部位会受到动画影响，以及哪些骨骼或部位会被排除在动画之外。通过配置 Avatar Mask，可以实现对动画的精确控制，例如只对 Avatar 的上半身进行动画，或只对特定部位进行动画效果，如头部、手部等。​\n\n\n动画层​\n\n\n动画层（Animation Layer）用于管理动画的播放。可以将不同的动画状态组织在一起，并为每个层级分配不同的权重和优先级。..."
+  },
+  {
+    "id": "document_unity-avatar_custom-hand-pose",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/custom-hand-pose",
+    "title": "自定义手势",
+    "category": "Unity SDK",
+    "summary": "自定义手势\n\n\n自定义手势功能支持导入自定义的手势，然后将其加载至 Avatar 模型的手部，从而驱动 Avatar 手部做出相应的动作。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    \n    \n  \n\n  \n\n\n     播放\n\n    \n    00:00\n    /\n    00:19\n    直播\n    \n      \n    \n      \n        \n      \n      \n     ..."
+  },
+  {
+    "id": "document_unity-avatar_get-started-with-pico-avatar",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/get-started-with-pico-avatar",
+    "title": "入门教程",
+    "category": "Unity SDK",
+    "summary": "入门教程\n\n\n本文介绍如何为应用接入 PICO Unity Avatar SDK，提供环境要求、接入流程、代码示例等信息。​\n\n环境要求​\n\nPICO Unity Avatar SDK 版本：2.1.1 及以上 ​\n\n\nPICO Unity Integration SDK 版本：仅 3.0.0 和 3.0.5​\n\n\nPICO 设备型号：PICO Neo3 系列、PICO 4 系列、PICO 4 Ultra 系列​\n\n\n说明\nAvatar 需要与个人帐号关联。企业版设备无法登录个人帐号，因此不支持 Avatar 服务。​\n\n\nPICO 设备系统版本：5.12.0 及以上​\n\n\nUnity 编辑器..."
+  },
+  {
+    "id": "document_unity-avatar_load-custom-avatars",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/load-custom-avatars",
+    "title": "加载自定义 Avatar",
+    "category": "Unity SDK",
+    "summary": "加载自定义 Avatar\n\n\n若你将应用的 Avatar 服务模式设置为 “私有模式”，则应用内仅可以使用自定义 Avatar。本文介绍如何在 Avatar 服务为 “私有模式” 的应用内加载自定义 Avatar。​\n\n前置条件​\n\n已在 PICO 开发者平台上将应用的 Avatar 服务模式设置为 “私有模式”。若未完成，参考《快速开始》完成该操作。​\n\n\n已在 Avatar 上传工具中配置自定义 Avatar，将其上传至 Avatar 资产平台并发布。若未完成，参考《创建并上传自定义 Avatar》和《管理 Avatar》完成该操作。​\n\n\n操作步骤​\n\n1.获取当前应用的自定义 Avat..."
+  },
+  {
+    "id": "document_unity-avatar_networking",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/networking",
+    "title": "网络数据同步",
+    "category": "Unity SDK",
+    "summary": "网络数据同步\n\n\n多人游戏场景中，同一个房间内的所有角色需要看到其他角色的动作和表情，并允许玩家控制本地 Avatar 与其他远端 Avatar 进行互动。因此，应用需要将本地 Avatar 的动作和表情数据发送给其他玩家，并且接收来自其他玩家的远端 Avatar 的数据。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27600%27%20height=%27276.9911504424779%27/%3e)\n\n\n重要提示​\n\n网络数..."
+  },
+  {
+    "id": "document_unity-avatar_samples",
+    "url": "https://developer-cn.picoxr.com/document/unity-avatar/samples",
+    "title": "示例",
+    "category": "Unity SDK",
+    "summary": "示例\n\n\n本文介绍 PICO Unity Avatar SDK 提供的示例。所有示例基于 PICO 移动端所设计。在实际开发中，你可以将示例中的代码作为参考，了解如何在 PICO 移动端调用接口，实现 SDK 提供的功能。​\n\n示例中的常用字段​\n\n以下为 Avatar 示例中的常用字段：​\n\n字段​\n\n\n说明​\n\n\nAccessToken​\n\n\n用于身份验证和授权的访问令牌，从 Pico.Platform.UserService 获取。​\n\n提示：本文中的示例皆从服务器获取固定的 Access Token。​\n\n\nUserID​\n\n\n用户的唯一标识，从 Pico.Platform.UserS..."
+  },
+  {
+    "id": "document_unity-swan_live-preview-tool",
+    "url": "https://developer-cn.picoxr.com/document/unity-swan/live-preview-tool",
+    "title": "实时预览工具：Live Preview",
+    "category": "Unity SDK",
+    "summary": "实时预览工具：Live Preview\n\n\nLive Preview 是一个实时预览和调试工具，可以在 PICO XR 模式下使用。​\n\n支持预览的内容​\n\n手柄​\n\n\n手势​\n\n\n空间锚点​\n\n\n空间网格​\n\n\n场景标定​\n\n\n使用限制​\n\n仅适用于 Windows 操作系统。​\n\n准备工作​\n\n安装 PICO 开发者中心。​\n\n操作步骤​\n\n1.安装并启动 PICO 开发者中心。​\n\n\n2.使用数据线连接 HMD 和电脑。​\n\n\n3.在 Unity 编辑器内，前往 Edit > Project Settings > XR Plug-in Management > Settings for ..."
+  },
+  {
+    "id": "document_unity_achievements-api-list",
+    "url": "https://developer-cn.picoxr.com/document/unity/achievements-api-list",
+    "title": "接口列表",
+    "category": "Unity SDK",
+    "summary": "接口列表\n\n\n本文罗列 “成就” 服务涉及的主要接口，包括客户端接口和服务端接口，并提供接口功能说明。​\n\n客户端接口​\n\n以下为 AchievementsService 类中封装的函数。若想了解入参和返回值等详细说明，可阅读 API 参考。​\n\n函数​\n\n\n说明​\n\n\nAchievementsService.GetDefinitionsByName​\n\n\n获取指定成就的基础信息，包括成就类型、成就描述、是否解锁等。​\n\n\nAchievementsService.GetAllDefinitions​\n\n\n获取所有成就的基础信息。​\n\n\nAchievementsService.GetProgre..."
+  },
+  {
+    "id": "document_unity_achievements-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/achievements-demo",
+    "title": "Demo",
+    "category": "Unity SDK",
+    "summary": "Demo\n\n\n你可以在 PICO Github 上获取 “GameAPITest” Demo。Demo 包含成就服务的全部接口，可用来进行接口调试。Demo 拥有图形化界面（如下图所示），相关部分位于 DebugPanel 文件夹中。此外，Log 文件夹中包含用于输出日志的脚本文件。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27317.94871794871796%27/%3e)\n\n\n按以下步..."
+  },
+  {
+    "id": "document_unity_achievements-platform-service-setups",
+    "url": "https://developer-cn.picoxr.com/document/unity/achievements-platform-service-setups",
+    "title": "实现流程",
+    "category": "Unity SDK",
+    "summary": "实现流程\n\n\n本文档介绍如何为你的应用接入成就服务。​\n\n重要提示​\n\n目前暂不支持在 Unity 编辑器中测试成就服务。​\n\n前提条件​\n\n已在项目中导入 PICO Unity Integration SDK 并完成项目配置。若未完成，参考以下文档完成该任务：​\n\n导入 SDK​\n\n\n完成项目配置​\n\n\n接入流程​\n\n第一步：创建成就​\n\n在 PICO 开发者平台上为应用创建一个或多个成就。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在 我的应用 页面上，点击目标应用卡片，进入其 概览 页。​\n\n\n3.在左侧导航栏中，点击 平台服务。​\n\n\n你将前往 PPS 开发平台。​\n\n\n4.在左..."
+  },
+  {
+    "id": "document_unity_achievements-service-design",
+    "url": "https://developer-cn.picoxr.com/document/unity/achievements-service-design",
+    "title": "功能设计",
+    "category": "Unity SDK",
+    "summary": "功能设计\n\n\n成就可以帮助你在应用中建立一个正反馈机制。你可以为应用创建一系列成就和奖品，例如奖杯和徽章。玩家在应用内取得阶段性成果后，系统可以向玩家发放对应的奖品。本文为 “成就” 服务的功能设计说明文档，包括成就类型说明、成就数据结构说明、隐藏成就说明等。​\n\n成就类型​\n\n你可以为应用创建简单、计数和完成率类成就。​\n\n类型​\n\n\n说明​\n\n\n简单​\n\n\n简单成就。以单个事件的完成度为解锁标准，完成该事件则可解锁对应的成就。例如，完成新手教程或达到特定等级后，即可解锁一个简单成就。​\n\n\n计数​\n\n\n计数类成就。当计数器达到目标定义值时，则可解锁对应成就。例如，总杀敌人数达到 100 后..."
+  },
+  {
+    "id": "document_unity_achievements-use-cases-and-code-samples",
+    "url": "https://developer-cn.picoxr.com/document/unity/achievements-use-cases-and-code-samples",
+    "title": "场景教学 & 代码示例",
+    "category": "Unity SDK",
+    "summary": "场景教学 & 代码示例\n\n\n本文介绍 “成就服务” 在不同场景下的应用并提供相应的代码示例。​\n\n示例成就​\n\n以下示例中，你预先在 PICO 开发者平台上创建了一个计数类成就，名为“COLLECT_SEVEN_RINGS”（收集 7 枚戒指）。当玩家成功收集 7 枚戒指之后，则解锁成就。否则，游戏持续进行，系统将持续统计并更新玩家的戒指收集情况。代码示例如下：​\n\nC#\n\n\n复制\n\nusing UnityEngine;​\n\n\nusing System.Collections;​\n\n\nusing Pico.Platform;​\n\n\nusing Pico.Platform.Models;​\n\n\n..."
+  },
+  {
+    "id": "document_unity_application-spacewarp",
+    "url": "https://developer-cn.picoxr.com/document/unity/application-spacewarp",
+    "title": "应用空间扭曲",
+    "category": "Unity SDK",
+    "summary": "应用空间扭曲\n\n\n应用空间扭曲 (Application SpaceWarp，AppSW) 是一项能够显著降低渲染延迟、提高性能的功能，可以为 PICO 应用提供额外算力。​\n\n技术原理​\n\n通过使用 AppSW 功能，PICO 应用能以实际屏幕刷新率的一半刷新率来渲染画面，而不会影响显示质量。例如，你的应用可以以 36 FPS 的帧率进行渲染，但仍可以达到 72 FPS 的显示效果。要使用此技术，应用需要在渲染 Eye Buffer（眼部缓冲区）的基础上额外提供 Motion Vector Buffer（运动矢量缓冲区）和 Depth Buffer（深度缓冲区），用于合成新帧。​\n\n\n![]..."
+  },
+  {
+    "id": "document_unity_body-tracking",
+    "url": "https://developer-cn.picoxr.com/document/unity/body-tracking",
+    "title": "全身动捕",
+    "category": "Unity SDK",
+    "summary": "全身动捕\n\n\n全身动捕是一种动作捕捉技术，用于收集用户的身体位置和动作信息，并将其转换为可再现的姿态数据。全身动捕技术能够支持用户在 XR 场景中进行跑、踢、踩、躺、扭腰等动作，丰富用户的动作体验。​\n\nPICO 的全身动捕功能需要结合 PICO 体感追踪器进行使用。PICO 体感追踪器可以获取用户身体位置和动作信息。全身动捕相关的接口会将这些信息转换为多个人体节点的姿态数据，作为应用的输入。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width..."
+  },
+  {
+    "id": "document_unity_build-and-run-the-scene",
+    "url": "https://developer-cn.picoxr.com/document/unity/build-and-run-the-scene",
+    "title": "6. 打包并运行场景",
+    "category": "Unity SDK",
+    "summary": "6. 打包并运行场景\n\n\n预计阅读和完成时间：3 分钟（不包括编译时间）​\n\n\n场景创建完毕后，让我们将其打包为可在 PICO 设备上运行的应用（即 .apk 文件）。​\n\n第一步：切换开发平台​\n\nPICO XR 应用的目标编译平台是 Android 平台。​\n\n1.从上方菜单栏处，选择 File > Build Settings。​\n\n\n2.在 Build Settings 窗口中，从 Platform 列表处选择 Android。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20ver..."
+  },
+  {
+    "id": "document_unity_challenge-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/challenge-demo",
+    "title": "挑战示例",
+    "category": "Unity SDK",
+    "summary": "挑战示例\n\n\n你可以在 PICO GitHub 上获取 Chanllenges Demo，然后在 Unity 编辑器中打开 Demo，调试 “挑战” 服务接口。Demo 说明如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27315.3846153846154%27/%3e)\n\n\n编号​\n\n\n说明​\n\n\n1​\n\n\n用于定义 pageIndex 和 pageSize 参数。在此处可输入想查询的挑..."
+  },
+  {
+    "id": "document_unity_challenges",
+    "url": "https://developer-cn.picoxr.com/document/unity/challenges",
+    "title": "挑战",
+    "category": "Unity SDK",
+    "summary": "挑战\n\n\n挑战（Challenge）可在玩家间创造趣味性竞争，增强玩家之间的互动。开发者和玩家都可以为应用创建挑战，配置挑战信息（包括名称、可见性、开始和结束时间），然后邀请好友参与挑战，玩家也可以参与平台所创建的官方挑战。挑战为异步进行，即参与者无需同时上线进行挑战。​\n\n功能说明​\n\n获取挑战信息​\n\n创建挑战时，可配置挑战的可见性。若挑战为公开可见，创建后将在应用中进行展示。用户可浏览挑战列表和具体的挑战信息。相关接口如下：​\n\n主动加入/离开挑战​\n\n创建挑战后，用户可浏览挑战，并选择感兴趣的挑战加入。若不想继续某一挑战，可退出。​\n\n邀请好友加入挑战​\n\n用户可邀请好友加入挑战，包括..."
+  },
+  {
+    "id": "document_unity_compatibility-and-porting-guide-for-mr-features",
+    "url": "https://developer-cn.picoxr.com/document/unity/compatibility-and-porting-guide-for-mr-features",
+    "title": "MR 功能兼容性和迁移说明",
+    "category": "Unity SDK",
+    "summary": "MR 功能兼容性和迁移说明\n\n\n本文为 MR 功能兼容性和迁移说明。你可以参考本文档将项目中 2.5.0 及更早版本的 MR 接口升级为 3.0.0 版本。​\n\n相关提示​\n\n由于 SDK 3.0.0 版本中的 MR 功能重构不涉及视频透视，所以本文不讨论视频透视功能的兼容性。​\n\n兼容性说明​\n\n以下为 PICO 4 和 PICO 4 Ultra 设备对 SDK 2.5.0 或更早版本及 3.0.0 版本中 MR 接口的支持情况。​\n\nSDK 版本​\n\n\nPICO 4​\n\n\nPICO 4 Ultra​\n\n\n2.5.0 及更早版本​\n\n\n支持​\n\n\n不支持​\n\n\n3.0.0​\n\n\n仅支持空间锚..."
+  },
+  {
+    "id": "document_unity_complete-project-settings",
+    "url": "https://developer-cn.picoxr.com/document/unity/complete-project-settings",
+    "title": "4. 完成项目配置",
+    "category": "Unity SDK",
+    "summary": "4. 完成项目配置\n\n\n预计阅读和完成时间：8 分钟​\n\n\n本文介绍如何完成必要的项目配置，以保证你的应用能成功接入 XR 和 OpenXR 能力，完成构建并在 PICO 设备上正常运行。​\n\nSDK 导入完成后，Unity 会弹出 PICO Integration SDK 窗口。你可以点击 Apply All 完成项目配置。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272160%27%20height=%271380.98360..."
+  },
+  {
+    "id": "document_unity_content-detection",
+    "url": "https://developer-cn.picoxr.com/document/unity/content-detection",
+    "title": "内容安全",
+    "category": "Unity SDK",
+    "summary": "内容安全\n\n\n应用和游戏必须遵循其发行地区的法律法规，否则可能面临罚款、下架、封禁等惩罚措施。PICO 平台服务提供 “内容安全” 服务。​\n\n应用场景​\n\nSDK 支持检测文本内容中的敏感词。检测对象包括用户昵称、房间名称、聊天消息等。​\n\n重要提示​\n\n“内容安全” 服务仅在中国大陆地区可用。​\n\n检测能力说明​\n\n“内容安全” 服务包含敏感词检测、策略检测、模型检测三部分。三部分相互配合，在保证玩家可以正常表达自身的同时，最大可能地限制恶意 UGC 内容的发布。​\n\n检测能力​\n\n\n说明​\n\n\n敏感词检测​\n\n​\n\n\n检测文本中的敏感词，对含有敏感词的文本进行拦截，可识别涉及政治、色情等..."
+  },
+  {
+    "id": "document_unity_content-protection",
+    "url": "https://developer-cn.picoxr.com/document/unity/content-protection",
+    "title": "内容保护",
+    "category": "Unity SDK",
+    "summary": "内容保护\n\n\n开启内容保护后，若用户在应用内截屏、录屏或投屏，相关画面将呈现为黑色。​\n\n开启步骤​\n\n1.在 Unity 编辑器中打开已有场景或新建一个场景。​\n\n\n2.为场景添加 XR Origin。若场景中已存在 XR Origin，则跳过此步骤。若未升级 XR Interaction Toolkit 至最新版本，则对象名称为 XR Rig。XR Interaction Toolkit 升级步骤可参考《快速开始》指南。​\n\n\n3.选中 XR Origin，然后为其添加 PXR_Manager 脚本。​\n\n\n4.勾选 Use Content Protect。​\n\n\n![](data:ima..."
+  },
+  {
+    "id": "document_unity_content-review-for-mainland-china",
+    "url": "https://developer-cn.picoxr.com/document/unity/content-review-for-mainland-china",
+    "title": "中国大陆应用内容准则",
+    "category": "Unity SDK",
+    "summary": "中国大陆应用内容准则\n\n\n如果您的应用计划在中国大陆地区上线，请您详细阅读本页内容。​\n\n如果您的应用计划在非中国大陆地区上线，请您详细阅读此文档。​\n\n如果您的应用在上架和运营过程中，违反其中的相关要求和规定，可能会面临应用下架、限期整改、帐号冻结等处罚。​\n\n提示\n若主管部门下发停止开发者或应用服务、下架或整改应用等要求时，则按相关部门条例执行。​\n\n\n以上处理措施适用于应用所显示或跳转到的任何内容，包括应用广告及用户生成的内容，以及开发者帐号名下公开显示或跳转到的任何内容，包括开发者名称及开发者网址。​\n\n\n中国大陆内容安全​\n\n中国大陆游戏内容安全​\n\n游戏中不能含有发布、传送、传播、..."
+  },
+  {
+    "id": "document_unity_content-review-for-non-mainland-china",
+    "url": "https://developer-cn.picoxr.com/document/unity/content-review-for-non-mainland-china",
+    "title": "非中国大陆应用内容准则",
+    "category": "Unity SDK",
+    "summary": "非中国大陆应用内容准则\n\n\n如果您的应用计划在非中国大陆地区上线，请您详细阅读本页内容。​\n\n如果您的应用计划在中国大陆地区上线，请您详细阅读此文档。​\n\n如果您的应用在上架和运营过程中，违反其中的相关要求和规定，可能会面临应用下架、限期整改、帐号冻结等处罚。​\n\n提示\n若主管部门下发停止开发者或应用服务、下架或整改应用等要求时，则按相关部门条例执行。​\n\n\n以上处理措施适用于应用所显示或跳转到的任何内容，包括应用广告及用户生成的内容，以及开发者帐号名下公开显示或跳转到的任何内容，包括开发者名称及开发者网址。​\n\n\n简介​\n\nPICO最重视安全性、多样性、包容性和真实性。我们鼓励开发者发挥创造..."
+  },
+  {
+    "id": "document_unity_create-a-developer-account",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-a-developer-account",
+    "title": "注册开发者帐号",
+    "category": "Unity SDK",
+    "summary": "注册开发者帐号\n\n\n若需要在 PICO 开发者平台管理你的组织和应用，首先需要创建一个 PICO 开发者帐号。本文介绍如何注册开发者帐号，修改帐号密码和邮箱地址。​\n\n注册帐号​\n\n将应用发布到 PICO 商店前，你需要在 PICO 开发者平台创建免费的开发者帐号并登录具体步骤如下：​\n\n1.前往 PICO 开发者平台。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27900%27%20height=%27493.8628158844..."
+  },
+  {
+    "id": "document_unity_create-a-developer-account-organization-and-app",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-a-developer-account-organization-and-app",
+    "title": "1. 创建开发者帐号、组织和应用",
+    "category": "Unity SDK",
+    "summary": "1. 创建开发者帐号、组织和应用\n\n\n预计阅读和完成时间：6 分钟（不包括组织资质认证部分）​\n\n\n本文介绍如何在 PICO 开发者平台上注册开发者帐号、创建组织、创建应用。​\n\n第一步：注册 PICO 开发者帐号​\n\n你需要注册一个 PICO 开发者帐号，以便在 PICO 开发者平台管理应用。对于中国大陆地区，目前仅支持通过手机号进行注册。​\n\n1.前往 PICO 开发者平台。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27524..."
+  },
+  {
+    "id": "document_unity_create-an-app",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-an-app",
+    "title": "创建应用",
+    "category": "Unity SDK",
+    "summary": "创建应用\n\n\n本文档介绍如何在 PICO 开发者平台上创建一个应用。​\n\n前置条件​\n\n创建应用前，你需要确认：​\n\n已注册开发者账户。​\n\n\n已创建组织。​\n\n\n创建应用​\n\n创建组织后，你可以创建新的应用。具体步骤如下：​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.在左侧导航栏中，选择 我的应用。​\n\n\n你将进入 我的应用 页。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272520%27%20..."
+  },
+  {
+    "id": "document_unity_create-an-xr-scene",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-an-xr-scene",
+    "title": "5. 创建一个 XR 场景",
+    "category": "Unity SDK",
+    "summary": "5. 创建一个 XR 场景\n\n\n预计阅读和完成时间：15 分钟​\n\n\n本文档介绍如何创建一个包含 XR 摄像机、地面、手柄和射线的基础 XR 场景（下图所示）。此外，文档也会介绍用户权限校验和场景预览相关内容。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271920%27/%3e)\n\n\n第一步：导入 XR Interaction Toolkit 提供的示例文件​\n\n搭建基础 XR 场景需要用到..."
+  },
+  {
+    "id": "document_unity_create-and-debug-adb-commands",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-and-debug-adb-commands",
+    "title": "创建和调试 adb 命令",
+    "category": "Unity SDK",
+    "summary": "创建和调试 adb 命令\n\n\n你可以使用 PDC 工具来调试系统默认命令或创建并调试自定义命令。​\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n调试系统默认命令​\n\nPDC 工具提供以下默认 adb 命令：​\n\n功能​\n\n\n命令​\n\n\n开启/关闭 Wi-Fi​\n\n\n开启：adb shell svc wifi enable​\n\n关闭：adb shell svc wifi disable​\n\n\n开启/关闭静音​\n\n\n开启：adb shell media volume --..."
+  },
+  {
+    "id": "document_unity_create-interactive-ui",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-interactive-ui",
+    "title": "实现手柄射线和画布间的交互",
+    "category": "Unity SDK",
+    "summary": "实现手柄射线和画布间的交互\n\n\nPICO 应用中的所有 UI 元素须添加至画布（Canvas）上进行展示。此文档介绍如何在场景内创建一个画布，并实现手柄射线和画布之间的交互。​\n\n操作步骤​\n\n创建交互性 UI 的步骤如下：​\n\n1.在 Unity 编辑器中打开项目。​\n\n\n2.在 Hierarchy 窗口中，点击 + > XR > UI Canvas。​\n\n\n场景中新增 Canvas 对象。​\n\n\n3.选中 Canvas。​\n\n\nInspector 窗口中显示配置 Canvas 对象挂载的脚本和组件。​\n\n\n4.在 Canvas 面板处，将 Render Mode 设置为 World Spa..."
+  },
+  {
+    "id": "document_unity_create-organization",
+    "url": "https://developer-cn.picoxr.com/document/unity/create-organization",
+    "title": "管理组织",
+    "category": "Unity SDK",
+    "summary": "管理组织\n\n\n本文介绍如何在 PICO 开发者平台中创建组织、编辑组织基础信息、转让组织、退出组织。​\n\n在 PICO 开发者平台中，组织是指在 PICO 商店发布应用的主体。组织名称将被默认作为发行商，显示在 PICO 商店中的应用详情页面。一个开发者帐号可创建多个组织。​\n\n重要提示​\n\n对于民办非企业单位（例如学校），创建组织时需将开发者类型设置为企业开发者，然后完成主体资质认证和对公验证。​\n\n前置条件​\n\n创建组织前，你需要确保已注册开发者帐号。​\n\n创建组织并完成资质认证（中国大陆地区）​\n\n若你的 PICO 开发者账号注册地区为中国大陆，参考以下步骤创建组织并完成资质认证。​\n\n..."
+  },
+  {
+    "id": "document_unity_dlc-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/dlc-demo",
+    "title": "可下载内容（DLC）示例",
+    "category": "Unity SDK",
+    "summary": "可下载内容（DLC）示例\n\n\n你可以在 PICO GitHub 上获取 DLC Demo。该 Demo 展示了 DLC 服务的基本用法，界面如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27362.8205128205129%27/%3e)\n\n\n前置条件​\n\n设备的 ROM 版本为 4.8.0 或以上。​\n\n\n初始化平台服务。​\n\n\n操作步骤​\n\n顶部操作栏使用说明如下：​\n\nUI​\n\n\n说..."
+  },
+  {
+    "id": "document_unity_download-developer-tools",
+    "url": "https://developer-cn.picoxr.com/document/unity/download-developer-tools",
+    "title": "下载开发资源",
+    "category": "Unity SDK",
+    "summary": "下载开发资源\n\n\n你可以在 PICO 开发者中心的 下载中心 模块获取开发资源，包括开发者工具、SDK 和示例。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27837%27%20height=%27445%27/%3e)\n\n\n开发者工具​\n\n工具概览​\n\n名称​\n\n\n说明​\n\n\nRenderDoc for PICO​\n\n\nRenderDoc for PICO 是一款图像分析和调试工具，可以帮助你调试应用中目标帧、追踪渲染阶段、分析绘..."
+  },
+  {
+    "id": "document_unity_download-streaming-service",
+    "url": "https://developer-cn.picoxr.com/document/unity/download-streaming-service",
+    "title": "安装串流服务",
+    "category": "Unity SDK",
+    "summary": "安装串流服务\n\n\n通过串流服务，你可以监控 PICO 设备的性能数据。若你使用的是 Windows 操作系统，还可以搭配 PICO Unity Live Preview Plugin 来实时预览 Unity 项目。​\n\n安装串流服务的步骤如下：​\n\n1.使用 USB 数据线连接 PC 和 PICO 设备。​\n\n\n2.打开 PDC 工具。​\n\n\n3.从左侧导航栏中，选择 下载中心。​\n\n\n4.在 工具包 页面，根据设备型号选择对应版本的串流服务：​\n\n\nProject Swan 设备：选择 串流服务 for Swan。​\n\n\n其他设备型号：选择 串流服务。​\n\n\n![](data:image/s..."
+  },
+  {
+    "id": "document_unity_enable-interactions-between-hands-and-3d-objects-using-xr-interaction-toolkit",
+    "url": "https://developer-cn.picoxr.com/document/unity/enable-interactions-between-hands-and-3d-objects-using-xr-interaction-toolkit",
+    "title": "使用 XR Interaction Toolkit 实现手和 3D 物体交互",
+    "category": "Unity SDK",
+    "summary": "使用 XR Interaction Toolkit 实现手和 3D 物体交互\n\n\nXR Interaction Toolkit 插件提供了手势交互的示例工程（Hands Interaction Demo）。本文介绍如何在你的 Unity 项目中适配该示例工程提供的交互方式，从而实现手和 3D 物体之间的交互。​\n\n效果展示​\n\n用手抓取物体，调整物体位置和大小等。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    ..."
+  },
+  {
+    "id": "document_unity_eye-tracking",
+    "url": "https://developer-cn.picoxr.com/document/unity/eye-tracking",
+    "title": "眼动追踪",
+    "category": "Unity SDK",
+    "summary": "眼动追踪\n\n\n通过眼动追踪功能，可在应用中实时追踪用户的注视点。眼动追踪本质上是一种传感器技术，可将用户的眼部移动转换为数据流，包含瞳距、双目注视向量以及注视点，作为设备的输入。设备通过对数据流进行解码，向用户实时呈现其眼球的注视画面。​\n\n眼动追踪技术可大大提升应用画面的流畅性，减轻 VR 应用使用中可能导致的眩晕感。​\n\n环境要求​\n\n以下为眼动追踪相关功能的环境要求。​\n\n提示\n眼动追踪相关接口在 SDK 2.3.0 版本进行了升级改造，推荐你升级 SDK 至 2.3.0 或以上版本、升级 PICO 设备系统至 5.7.0 或以上版本使用最新的眼动追踪接口。​\n\n\n功能​\n\n\nPICO ..."
+  },
+  {
+    "id": "document_unity_formal-app",
+    "url": "https://developer-cn.picoxr.com/document/unity/formal-app",
+    "title": "发布正式应用",
+    "category": "Unity SDK",
+    "summary": "发布正式应用\n\n\n上传应用版本至分发渠道并编辑应用信息后，你可以填写应用提交信息，将应用提交审核，最终发布应用。本文档介绍如何首次发布正式应用。​\n\n基本概念​\n\n发布应用前，你需要了解即将上线应用和正式应用的概念，以选择合适的应用类型。​\n\n即将上线应用：应用在 PICO 商店还未正式上线，但是确定会在未来某个时间（段）上线。即将上线应用无需构建版本，当审核通过并上线后，用户可在 PICO 商店预约该应用，并在正式应用上架后得到通知，但无法购买和下载。其作用是，你可以在应用上线前进行公开宣传和传播，提前锁定目标用户，为正式应用的上线预热。​\n\n正式应用：在 PICO 商店正式上线的应用。如果..."
+  },
+  {
+    "id": "document_unity_hand-tracking",
+    "url": "https://developer-cn.picoxr.com/document/unity/hand-tracking",
+    "title": "接入手势追踪",
+    "category": "Unity SDK",
+    "summary": "接入手势追踪\n\n\n手势追踪功能将用户的手部动作作为 PICO 设备的输入。开启后，PICO 系统会实时跟踪用户手部 26 个关节点的位置。将手部作为应用的主要输入源时，不同的手部姿态会触发不同的事件，例如：当大拇指指尖与食指指尖捏合时，会启用射线指针（即 Ray Pointer，作用等同于手柄射线）。用户可使用射线指针进行点击、选中、拖放等操作。你可以使用手势生成器为应用创建不同的手势，例如：戳、捏、握等，并为手势配置不同的事件，丰富交互体验。​\n\n环境要求​\n\nPICO 设备型号：PICO Neo3 系列、PICO 4 系列 和 PICO 4 Ultra 系列（手部模型自适应功能仅支持 PI..."
+  },
+  {
+    "id": "document_unity_hardware-and-software-requirements",
+    "url": "https://developer-cn.picoxr.com/document/unity/hardware-and-software-requirements",
+    "title": "硬件和软件要求",
+    "category": "Unity SDK",
+    "summary": "硬件和软件要求\n\n\n本文档介绍 PICO 应用开发的硬件和软件要求。​\n\nPICO 设备​\n\n型号​\n\n使用 PICO Neo3 系列、PICO 4 系列和 PICO 4 Ultra 系列设备。下表为 SDK 各功能的设备型号要求。√ 表示支持该设备型号，ⅹ 表示不支持。​\n\nSDK 功能​\n\n\n​\n\n\nPICO Neo3 系列​\n\n\n​\n\n\n​\n\n\nPICO 4 系列​\n\n\n​\n\n\n​\n\n\nPICO 4 Ultra​\n\n\n​\n\n\n​\n\n\nPICO Neo3​\n\n\nPICO Neo3 Pro​\n\n\nPICO Neo3 Pro Eye​\n\n\nPICO 4​\n\n\nPICO 4 Pro​\n\n\nPIC..."
+  },
+  {
+    "id": "document_unity_how-to-get-app-access-token",
+    "url": "https://developer-cn.picoxr.com/document/unity/how-to-get-app-access-token",
+    "title": "如何获取应用的访问令牌（Access Token）？",
+    "category": "Unity SDK",
+    "summary": "如何获取应用的访问令牌（Access Token）？\n\n\n1.登录 PICO 开发者平台。​\n\n\n2.点击目标应用的卡片，进入其概览页。​\n\n\n3.从左侧导航栏处，选择 平台服务 > API 测试。​\n\n\n4.在 授权管理 字段处，选择授权类型，然后点击 获取 Access Token 按钮。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272512%27%20height=%271078.3523573200991%27/%3e)\n..."
+  },
+  {
+    "id": "document_unity_iap-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/iap-demo",
+    "title": "应用内购（IAP）示例",
+    "category": "Unity SDK",
+    "summary": "应用内购（IAP）示例\n\n\n你可以在 PICO Github 上获取 IAP Demo。Demo 集成了应用内购服务的所有接口，并展示了接口的基本实现原理。你可以使用 Demo 来调试 IAP 服务。Demo 的 UI 界面如下图所示：​\n\n左侧面板展示可购买的商品列表​\n\n\n右侧面板展示已购买的商品列表​\n\n\n底部面板展示接口调用日志​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27542%27%20height=%27542%27..."
+  },
+  {
+    "id": "document_unity_import-the-sdk",
+    "url": "https://developer-cn.picoxr.com/document/unity/import-the-sdk",
+    "title": "3. 导入 SDK",
+    "category": "Unity SDK",
+    "summary": "3. 导入 SDK\n\n\n预计阅读和完成时间：4 分钟​\n\n\nPICO Unity Integration SDK 是 PICO 官方基于 Unity XR 提供的开发工具，其中包含开发 PICO XR 应用所需的功能、组件、插件和脚本。本文档介绍如何在 Unity Hub 中创建项目，然后在项目中导入 SDK。​\n\n第一步：创建项目​\n\n导入 SDK 前，需要在 Unity Hub 中创建项目。步骤如下：​\n\n1.在 Unity Hub 主页，点击 Projects > New Project。​\n\n\n你将进入创建项目页。​\n\n\n2.选择一个 Unity 提供的模板。在这个入门教程中，选择 3..."
+  },
+  {
+    "id": "document_unity_initialization",
+    "url": "https://developer-cn.picoxr.com/document/unity/initialization",
+    "title": "初始化",
+    "category": "Unity SDK",
+    "summary": "初始化\n\n\n你可以通过同步初始化和异步初始化两种方式来初始化平台服务。无论采用哪种方式，都需确保在初始化成功后再调用其他平台服务接口。 ​\n\n初始化平台服务​\n\n同步初始化 ​\n\n调用 CoreService.Initialize() 同步初始化平台服务。若同步初始化失败，则会抛出异常，需要在 catch 部分进行错误处理。 ​\n\n提示​\n\n同步初始化过程中涉及到网络请求，使用该方式可能会导致应用启动时短暂卡顿。​\n\n\nC#\n\n\n复制\n\ntry​\n\n\n{​\n\n\n    CoreService.Initialize();​\n\n\n    UserService.GetLoggedInUser()...."
+  },
+  {
+    "id": "document_unity_late-latching",
+    "url": "https://developer-cn.picoxr.com/document/unity/late-latching",
+    "title": "延迟锁定",
+    "category": "Unity SDK",
+    "summary": "延迟锁定\n\n\n延迟锁定（Late Latching）是一种降低运动的光子延迟（motion-to-photon latency，MTP）的技术。运动的光子延迟是指从用户开始运动，一直到对应的图像发生变化、并通过头显映射到人眼上面的全部时间。在画面传输过程中，Late Latching 可以帮助应用消除 1 帧的头戴和手柄动作延迟。若你既需要保证画面渲染质量，又需要尽可能地降低画面延迟，则可以为应用开启 Late Latching。​\n\n环境要求​\n\n设备型号：PICO Neo3 系列、PICO 4 系列、PICO 4 Ultra 系列​\n\n\nPICO 设备系统版本：5.6.0 及以上​\n\n\n原..."
+  },
+  {
+    "id": "document_unity_leaderboards-api-list",
+    "url": "https://developer-cn.picoxr.com/document/unity/leaderboards-api-list",
+    "title": "接口列表",
+    "category": "Unity SDK",
+    "summary": "接口列表\n\n\n本文罗列 “排行榜” 服务涉及的主要接口，包括客户端接口和服务端接口，并提供接口功能说明。​\n\n客户端接口​\n\n下表罗列 LeaderboardService 类中封装的接口。若想了解更多接口说明，可阅读 API 参考。​\n\n接口​\n\n\n说明​\n\n\nLeaderboardService.Get​\n\n\n获取指定排行榜的信息。​\n\n\nLeaderboardService.GetEntries​\n\n\n获取排行榜的条目数据，包括排行榜条目的显示分数、排行榜条目的补充数据、排行榜条目的ID、排行榜条目的排位等。​\n\n\nLeaderboardService.GetEntriesAfterRa..."
+  },
+  {
+    "id": "document_unity_leaderboards-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/leaderboards-demo",
+    "title": "Demo",
+    "category": "Unity SDK",
+    "summary": "Demo\n\n\n你可以在 PICO Github 上获取 “GameAPITest” Demo。Demo 包含排行榜服务的全部接口，可用来进行接口调试。Demo 拥有图形化界面（如下图所示），相关部分位于 DebugPanel 文件夹中。此外，Log 文件夹中包含用于输出日志的脚本文件。 ​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27330.7692307692308%27/%3e)\n\n\n使用条..."
+  },
+  {
+    "id": "document_unity_leaderboards-parameter-details",
+    "url": "https://developer-cn.picoxr.com/document/unity/leaderboards-parameter-details",
+    "title": "参数详解",
+    "category": "Unity SDK",
+    "summary": "参数详解\n\n\n获取排行榜条目时，需传入 filter、startAt、pageSize 和 pageIdx 参数。​\n\n参数的定义和枚举说明见 “参数说明” 部分。​\n\n\n若想了解 filter 和 startAt 参数共同定义的返回结果范围，可参考 “filter & startAt 组合” 部分。​\n\n\n若想了解组合使用 startAt、pageSize 和 pageIdx 参数的返回情况和返回结果举例说明，可参考 “startAt、pageSize & pageIdx 组合” 部分。​\n\n\n参数说明​\n\n以下为参数 filter、startAt、pageSize 和 pageIdx 的含..."
+  },
+  {
+    "id": "document_unity_leaderboards-platform-service-setups",
+    "url": "https://developer-cn.picoxr.com/document/unity/leaderboards-platform-service-setups",
+    "title": "实现流程",
+    "category": "Unity SDK",
+    "summary": "实现流程\n\n\n本文档介绍如何在应用内实现排行榜服务。​\n\n重要提示​\n\n目前暂不支持在 Unity 编辑器中测试排行榜服务。​\n\n前提条件​\n\n已在项目中导入 PICO Unity Integration SDK 并完成项目配置。若未完成，参考以下文档完成该任务：​\n\n导入 SDK​\n\n\n完成项目配置​\n\n\n实现流程​\n\n第一步：创建排行榜 ​\n\n在 PICO 开发者平台上为应用创建一个或多个排行榜，并根据实际需求配置排行榜参数。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在 我的应用 页面上，点击目标应用卡片，进入其 概览 页。​\n\n\n3.在左侧导航栏中，点击 平台服务。 ​\n\n\n你将..."
+  },
+  {
+    "id": "document_unity_leaderboards-service-design",
+    "url": "https://developer-cn.picoxr.com/document/unity/leaderboards-service-design",
+    "title": "功能设计",
+    "category": "Unity SDK",
+    "summary": "功能设计\n\n\n排行榜是应用内基础且重要的功能之一，可以从多维度展示玩家在应用中的排名，激发玩家间的趣味性竞争。本文为 “排行榜” 服务的功能设计说明文档，涉及排行榜标识、排行榜条目、排行榜超越通知等。​\n\n排行榜标识​\n\nAPI Name 是排行榜的唯一标识，在创建排行榜时进行配置。在获取排行榜信息以及获取和更新排行榜条目时，你可以根据 API Name 指定目标排行榜。​\n\n排行榜条目​\n\n每个用户在一个排行榜中仅拥有一个条目，条目与用户 ID 关联，默认保留和展示用户的最好成绩。你可以将排行榜服务与成就服务进行联动，当用户取得特定的成绩或者排名时，为其解锁相应的成就。​\n\n排行榜超越通知​..."
+  },
+  {
+    "id": "document_unity_leaderboards-use-cases-and-code-samples",
+    "url": "https://developer-cn.picoxr.com/document/unity/leaderboards-use-cases-and-code-samples",
+    "title": "场景教学 & 代码示例",
+    "category": "Unity SDK",
+    "summary": "场景教学 & 代码示例\n\n\n本文档具体介绍 “排行榜” 服务的使用场景并提供对应的代码示例。​\n\n获取排行榜信息​\n\n你可以调用 LeaderboardService.Get 接口获取应用内的排行榜信息，返回数据包括排行榜的 API Name、与排行榜关联的 Destination、排行榜的条目总数。​\n\nC#\n\n\n复制\n\nLeaderboardService.Get(\"排行榜的 API Name\").OnComplete(OnLeaderboardGet);​\n\n\n​\n\n\nvoid OnLeaderboardGet(Message<LeaderboardList> message)​\n\n\n{..."
+  },
+  {
+    "id": "document_unity_manage-member",
+    "url": "https://developer-cn.picoxr.com/document/unity/manage-member",
+    "title": "管理组织成员",
+    "category": "Unity SDK",
+    "summary": "管理组织成员\n\n\n组织中的成员有不同的角色，对应不同的管理权限。PICO 开发者平台支持 5 类角色：组织所有者、组织管理员、应用管理员、财务管理员、数据管理员。角色的具体操作权限请参考本文末尾 “角色权限” 部分。本文介绍如何在 PICO 开发者平台中管理组织内的成员，包括邀请成员、编辑成员信息、移除成员。​\n\n邀请成员​\n\n组织所有者和组织管理员可以邀请其他 PICO 开发者成为组织的新成员。​\n\n邀请其他开发者时，有如下限制：​\n\n若组织所有者的帐号为中国大陆区，则只能邀请中国大陆区帐号（中国大陆区手机号）加入组织；​\n\n\n若组织所有者为非中国大陆区帐号（邮箱帐号），则只可以邀请非中国大..."
+  },
+  {
+    "id": "document_unity_monitor-device-performance",
+    "url": "https://developer-cn.picoxr.com/document/unity/monitor-device-performance",
+    "title": "监测设备性能",
+    "category": "Unity SDK",
+    "summary": "监测设备性能\n\n\nPDC 工具支持在 PC 端实时监测设备的性能指标。你可以选择需监测的指标，为指标配置阈值预警规则。其中，阈值预警是 PDC 工具提供的指标数据异常提示机制。为指标配置阈值预警规则后，当该指标满足预警规则时，阈值预警 面板处将显示该指标、报警次数、对应的预警规则。​\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n操作步骤​\n\n体验完整的性能指标配置和监测流程。​\n\n第一步：启用需监测指标 ​\n\n选择需在 性能监测 面板上展示的指标。​\n\n1.在左侧导航..."
+  },
+  {
+    "id": "document_unity_object-tracking",
+    "url": "https://developer-cn.picoxr.com/document/unity/object-tracking",
+    "title": "独立追踪",
+    "category": "Unity SDK",
+    "summary": "独立追踪\n\n\nPICO 体感追踪器（正式版）可被绑定于物体上进行位置追踪。在独立追踪模式下，如已连接配对的体感追踪器在 PICO VR 一体机的可见范围内，则可实时追踪并输出体感追踪器的 6DoF 信息，用于追踪体感追踪器本体或绑定的物体。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27408%27%20height=%27412%27/%3e)\n\n\n应用场景​\n\n以下为 “独立追踪” 功能的部分应用场景。这些场景需要开发者自行开发..."
+  },
+  {
+    "id": "document_unity_optimize-buffer-discards",
+    "url": "https://developer-cn.picoxr.com/document/unity/optimize-buffer-discards",
+    "title": "缓冲区丢弃优化",
+    "category": "Unity SDK",
+    "summary": "缓冲区丢弃优化\n\n\n缓冲区丢弃优化（Optimize Buffer Discards）可用来降低功耗，提升应用性能。启用后，深度缓冲区的内容将被丢弃，不会被解析；MSAA 颜色缓冲区将被解析，不会在渲染后被存储。​\n\n环境要求​\n\nPICO 设备型号：PICO Neo3 系列、PICO 4 系列、PICO 4 Ultra 系列​\n\n\nPICO 设备系统版本：5.3.0 及以上​\n\n\n图形接口：Vulkan​\n\n\n开启步骤​\n\n1.在 Unity 编辑器中打开一个场景或创建一个新场景。​\n\n\n2.前往 Edit > Project Settings > XR Plug-in Management..."
+  },
+  {
+    "id": "document_unity_overview",
+    "url": "https://developer-cn.picoxr.com/document/unity/overview",
+    "title": "PICO XR 检查（PXRC）指南",
+    "category": "Unity SDK",
+    "summary": "PICO XR 检查（PXRC）指南\n\n\n《PICO XR 检查指南》旨在帮助PICO开发者快速了解PICO消费者商店的审核标准，确保其应用符合PICO的上架要求。并帮助开发者构建高质量的应用，为用户带来更好的体验。​\n\nPICO XR 检查主要分为应用信息、应用内容以及应用功能的检查。​\n\n为保障您的应用按计划顺利上架和分发，请为应用首次上线前的审核预留充足的时间。​\n\n应用信息审核标准​\n\n您在上传审核应用（包括但不限于包体、IAP、DLC等）时需提供完善和满足下列要求的应用信息，包括但不限于应用名称、应用图标、应用介绍（包括一句话简介、新版本特性）、应用截图和视频、应用分类、语言、内容分..."
+  },
+  {
+    "id": "document_unity_pc-end-debugging-tool",
+    "url": "https://developer-cn.picoxr.com/document/unity/pc-end-debugging-tool",
+    "title": "PC 端调试工具",
+    "category": "Unity SDK",
+    "summary": "PC 端调试工具\n\n\nPC 端调试工具简化了 PICO 平台服务的调试流程。通过使用该工具，你可以直接在 PC 上调试大部分 PICO 平台服务，而无需反复构建 APK 文件并安装到设备上进行调试。目前支持调试以下服务：帐号&好友、语音聊天、社交互动、多人游戏、应用内购（IAP）。​\n\n环境要求​\n\nWindows 操作系统。​\n\n注意事项​\n\n若需在短时内进行多次调试，为保证上一次调试所创建的进程完全退出，请确保在关闭调试界面至少 5 秒后再次点击 运行 按钮开启。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2..."
+  },
+  {
+    "id": "document_unity_pdc-basic-info",
+    "url": "https://developer-cn.picoxr.com/document/unity/pdc-basic-info",
+    "title": "PICO 开发者中心快速开始",
+    "category": "Unity SDK",
+    "summary": "PICO 开发者中心快速开始\n\n\n提示\n若你使用的是 PICO Unreal Integration SDK，请阅读此文档。​\n\n\nPICO 开发者中心（PICO Developer Center，下文简称 PDC 工具）是集成 ADB 指令调试工具、实时预览工具等核心工具的开发者服务平台。你可以通过 PDC 工具快速管理、开发、调试你的应用。​\n\n环境要求​\n\n操作系统：Windows 10 20H2 及以上、macOS Intel、macOS Apple Silicon​\n\n\nCPU：Intel Core i5-4590 / AMD Fx8350 及以上​\n\n\nRAM：8GB 及以上​\n\n..."
+  },
+  {
+    "id": "document_unity_pdc-troubleshooting",
+    "url": "https://developer-cn.picoxr.com/document/unity/pdc-troubleshooting",
+    "title": "PDC 问题排查指南",
+    "category": "Unity SDK",
+    "summary": "PDC 问题排查指南\n\n\n本文档介绍使用 PICO Developer Center 工具时可能遇到的问题及解决方法。​\n\n客户端问题​\n\nPICO 设备无法连接 PDC 工具​\n\n如果你无法成功连接 PICO 设备与 PDC 工具，请参考以下步骤：​\n\n1.确认你的 PICO 设备系统版本为 5.11.0 或以上版本，使用的 SDK 为 2.5.0 或以上版本。​\n\n\n2.检查 USB 连接线是否存在端口松动、线材破损等问题。​\n\n\n如何获取 PDC 日志​\n\n按照以下路径获取 PDC 日志：​\n\n操作系统​\n\n\n日志路径​\n\n\nWindows​\n\n\nPDC：C:\\Users\\${user}..."
+  },
+  {
+    "id": "document_unity_pico-building-blocks",
+    "url": "https://developer-cn.picoxr.com/document/unity/pico-building-blocks",
+    "title": "PICO Building Blocks",
+    "category": "Unity SDK",
+    "summary": "PICO Building Blocks\n\n\nPICO Building Blocks 系统可以帮助你在项目里一键完成功能配置，包括 PICO Unity Integration SDK 和 Unity 官方提供的功能。​\n\nXR Interaction Toolkit 版本​\n\n3.x.x​\n\n支持配置的功能​\n\nPICO Building Blocks 支持配置以下功能。​\n\n模块​\n\n\n功能​\n\n\n说明​\n\n\n手柄（PICO Controller）​\n\n\nPICO 手柄追踪（PICO Controller Tracking）​\n\n\n在场景内添加 PICO SDK 提供的手柄模型并配置交互..."
+  },
+  {
+    "id": "document_unity_pico-haptic-editor",
+    "url": "https://developer-cn.picoxr.com/document/unity/pico-haptic-editor",
+    "title": "PICO 触觉编辑器",
+    "category": "Unity SDK",
+    "summary": "PICO 触觉编辑器\n\n\nPICO 触觉编辑器（PICO Haptic Editor）支持编辑宽频、多通道的触觉反馈。你可以通过导入 PHF 文件（.phf）、音频文件（.wav）、视频文件（.mp4），或使用 PICO 提供的素材库来快速编辑触觉反馈，然后在 PICO 设备上体验效果。编辑完成后，你可以导出文件，然后将文件内的触觉反馈设置应用于不同的 PICO 设备。​\n\n准备工作​\n\n下载并安装 PICO Developer Center 至本地电脑。PDC 工具安装包需以管理员身份运行，安装时会弹出授权窗口，需授予权限。​\n\n安装 PICO 触觉编辑器​\n\n1.启动 PICO Devel..."
+  },
+  {
+    "id": "document_unity_platform-services-overview",
+    "url": "https://developer-cn.picoxr.com/document/unity/platform-services-overview",
+    "title": "平台服务概览",
+    "category": "Unity SDK",
+    "summary": "平台服务概览\n\n\n本文介绍平台服务的应用场景、PICO 提供的平台服务、平台服务使用流程以及异步接口调用相关信息。​\n\n应用场景​\n\n平台服务提供应用内不可或缺的基本能力。通过单独使用某个平台服务，或组合使用多个平台服务，你可以为用户带来独一无二的游戏体验。平台服务的核心使用场景如下：​\n\n安全​\n\n\n 通过身份认证和用户权限校验等手段，保护你的应用和用户。​\n\n\n营收​\n\n\n通过应用内购、订阅等能力，为你拓宽盈利渠道。​\n\n\n社交​\n\n\n支持添加好友、匹配组队等能力，让用户在应用中体验社交的乐趣。​\n\n\n活跃度​\n\n\n通过成就、排行榜等能力，在应用内创造趣味性竞争氛围，调动玩家的积极性。​\n..."
+  },
+  {
+    "id": "document_unity_preview-app-scenes",
+    "url": "https://developer-cn.picoxr.com/document/unity/preview-app-scenes",
+    "title": "实时预览场景",
+    "category": "Unity SDK",
+    "summary": "实时预览场景\n\n\n基于串流能力，你可以通过 PDC 工具在头戴上实时预览应用内场景。​\n\n支持预览的内容​\n\n虚拟场景​\n\n\n手势追踪​\n\n\n支持的操作系统​\n\n仅支持 Windows。​\n\n注意事项​\n\n使用 “PICO 互联” APP 会导致 PDC 串流服务异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” APP。​\n\n\n同时使用 PDC 工具和 “PICO 互联” 软件会导致 PDC 工具运行异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” 软件。​\n\n\n提示\nPICO 4 Ultra 或 Project Sw..."
+  },
+  {
+    "id": "document_unity_push-url-to-pico-device",
+    "url": "https://developer-cn.picoxr.com/document/unity/push-url-to-pico-device",
+    "title": "推送 URL 到 PICO 设备",
+    "category": "Unity SDK",
+    "summary": "推送 URL 到 PICO 设备\n\n\n你可以使用 PICO 开发者中心所提供的快捷工具将指定 URL 推送到 PICO 设备，设备中的 PICO 浏览器应用将打开该 URL。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27372.1624850657108%27/%3e)\n\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发..."
+  },
+  {
+    "id": "document_unity_quick-tools",
+    "url": "https://developer-cn.picoxr.com/document/unity/quick-tools",
+    "title": "截屏、录屏与投屏",
+    "category": "Unity SDK",
+    "summary": "截屏、录屏与投屏\n\n\nPDC 工具提供一系列快捷工具。你可以使用它们对应用内画面进行截屏、录屏和投屏。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27372.1624850657108%27/%3e)\n\n\n准备工作​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n截屏​\n\n点击 截屏 ..."
+  },
+  {
+    "id": "document_unity_room-and-matchmaking-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/room-and-matchmaking-demo",
+    "title": "房间&匹配示例",
+    "category": "Unity SDK",
+    "summary": "房间&匹配示例\n\n\n你可以在 PICO Github 上获取 “房间&匹配” 服务和游戏模块相关 Demo，包括 RoomAndMatchmakingEntry 和 GameAPITest。​\n\n以上两个 Demo 都拥有图形化界面，相关部分位于 DebugPanel 文件夹中。此外，Log 文件夹中包含用于输出日志的脚本文件。两个 Demo 的具体说明如下。​\n\nRoomAndMatchmakingEntry​\n\nRoomAndMatchmakingEntry 的界面如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.o..."
+  },
+  {
+    "id": "document_unity_rtc-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/rtc-demo",
+    "title": "实时语音示例",
+    "category": "Unity SDK",
+    "summary": "实时语音示例\n\n\n你可以在 PICO Github 上获取 RtcDemo。RtcDemo 包含了实时语音服务的大部分功能，你可以使用该 Demo 来调试 RTC 服务。RtcDemo 的图形化界面如下图所示：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27350%27/%3e)\n\n\n按以下步骤使用 RtcDemo：​\n\n1.输入 UserId 和 RoomId。​\n\n\n2.点击 JoinRoo..."
+  },
+  {
+    "id": "document_unity_scene-capture",
+    "url": "https://developer-cn.picoxr.com/document/unity/scene-capture/?v=3.0.0",
+    "title": "场景标定",
+    "category": "Unity SDK",
+    "summary": "场景标定\n\n\n如果你所构建的混合现实场景需要预知用户所处的现实环境结构，同时需要获取现实环境的几何结构信息和语义信息来提供更丰富的互动体验，那么推荐你在应用内使用场景标定功能，捕捉用户所处的现实环境。​\n\n功能重构说明​\n\n在 SDK 3.0.0 版本中，PICO 重构了场景标定功能。详细信息参考《MR 功能兼容性和迁移说明》。​\n\n“房间标定” 应用介绍​\n\n“房间标定” 是 PICO 提供的系统级场景标定应用，用户可以通过此应用将现实空间中的墙、门窗、桌椅、沙发等物体标定出来，用于与混合现实场景中的虚拟物体进行交互。PICO 开发者可以通过 SDK 获取 “房间标定” 应用创建的空间和场景..."
+  },
+  {
+    "id": "document_unity_set-up-the-development-environment",
+    "url": "https://developer-cn.picoxr.com/document/unity/set-up-the-development-environment",
+    "title": "2. 配置开发环境",
+    "category": "Unity SDK",
+    "summary": "2. 配置开发环境\n\n\n预计阅读和完成时间：5 分钟（不包括 Unity Hub 和 Unity 编辑器安装耗时）​\n\n\n本文介绍如何配置 PICO 应用所需的开发环境，包括设备端设置和工具安装。正式开始前，先了解 PICO 应用开发的软件和硬件要求。​\n\n第一步：为设备端开启 “开发者” 模式​\n\n开发 PICO XR 应用无需额外购买开发机，只需为市售 PICO VR 一体机开启 “开发者” 模式即可将设备转换为开发机使用。​\n\nPICO Neo3 & PICO 4 系列\nPICO 4 Ultra 系列\n\n\n1.开启 PICO VR 一体机。​\n\n\n2.前往 设置 > 通用 > 关于本机。..."
+  },
+  {
+    "id": "document_unity_sign-your-app",
+    "url": "https://developer-cn.picoxr.com/document/unity/sign-your-app",
+    "title": "关于应用签名",
+    "category": "Unity SDK",
+    "summary": "关于应用签名\n\n\nPICO 要求所有应用开发者必须对应用的发布版本进行应用签名。​\n\nAndroid 使用数字证书以加密方式验证应用开发者身份。所有开发者都必须对 Android 应用进行数字签名，应用才能在 Android 设备上安装和运行。更多信息请查看 Android 开发者文档中的为应用签名和 apksigner。​\n\n签名一致性​\n\n你需要妥善保管你的签名，你的应用程序的所有后续更新都必须使用相同的证书文件进行签名。若你因为不可抗力需要更换应用签名，可联系我们。​\n\nUnity 签名​\n\n默认情况下，Unity 会自动使用临时调试证书对 Android 应用程序进行签名。在构建最终版..."
+  },
+  {
+    "id": "document_unity_simple-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/simple-demo",
+    "title": "平台服务简单示例",
+    "category": "Unity SDK",
+    "summary": "平台服务简单示例\n\n\nSimpleDemo 是一个简单的平台服务使用示例。实例中展示了如何初始化平台服务，申请用户权限，然后获取当前登录用户的信息。​\n\n你可以在 PICO 的 GitHub 上获取 SimpleDemo，也可以在项目中导入 SDK，然后在 Packages\\PICO Integration\\Platform\\Samples 目录下获取该 Demo。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20h..."
+  },
+  {
+    "id": "document_unity_social-interaction-api-list",
+    "url": "https://developer-cn.picoxr.com/document/unity/social-interaction-api-list",
+    "title": "接口列表",
+    "category": "Unity SDK",
+    "summary": "接口列表\n\n\n本文罗列 “社交互动” 服务涉及的主要接口，并提供接口功能说明。若想了解各个接口的入参和返回说明，请阅读 API 参考。​\n\n好友互动​\n\n接口​\n\n\n功能​\n\n\n备注​\n\n\nPresenceService.Set​\n\n\n设置用户的所有 Presence 信息，包括 Destination、可加入状态、Lobby Session ID、Match Session ID 和额外信息。​\n\n\n-​\n\n\nPresenceService.Clear​\n\n\n清空用户的 Presence 信息。​\n\n\n-​\n\n\nPresenceService.GetInvitableUsers​\n\n\n获取可..."
+  },
+  {
+    "id": "document_unity_social-interaction-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/social-interaction-demo",
+    "title": "Demo",
+    "category": "Unity SDK",
+    "summary": "Demo\n\n\nSpace Arena Party 是一个多人社交游戏 Demo，集成了 PICO 平台服务中的 “好友” 服务、“社交互动” 服务以及 “房间&匹配” 服务。你可以在 Demo 中体验以下能力：​\n\nAvatar 和角色移动​\n\n\n创建和加入虚拟房间​\n\n\n实时多人互动​\n\n\n好友系统，包括查看好友列表、邀请好友​\n\n\n视频展示​\n\n以下为 Demo 展示视频。你可以通过视频浏览 Demo 场景并了解 Demo 的主要功能。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n  ..."
+  },
+  {
+    "id": "document_unity_social-interaction-key-concepts",
+    "url": "https://developer-cn.picoxr.com/document/unity/social-interaction-key-concepts",
+    "title": "核心概念",
+    "category": "Unity SDK",
+    "summary": "核心概念\n\n\n本文档介绍 “社交互动” 功能涉及的核心概念，如 Destination、Presence、Deeplink 等。​\n\nDestination​\n\n在真实世界中，人们的社交活动通常需要一个具体的聚会场所，例如餐馆、音乐厅等。在 VR 应用里，这种聚会场所被称为 Destination，即跳转目的地。更具象地说，Destination 可以是游戏大厅、游戏关卡、房间等地点。用户可以向好友展示和分享自己的 Destination，并邀请对方加入。​\n\n你可在 PICO 开发者平台中为应用创建多个 Destination，并为 Destination 配置图片、简介、API Name、..."
+  },
+  {
+    "id": "document_unity_social-interaction-platform-service-setups",
+    "url": "https://developer-cn.picoxr.com/document/unity/social-interaction-platform-service-setups",
+    "title": "实现流程",
+    "category": "Unity SDK",
+    "summary": "实现流程\n\n\n本文档介绍如何为你的应用实现社交互动体验。​\n\n前提条件​\n\n已在项目中导入 PICO Unity Integration SDK 并完成项目配置。若未完成，参考以下文档完成该任务：​\n\n导入 SDK​\n\n\n完成项目配置​\n\n\n实现流程​\n\n第一步：创建 Destination​\n\n你可以在开发者平台中为应用创建多个 Destination，并配置图片、描述、Deeplink 等。​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在左侧导航栏中，点击 我的应用。​\n\n\n你将前往 我的应用 页。​\n\n\n3.点击目标应用，进入其 概览 页。​\n\n\n4.在左侧导航栏中，点击 平台服务。..."
+  },
+  {
+    "id": "document_unity_social-interaction-use-cases",
+    "url": "https://developer-cn.picoxr.com/document/unity/social-interaction-use-cases",
+    "title": "场景教学 & 代码示例",
+    "category": "Unity SDK",
+    "summary": "场景教学 & 代码示例\n\n\n本文档具体介绍 “社交互动” 服务的使用场景并提供对应的代码示例。​\n\n设置/更新/清空 Presence 信息​\n\n调用 PresenceService.Set 接口设置用户的所有 Presence 信息。调用时，需先创建 PresenceOptions，然后设置 Presence 信息，最后在请求成功之后打印当前用户的 Presence 信息。当玩家离开房间或退出应用时，需调用 PresenceService.Clear 接口及时清空相应玩家的 Presence 信息。​\n\nC#\n\n\n复制\n\n// 设置、更新 Presence 信息​\n\n\nvar options..."
+  },
+  {
+    "id": "document_unity_space-arena-party",
+    "url": "https://developer-cn.picoxr.com/document/unity/space-arena-party",
+    "title": "太空竞技场",
+    "category": "Unity SDK",
+    "summary": "太空竞技场\n\n\nSpace Arena Party 是一个多人社交游戏 Demo，集成了 PICO 平台服务中的 “好友” 服务、“社交互动” 服务以及 “房间&匹配” 服务。你可以在 Demo 中体验以下能力：​\n\nAvatar 和角色移动​\n\n\n创建和加入虚拟房间​\n\n\n实时多人互动​\n\n\n好友系统，包括查看好友列表、邀请好友​\n\n\n视频展示​\n\n以下为 Demo 展示视频。你可以通过视频浏览 Demo 场景并了解 Demo 的主要功能。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n ..."
+  },
+  {
+    "id": "document_unity_space-calibration",
+    "url": "https://developer-cn.picoxr.com/document/unity/space-calibration/?v=2.5.0",
+    "title": "空间标定",
+    "category": "Unity SDK",
+    "summary": "空间标定\n\n\nRoom Capture 是 PICO 提供的系统级空间标定应用，用户可以通过此应用将现实空间中的墙、门窗、桌椅、沙发等家具标定出来，用于与虚拟物体进行交互。你可以通过 SDK 获取 Room Capture 创建的空间和标定数据，将其用于自己的应用中。​\n\n空间标定功能采用了 “AI 辅助空间标定” 技术，融入了边线和角点的识别算法，可以让头戴主动识别并推荐边线。目前已支持识别墙体和天花板的边线，可以快速识别并为用户智能推荐更加精准的位置，减少手动标定中的反复调整和对齐工作。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://..."
+  },
+  {
+    "id": "document_unity_spatial-audio-sample",
+    "url": "https://developer-cn.picoxr.com/document/unity/spatial-audio-sample",
+    "title": "空间音频示例",
+    "category": "Unity SDK",
+    "summary": "空间音频示例\n\n\nPICOSpatialAudioSample 展示了 PICO Unity Integration SDK 所提供的空间音频功能。你可以在该示例之中配置空间音频参数、在场景内移动、播放声源等。​\n\n预览视频​\n\n以下为该示例的完整预览视频：​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    \n    \n  \n\n  \n\n\n     播放\n\n    \n    00:00\n    /\n    01:40..."
+  },
+  {
+    "id": "document_unity_spatial-mesh",
+    "url": "https://developer-cn.picoxr.com/document/unity/spatial-mesh",
+    "title": "空间网格",
+    "category": "Unity SDK",
+    "summary": "空间网格\n\n\n空间网格功能可以实时动态扫描现实场景，然后将场景中的内容转换成空间网格。​\n\n什么是空间网格？​\n\n空间网格是对于空间表面信息的捕捉和重建。应用开始网格扫描后，将在用户看过的地方逐步生成三角网格。空间网格数据中还包含网格包围盒、语义等信息。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271082.181818181818%27/%3e)\n\n\n![](data:image/svg+..."
+  },
+  {
+    "id": "document_unity_subscription-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/subscription-demo",
+    "title": "订阅示例",
+    "category": "Unity SDK",
+    "summary": "订阅示例\n\n\n你可以在 PICO GitHub 上获取 Demo 文件（IAPDemo.cs）。以下为 Demo 的图形化界面。若想调试订阅功能，需勾选 UseV2。左侧面板展示可购买的 Add-on 列表，右侧面板展示已购买的 Add-on 列表，底部面板展示接口调用日志。点击 Next 获取下一页数据，点击 Refresh 刷新列表数据。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20height=%27546..."
+  },
+  {
+    "id": "document_unity_universal-render-pipeline",
+    "url": "https://developer-cn.picoxr.com/document/unity/universal-render-pipeline",
+    "title": "通用渲染管线（URP）",
+    "category": "Unity SDK",
+    "summary": "通用渲染管线（URP）\n\n\n本文以 Unity 2020.3.30f1 为例介绍如何使用通用渲染管线。​\n\n通用渲染管线（Universal Render Pipeline，URP）是一个预建的可编写脚本的渲染管线，由 Unity 制作。URP 提供开发者友好的工作流，让开发者快速而轻松地创建优化后的图形。更多信息请参考 Unity 官方文档。​\n\n安装 URP​\n\n按以下步骤安装通用渲染管线。​\n\n1.在 Unity 编辑器中打开项目。​\n\n\n2.在上方菜单栏处，选择 Window > Package Manager。​\n\n\n你将看到 Package Manager 弹窗。​\n\n\n3.将 P..."
+  },
+  {
+    "id": "document_unity_upload-a-build",
+    "url": "https://developer-cn.picoxr.com/document/unity/upload-a-build",
+    "title": "上传版本（普通 XR 应用）",
+    "category": "Unity SDK",
+    "summary": "上传版本（普通 XR 应用）\n\n\n发布应用前，你需要在 PICO 开发者平台中将你的应用版本上传至目标分发渠道。​\n\n重要提示​\n\n对于同一款应用，你需要保证：​\n\n若非首次上传，需确保每次上传的版本号（Bundle Version Code）高于该应用当前在所有渠道的已存在版本号。​\n\n\n每次上传的包的包名（Package Name）相同。包名为打包发布时填写的包名，非文件名。​\n\n\n每次上传包的签名一致。​\n\n\n操作步骤​\n\n1.登录 PICO 开发者平台。​\n\n\n2.选择已创建的组织。​\n\n\n3.进入 我的应用，点击目标应用卡片。​\n\n\n4.左侧导航栏处，点击 应用发布 > 分发渠道，进..."
+  },
+  {
+    "id": "document_unity_user-demo",
+    "url": "https://developer-cn.picoxr.com/document/unity/user-demo",
+    "title": "帐号&好友示例",
+    "category": "Unity SDK",
+    "summary": "帐号&好友示例\n\n\n你可以在 PICO Github 上获取 UserDemo，然后使用该 Demo 在 VR 一体机上调试 “账号&好友” 服务。Demo 的图形化界面如下图所示： ​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27426.92307692307696%27/%3e)\n\n\n运行该脚本后，你可以输入不同的命令和参数来执行相应的动作。例如：输入 anotherUserId 后，系统就..."
+  },
+  {
+    "id": "document_unity_user-entitlement-check",
+    "url": "https://developer-cn.picoxr.com/document/unity/user-entitlement-check",
+    "title": "用户权限校验",
+    "category": "Unity SDK",
+    "summary": "用户权限校验\n\n\n用户权限校验功能可以用来验证用户是否有权限使用你的应用，即：用户是否购买该应用或是否通过其他合法手段获得该应用的使用权。若权限校验成功，用户可正常使用应用；若权限校验失败，用户会收到弹窗提示，系统将退出应用。​\n\n应用场景​\n\n应用上架后，系统自动进行用户权限校验​\n\n\nPICO 为已上架 PICO 商店的应用提供了自动校验用户权限的能力，具体的应用覆盖范围为：​\n\n\n用户从 PICO 商店内下载和安装的应用。​\n\n\n用户通过兑换码、赠送、运营直充等合法方式获得使用权的应用。​\n\n\n对于以上应用，PICO 系统会在应用启动时进行用户权限校验，校验通过后，应用才可以正常启动；若..."
+  },
+  {
+    "id": "document_unreal_achievements",
+    "url": "https://developer-cn.picoxr.com/document/unreal/achievements",
+    "title": "成就-概述",
+    "category": "Unreal SDK",
+    "summary": "成就-概述\n\n\n成就指玩家成功达到游戏中特定目标后，作为奖励获得的可收集物品，例如奖杯、徽章等。PICO Unreal Integraion SDK 支持你定义玩家在游戏中可获得的成就，提升游戏的趣味性和玩家的参与度。​\n\n本文档介绍 SDK 成就服务的应用场景、主要功能和相关概念。​\n\n应用场景​\n\n成就有以下多个应用场景：​\n\n游戏激励：玩家通过成就可获得游戏一系列目标，从而在游戏中进行更多的探索和尝试。例如，完成特定任务、解锁隐藏关卡或收集特定物品等成就，可以鼓励玩家全面体验游戏内容。​\n\n\n竞技对抗：玩家可以通过展示与比较彼此成就，激发竞争心态。​\n\n\n社交互动：玩家可以展示自己的成就..."
+  },
+  {
+    "id": "document_unreal_achievements-api-list",
+    "url": "https://developer-cn.picoxr.com/document/unreal/achievements-api-list",
+    "title": "成就-接口列表",
+    "category": "Unreal SDK",
+    "summary": "成就-接口列表\n\n\n本文罗列成就服务涉及的接口，包括客户端接口和服务端接口，并提供接口功能说明。若想了解各个接口的入参和返回说明，请阅读 API 参考。 ​\n\n客户端接口​\n\nPICO SDK 的成就服务提供了 PICO 框架和 UE 框架两套客户端接口。其中，PICO 框架接口封装在 FPicoAchievementsInterface 类中，UE 框架封装在 FOnlineAchievementDescPico 类中。下文列出 PICO 框架和 UE 框架下成就服务模块下的所有接口。要了解更多关于 PICO 框架和 UE 框架信息，参考注意事项。 ​\n\nPICO 框架接口​\n\n推荐你使用 ..."
+  },
+  {
+    "id": "document_unreal_achievements-demo",
+    "url": "https://developer-cn.picoxr.com/document/unreal/achievements-demo",
+    "title": "成就 Demo",
+    "category": "Unreal SDK",
+    "summary": "成就 Demo\n\n\n本文档介绍 PICO Unreal Integration SDK 提供的成就服务 Demo。要了解成就服务，查看成就文档。​\n\n前提条件​\n\n确保你 PICO 设备的 PUI（ROM）版本为 4.8.0 及以上。​\n\n使用说明​\n\n你可以前往 PICO GitHub 获取对应引擎版本的成就 Demo。成就 Demo 位于 Content\\Maps\\GameMaps\\Game_Achievements 中。Demo 的图形化界面如下：​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg..."
+  },
+  {
+    "id": "document_unreal_achievements-platform-service-setups",
+    "url": "https://developer-cn.picoxr.com/document/unreal/achievements-platform-service-setups",
+    "title": "成就-平台接入",
+    "category": "Unreal SDK",
+    "summary": "成就-平台接入\n\n\n使用 “成就” 服务前，你需要在 PICO 开发者平台上为你的应用创建成就，并根据实际需求配置成就参数字段。​\n\n前提条件​\n\n创建排行榜前，你需要先为 UE 项目配置平台服务。参考配置平台服务。​\n\n创建成就​\n\n你可以在 PICO 开发者平台上为应用创建一个或多个成就，并根据实际需求配置成就参数。步骤如下： ​\n\n1.登录 PICO 开发者平台。​\n\n\n2.在 我的应用 页面上，点击目标应用卡片，进入其 概览 页。​\n\n\n提示\n确保你选择应用的 APP ID 与你在 UE 编辑器上为你应用项目设置的 APP ID 一致。​\n\n\n3.在左侧导航栏中，点击 平台服务。​\n\n..."
+  },
+  {
+    "id": "document_unreal_achievements-service-design",
+    "url": "https://developer-cn.picoxr.com/document/unreal/achievements-service-design",
+    "title": "成就-核心概念",
+    "category": "Unreal SDK",
+    "summary": "成就-核心概念\n\n\n要使用成就服务，你需要了解以下相关概念。​\n\n成就标识​\n\n成就标识指你在开发者平台创建成就时，为该成就设置的 API Name。在获取成就信息、解锁成就进度时，你可以根据 API Name 指定某个成就。​\n\n成就类型​\n\n你可以在 PICO 开发者平台上为应用创建以下类型的成就： ​\n\n类型​\n\n\n说明​\n\n\n场景示例​\n\n\n简单​\n\n\n即事件类成就。以单个事件的完成度为解锁标准，完成该事件则可解锁对应的成就。​\n\n\n完成新手教程后，即可解锁一个简单成就。 ​\n\n\n计数​\n\n\n当计数器达到目标定义值时，则可解锁对应成就。​\n\n\n总击灭敌方数达到 100 后，即可解锁一个..."
+  },
+  {
+    "id": "document_unreal_achievements-use-cases-and-code-samples",
+    "url": "https://developer-cn.picoxr.com/document/unreal/achievements-use-cases-and-code-samples",
+    "title": "成就-场景教学",
+    "category": "Unreal SDK",
+    "summary": "成就-场景教学\n\n\n本文档介绍 PICO Unreal Integration SDK 提供的成就服务中具体的场景及其代码示例。你可根据场景需求，参考代码示例和 API 参考，在你的应用中开发更多丰富的场景。​\n\n使用 PICO 框架接口​\n\nPICO SDK 的成就服务提供了 PICO 框架和 UE 框架两套接口，在使用成就服务开发新应用时，建议你使用功能更完善的 PICO 框架。以下为使用 PICO 框架的成就接口代码示例。更多信息参考UE 框架与 PICO 框架说明。​\n\n获取成就定义信息​\n\n你可以调用 GetAllDefinitions() 接口获取获取所有成就的基础定义信息，包括成..."
+  },
+  {
+    "id": "document_unreal_before-you-begin",
+    "url": "https://developer-cn.picoxr.com/document/unreal/before-you-begin",
+    "title": "了解平台服务",
+    "category": "Unreal SDK",
+    "summary": "了解平台服务\n\n\n本文介绍平台服务的应用场景、PICO 提供的平台服务包含的具体模块，以及使用平台服务接口时的注意事项。​\n\n应用场景​\n\n平台服务提供应用内不可或缺的基本能力。通过单独使用某个平台服务，或组合使用多个平台服务，你可以为用户带来独一无二的游戏体验。平台服务的核心使用场景如下：​\n\n安全​\n\n\n 通过身份认证和用户权限校验等手段，保护你的应用和用户。​\n\n\n营收​\n\n\n通过应用内购、订阅等能力，为你拓宽盈利渠道。​\n\n\n社交​\n\n\n支持添加好友、匹配组队等能力，让用户在应用中体验社交的乐趣。​\n\n\n活跃度​\n\n\n通过成就、排行榜等能力，在应用内创造趣味性竞争氛围，调动玩家的积极性..."
+  },
+  {
+    "id": "document_unreal_capture-record-and-cast",
+    "url": "https://developer-cn.picoxr.com/document/unreal/capture-record-and-cast",
+    "title": "截屏、录屏与投屏",
+    "category": "Unreal SDK",
+    "summary": "截屏、录屏与投屏\n\n\nPDC 提供一系列快捷工具。在快捷工具中，你可以对应用内画面进行截屏、录屏和投屏。本文档介绍使用 PDC 工具截屏、录屏与投屏的具体步骤和注意事项。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20height=%27290%27/%3e)\n\n\n前提条件​\n\n你已经安装了 PDC 工具并连接到你的 PICO 设备。详细步骤可参考安装 PDC 并连接设备。​\n\n截屏​\n\n打开 PDC 工具，点击 ..."
+  },
+  {
+    "id": "document_unreal_cloud-storage",
+    "url": "https://developer-cn.picoxr.com/document/unreal/cloud-storage",
+    "title": "云存档",
+    "category": "Unreal SDK",
+    "summary": "云存档\n\n\n云存档服务可用来备份用户设备上的应用数据，例如用户在应用内的身份、自定义设置、偏好设置、游戏进度等。数据备份后，若用户使用新设备、重置设备或重装应用，将可以恢复备份应用数据。你可以在 PICO 开发者平台为应用开启/关闭云存档服务。​\n\n环境要求​\n\nSDK 版本：2.0.5 及以上​\n\n\nPICO 设备型号：PICO Neo3 和 PICO 4 系列​\n\n\nPICO 设备系统版本：​\n\n\n中国大陆用户​\n\n\n非中国大陆用户​\n\n\n4.7.4 及以上。​\n\n\n4.7.1.7 及以上。​\n\n\n重要提示​\n\n“云存档” 功能仅用于简单文件的备份和恢复，并不涉及数据检索逻辑。​\n\n\n仅当..."
+  },
+  {
+    "id": "document_unreal_configure-the-project",
+    "url": "https://developer-cn.picoxr.com/document/unreal/configure-the-project",
+    "title": "导入 PICO SDK 并完成项目设置",
+    "category": "Unreal SDK",
+    "summary": "导入 PICO SDK 并完成项目设置\n\n\nPICO Unreal Integration SDK（以下简称 SDK）是 PICO 官方提供的、基于虚幻引擎研发的一组工具包。本文档介绍如何在创建的 UE 项目中导入 PICO Unreal Intergration SDK 并完成项目设置。​\n\n前提条件​\n\n1.你已经创建了一个 UE 项目。​\n\n\n2.为避免出现错误，在导入 SDK 前，你需要确保你已经关闭了 UE 编辑器。​\n\n\n导入 SDK​\n\n导入 PICO Unreal Intergration SDK 的步骤如下：​\n\n1.从 PICO 开发者官网下载并解压最新版 PICO Unr..."
+  },
+  {
+    "id": "document_unreal_create-account-organization-and-app",
+    "url": "https://developer-cn.picoxr.com/document/unreal/create-account-organization-and-app",
+    "title": "创建开发者账号和应用",
+    "category": "Unreal SDK",
+    "summary": "创建开发者账号和应用\n\n\n如果你希望将你开发的应用发布到 PICO 商店，你需要在 PICO 开发者平台创建开发者账号、组织和应用。​\n\n创建开发者账号​\n\n在 PICO 开发者平台创建开发者账号，具体步骤如下： ​\n\n1.前往 PICO 开发者平台。​\n\n\n2.点击 成为开发者，跳转至登录页面。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27462%27%20height=%27253%27/%3e)\n\n\n3.选择你的账号所在区域..."
+  },
+  {
+    "id": "document_unreal_create-an-xr-scene",
+    "url": "https://developer-cn.picoxr.com/document/unreal/create-an-xr-scene",
+    "title": "搭建 XR 场景",
+    "category": "Unreal SDK",
+    "summary": "搭建 XR 场景\n\n\n本文档介绍如何搭建一个简单 XR 场景。在这个场景中，你将学习如何添加一个蓝图 Pawn 类。Pawn 是一种可以被“控制”的 Actor，且可以接收来自控制器的输入。要了解更多信息，参考 UE 官方文档 Pawn。​\n\n当你将项目打包安装至 PICO VR 设备后，你的相对位置会根据设备头戴和手柄输入实时刷新，完成头部跟踪、手柄跟踪与立体渲染。​\n\n前提条件​\n\n开始搭建场景前，你已在 UE 项目中导入 PICO SDK 并完成项目配置。​\n\n添加 PICO SDK 内置的 Pawn​\n\nPICO SDK 内有 BP_PICO_XR_Pawn 的 Pawn 类，该 Pa..."
+  },
+  {
+    "id": "document_unreal_create-and-debug-adb-commands",
+    "url": "https://developer-cn.picoxr.com/document/unreal/create-and-debug-adb-commands",
+    "title": "创建和调试 adb 命令",
+    "category": "Unreal SDK",
+    "summary": "创建和调试 adb 命令\n\n\n你可以使用 PDC 工具来调试系统默认命令或创建并调试自定义命令。​\n\n前提条件​\n\n参考《PICO 开发者中心概览》文档，完成准备工作，包括安装 PDC 工具、为 PICO 设备开启 “开发者” 模式、连接 PICO 设备和 PC。 ​\n\n调试系统默认命令​\n\nPDC 工具提供以下默认 adb 命令：​\n\n功能​\n\n\n命令​\n\n\n开启/关闭 Wi-Fi​\n\n\n开启：adb shell svc wifi enable​\n\n关闭：adb shell svc wifi disable​\n\n\n开启/关闭静音​\n\n\n开启：adb shell media volume --..."
+  },
+  {
+    "id": "document_unreal_create-unreal-project",
+    "url": "https://developer-cn.picoxr.com/document/unreal/create-unreal-project",
+    "title": "创建 UE 项目",
+    "category": "Unreal SDK",
+    "summary": "创建 UE 项目\n\n\n在开发 PICO 应用之前，你需要先在 UE 中新建项目并配置。以下是详细步骤。​\n\n新建项目​\n\n根据你使用的 UE 版本，参考以下步骤新建一个项目。了解更多，参考虚幻引擎官方文档新建项目。​\n\n1.前往 Options > Target Platforms。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272304%27%20height=%271278.8256880733945%27/%3e)\n\n\n2.勾..."
+  },
+  {
+    "id": "document_unreal_download-developer-tools",
+    "url": "https://developer-cn.picoxr.com/document/unreal/download-developer-tools",
+    "title": "下载开发资源",
+    "category": "Unreal SDK",
+    "summary": "下载开发资源\n\n\n你可以在 PICO 开发者中心的 下载中心 模块获取开发者工具。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27700%27%20height=%27372.1624850657108%27/%3e)\n\n\n工具介绍​\n\n名称​\n\n\n说明​\n\n\nRenderDoc for PICO​\n\n\nRenderDoc for PICO 是一款图像分析和调试工具，可以帮助你调试应用中目标帧、追踪渲染阶段、分析绘制调用等。​\n\n\n..."
+  },
+  {
+    "id": "document_unreal_enable-platform-services",
+    "url": "https://developer-cn.picoxr.com/document/unreal/enable-platform-services",
+    "title": "配置平台服务",
+    "category": "Unreal SDK",
+    "summary": "配置平台服务\n\n\n在使用平台服务之前，你需要在虚幻引擎中为你的 UE 项目配置配置平台服务能力。本文档介绍配置平台服务能力的具体步骤。​\n\n环境要求​\n\nPICO 设备：PICO Neo3 和 PICO 4系列​\n\n\nPICO 设备系统版本：4.7.2 及以上版本​\n\n\n前提条件​\n\n请确保你已经：​\n\n在 PICO 开发者平台创建了开发者账号和应用。详情参考创建开发者账号和应用；​\n\n\n在 UE 项目中导入了 PICO Unreal Integration SDK 并启用相关插件。详情参考导入 PICO SDK。​\n\n\n在 UE 项目中配置平台服务​\n\n1.打开 UE 编辑器，在界面左上方，..."
+  },
+  {
+    "id": "document_unreal_entitlement-check",
+    "url": "https://developer-cn.picoxr.com/document/unreal/entitlement-check",
+    "title": "用户权限校验",
+    "category": "Unreal SDK",
+    "summary": "用户权限校验\n\n\n用户权限校验用于验证用户是否有权限使用你的应用，即用户是否购买该应用或是否通过其它合法手段（如兑换码、赠送分发渠道等）获得该应用的使用权。用户权限校验功能为你的应用提供版权保护，防范非 PICO 渠道的破解版应用的传播。​\n\nSDK 要求​\n\nSDK 版本为 2.1.5 及以上。若你仍在使用 2.1.4 及更早版本的 SDK，可参考《开启用户权限校验（Legacy）》文档为应用开启该能力。​\n\n重要提示​\n\n用户权限校验只会保护在 PICO 商店上架的应用。若应用未上架，未登录用户直接跳过权限校验，登录用户则直接通过权限检验。应用上架后，未获得应用使用权的用户将不会通过权限校..."
+  },
+  {
+    "id": "document_unreal_hardware-and-software-specifications",
+    "url": "https://developer-cn.picoxr.com/document/unreal/hardware-and-software-specifications",
+    "title": "硬件和软件规格要求",
+    "category": "Unreal SDK",
+    "summary": "硬件和软件规格要求\n\n\n要在 PICO 设备上开发应用，你需要了解开发所需的硬件和软件规格要求。本文档主要使用 PICO SDK 开发 XR 应用所需的硬件和软件规格要求。要了解使用虚幻引擎开发的环境要求，参考 UE 官方文档硬件和软件规格。​\n\n计算机​\n\n推荐使用 Windows10 操作系统作为 PICO XR 应用的开发环境。部分工具或功能（例如：PDC 工具）需在 Windows 10 上才能运行。PC 系统配置要求如下：​\n\nCPU：Intel i5-4590 / AMD Ryzen 5 1500X 或更高 ​\n\n\n显卡：NVIDIA GTX 1060 / AMD Radeon R..."
+  },
+  {
+    "id": "document_unreal_in-app-purchase",
+    "url": "https://developer-cn.picoxr.com/document/unreal/in-app-purchase",
+    "title": "应用内购（IAP）",
+    "category": "Unreal SDK",
+    "summary": "应用内购（IAP）\n\n\n提示\n对于中国大陆地区，若应用类型为“游戏”且未取得版号，则无法在应用中使用 IAP 服务。非中国大陆地区可正常使用。​\n\n\n应用内购买（IAP，In-Application Purchase） 可直接在应用内提供额外的商品或服务，从而丰富用户体验，拓宽应用的盈利渠道。PICO Unreal Integration SDK（以下简称 SDK） 的 IAP 模块封装了支付宝、银行卡、Paypal 等多种支付系统，可提供一站式、便捷支付的解决方案。​\n\n应用场景​\n\n对玩家而言，IAP 支持直接在应用内部购买商品或服务，无需在 PICO 应用商店进行购买。​\n\n\n对开发者而..."
+  },
+  {
+    "id": "document_unreal_interaction",
+    "url": "https://developer-cn.picoxr.com/document/unreal/interaction",
+    "title": "社交互动-概述",
+    "category": "Unreal SDK",
+    "summary": "社交互动-概述\n\n\n社交互动 提供了用户间邀请、共享游戏体验的能力。主要功能包括用户互动、应用跳转、内容分享。​\n\n应用场景​\n\n你可以在应用内为用户提供各式各样的社交互动体验，包括：​\n\n好友互动​\n\n\n用户可以邀请好友加入当前应用​\n\n\n用户可以主动加入好友所在位置​\n\n\n应用跳转​\n\n\n用户可以从当前应用跳转至指定应用​\n\n\n用户可以跳转至当前应用在 PICO 商店的详情页​\n\n\n内容分享​\n\n\n  用户可将应用内的截图或视频分享至 “抖音”APP​\n\n\n了解更多​\n\n若想了解更多“社交互动”服务相关信息，可阅读以下文档：​\n\n核心概念：了解 “社交互动” 服务的基本概念和功能逻辑。​\n..."
+  },
+  {
+    "id": "document_unreal_leaderboard",
+    "url": "https://developer-cn.picoxr.com/document/unreal/leaderboard",
+    "title": "排行榜-概述",
+    "category": "Unreal SDK",
+    "summary": "排行榜-概述\n\n\nPICO Unreal Integraion SDK 提供应用内排行榜的相关能力。该能力可多维度展示用户游戏排名，实现玩家间趣味性竞争，从而提升玩家活跃度。本文档介绍 PICO SDK 排行榜服务的应用场景、主要功能和相关概念。​\n\n应用场景​\n\n排行榜有以下多个应用场景：​\n\n竞技对抗：玩家可以通过排行榜查看竞争排名，激发竞争心态。​\n\n\n社交互动：玩家可以在排行榜中查看自己在好友或全球范围内的排名，与其他玩家交流切磋，组队合作。​\n\n\n数据分析：你可以通过排行榜获取玩家游戏数据并分析，了解玩家行为模式和趋势，从而获得游戏与应用优化和改进的方向。​\n\n\n主要功能​\n\nPIC..."
+  },
+  {
+    "id": "document_unreal_leaderboard-achievement-demo",
+    "url": "https://developer-cn.picoxr.com/document/unreal/leaderboard-achievement-demo",
+    "title": "空中霸主",
+    "category": "Unreal SDK",
+    "summary": "空中霸主\n\n\n空中霸主（Aerial Dominion）是接入 PICO 排行榜和成就服务的单人 VR 游戏 Demo。本文档提供该 Demo 介绍，带你快速了解应用接入排行榜服务、成就服务、“帐号&好友” 服务的实际效果，并提供 Demo 实现的具体步骤和代码说明。​\n\n预览视频​\n\n你可以通过以下视频快速了解该 Demo 的主要功能。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    \n    \n  \n\n  \n..."
+  },
+  {
+    "id": "document_unreal_leaderboards-api-list",
+    "url": "https://developer-cn.picoxr.com/document/unreal/leaderboards-api-list",
+    "title": "排行榜-接口列表",
+    "category": "Unreal SDK",
+    "summary": "排行榜-接口列表\n\n\n本文罗列 “排行榜” 服务涉及的接口，包括客户端接口和服务端接口，并提供功能说明。若想了解各个接口的入参和返回说明，请阅读 API 参考。​\n\n客户端接口​\n\nPICO SDK 的排行榜服务提供了 PICO 框架和 UE 框架两套客户端接口。其中，PICO 框架接口封装在 FPicoLeaderboardsInterface 类中，UE 框架封装在 FOnlineLeaderboardPico 类中。下文列出 PICO 框架和 UE 框架下排行榜服务模块下的所有接口。要了解更多关于 PICO 框架和 UE 框架信息，参考注意事项。​\n\nPICO 框架接口​\n\n推荐你使用 ..."
+  },
+  {
+    "id": "document_unreal_leaderboards-parameter-details",
+    "url": "https://developer-cn.picoxr.com/document/unreal/leaderboards-parameter-details",
+    "title": "排行榜-参数详解",
+    "category": "Unreal SDK",
+    "summary": "排行榜-参数详解\n\n\n本文档介绍使用 PICO 框架接口获取排行榜条目数据时传入参数的含义，以及参数的不同枚举组合所返回的不同结果。​\n\n基础含义​\n\n以下为参数 filter 、startAt 、pageSize 和 pageIdx 的含义说明。 ​\n\n参数​\n\n\n说明​\n\n\n枚举值​\n\n\n相关接口​\n\n\nfilter​\n\n\n用于定义筛选条件，限定返回结果的范围。​\n\n​\n\n\nNone：不进行筛选，返回所有条目。 ​\n\n\nFriends：返回当前用户及其好友的条目。 ​\n\n\nUserIds & Unknown：无效类型，不返回条目，无需使用。 ​\n\n\nGetEntries​\n\n\nstartA..."
+  },
+  {
+    "id": "document_unreal_leaderboards-platform-service-setups",
+    "url": "https://developer-cn.picoxr.com/document/unreal/leaderboards-platform-service-setups",
+    "title": "排行榜-平台接入",
+    "category": "Unreal SDK",
+    "summary": "排行榜-平台接入\n\n\n使用 “排行榜” 服务前，你需要在 PICO 开发者平台上为你的应用创建一个或多个排行榜，并根据实际需求配置排行榜参数字段。​\n\n前提条件 ​\n\n创建排行榜前，你需要先为 UE 项目配置平台服务。参考配置平台服务。​\n\n创建排行榜​\n\n你可以在 PICO 开发者平台上为应用创建一个或多个排行榜，并根据实际需求配置排行榜参数。步骤如下： ​\n\n1.登录 PICO 开发者平台。​\n\n\n2.从左侧导航栏中，选择 我的应用。​\n\n\n3.在 我的应用 页面上，点击目标应用卡片，进入其 概览 页。​\n\n\n提示​\n\n确保你选择应用的 APP ID 与你在 UE 编辑器上为你应用项目设置..."
+  },
+  {
+    "id": "document_unreal_leaderboards-use-cases",
+    "url": "https://developer-cn.picoxr.com/document/unreal/leaderboards-use-cases",
+    "title": "排行榜-场景教学",
+    "category": "Unreal SDK",
+    "summary": "排行榜-场景教学\n\n\n本文档介绍 PICO Unreal Integration SDK 提供的排行榜服务中具体的场景及其代码示例。你可根据场景需求，参考代码示例和 API 参考，在你的应用中开发更多丰富的场景。​\n\n使用 PICO 框架接口​\n\nPICO SDK 的排行榜服务提供了 PICO 框架和 UE 框架两套接口，在使用排行榜服务开发新应用时，建议你使用功能更完善的 PICO 框架。以下为使用 PICO 框架的排行榜接口代码示例。更多信息参考UE 框架与 PICO 框架说明。​\n\n获取排行榜信息​\n\n你可以调用 Get() 接口获取排行榜的 API Name、显示名称、排序方式、数据统..."
+  },
+  {
+    "id": "document_unreal_matchmaking",
+    "url": "https://developer-cn.picoxr.com/document/unreal/matchmaking",
+    "title": "房间&匹配",
+    "category": "Unreal SDK",
+    "summary": "房间&匹配\n\n\n房间&匹配模块提供了联网游戏、在线匹配、房间管理、房间内用户互动等能力，主要包括房间功能、匹配功能、和消息收发功能。​\n\n应用场景​\n\n房间&匹配模块主要有以下应用场景：​\n\n实时对战​\n\n\n玩家匹配后，可加入同一房间，进行实时游戏对战。​\n\n\n实时交流​\n\n\n支持消息收发功能。同一房间内玩家可互相发送和接收消息，进行实时交流。​\n\n\n基本概念​\n\n概念​\n\n\n说明​\n\n\n匹配池​\n\n\n由开发者创建，用于匹配玩家。开发者可为匹配池配置匹配条件，使匹配结果更符合预期。​\n\n\n房间​\n\n\n支持由玩家或系统创建。匹配上的玩家将加入同一房间进行游戏。​\n\n\n功能说明​\n\n房间​\n\nPI..."
+  },
+  {
+    "id": "document_unreal_metrics-hud",
+    "url": "https://developer-cn.picoxr.com/document/unreal/metrics-hud",
+    "title": "头戴端性能监测工具 (Metrics HUD)",
+    "category": "Unreal SDK",
+    "summary": "头戴端性能监测工具 (Metrics HUD)\n\n\n你可以使用性能监控工具（Metrics HUD）来实时追踪运行中应用的性能数据。​\n\n环境要求​\n\n设备的系统版本为 5.4.0 及以上。​\n\n准备工作​\n\n1.在进行调试前，你需要为 PICO 设备开启开发者模式，让 PC 可以在 PICO 设备中读取/写入数据。​\n\n\n2.在 PICO 设备中，选择 设置 > 通用，找到 软件版本号。​\n\n\n3.光标对准 软件版本号 连击多次，直到左侧导航栏最下方出现 开发者。​\n\n\n4.点击 开发者，右上角出现 USB 调试开关。​\n\n\n5.打开 USB 调试开关。​\n\n\n启用 Metrics HUD​..."
+  },
+  {
+    "id": "document_unreal_monitor-performance-metrics",
+    "url": "https://developer-cn.picoxr.com/document/unreal/monitor-performance-metrics",
+    "title": "监测设备性能",
+    "category": "Unreal SDK",
+    "summary": "监测设备性能\n\n\nPDC 工具支持在 PC 端实时监测设备的性能指标。你可以选择需监测的指标，为指标配置阈值预警规则。其中，阈值预警是 PDC 工具提供的指标数据异常提示机制。为指标配置阈值预警规则后，当该指标满足预警规则时，阈值预警 面板处将显示该指标、报警次数、对应的预警规则。本文档介绍如何检测设备的性能。​\n\n前提条件​\n\n你已经安装了 PDC 工具并连接到你的 PICO 设备。详细步骤可参考安装 PDC 并连接设备。​\n\n具体步骤 ​\n\n打开 PDC 工具，参考以下步骤完成对设备的监测。​\n\n第一步：启用需监测指标 ​\n\n选择需在 性能监测 面板上展示的指标。​\n\n1.在左侧导航栏处，..."
+  },
+  {
+    "id": "document_unreal_package-and-install",
+    "url": "https://developer-cn.picoxr.com/document/unreal/package-and-install",
+    "title": "打包与安装",
+    "category": "Unreal SDK",
+    "summary": "打包与安装\n\n\n在 UE 项目上完成 PICO 应用的项目开发后，你可以将其打包为 APK 文件并安装到 PICO 设备上运行和调试。本文档介绍如何打包和安装 UE 项目到 PICO 设备。要了解更多 UE 项目打包知识，参考 UE 官方文档打包Android项目。​\n\n前提条件​\n\n在打包项目前，你需要确保已配置好安卓的开发环境。详情参考准备安卓开发环境。​\n\n打包 UE 项目​\n\n如果你想要打包项目后将应用上传到 PICO 商店，你需要了解文件的大小限制：应用的 APK 包不可超过 2GB，单个 OBB 文件不可超过 4GB。参考以下步骤打包 UE 项目并安装。​\n\n在 UE5 中打包\n在..."
+  },
+  {
+    "id": "document_unreal_pdc-tool",
+    "url": "https://developer-cn.picoxr.com/document/unreal/pdc-tool",
+    "title": "PICO 开发者中心概览",
+    "category": "Unreal SDK",
+    "summary": "PICO 开发者中心概览\n\n\n提示\n若你使用的是 PICO Unity Integration SDK，请阅读此文档。​\n\n\nPICO 开发者中心（PICO Developer Center，下文简称 PDC 工具）是集成 ADB 指令调试工具、实时预览工具等核心工具的开发者服务平台。你可以通过 PDC 工具快速管理、开发、调试你的应用。​\n\n环境要求​\n\n操作系统：Windows 10 20H2 及以上、macOS Intel、macOS Apple Silicon​\n\n\nCPU：Intel Core i5-4590 / AMD Fx8350 及以上​\n\n\nRAM：8GB 及以上​\n\n\n显卡..."
+  },
+  {
+    "id": "document_unreal_preview-app-scenes",
+    "url": "https://developer-cn.picoxr.com/document/unreal/preview-app-scenes",
+    "title": "实时预览场景",
+    "category": "Unreal SDK",
+    "summary": "实时预览场景\n\n\n基于串流能力，你可以通过 PDC 工具在头戴上实时预览应用内场景。​\n\n支持预览的内容​\n\n虚拟场景​\n\n\n手势追踪​\n\n\n支持的操作系统​\n\n仅 Windows。​\n\n注意事项​\n\n使用 “PICO 互联” APP 会导致 PDC 串流服务异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” APP。​\n\n\n同时使用 PDC 工具和 “PICO 互联” 软件会导致 PDC 工具运行异常。因此，使用 PDC 工具前，请确保 PC 端和头戴端都已退出 “PICO 互联” 软件。​\n\n\n提示\nPICO 4 Ultra 或 Project Swan..."
+  },
+  {
+    "id": "document_unreal_push-url-to-pico-device",
+    "url": "https://developer-cn.picoxr.com/document/unreal/push-url-to-pico-device",
+    "title": "推送 URL 到 PICO 设备",
+    "category": "Unreal SDK",
+    "summary": "推送 URL 到 PICO 设备\n\n\nPDC 提供一系列快捷工具。在快捷工具卡片中，你可以推送指定 URL 到 PICO 设备，该 URL 将在设备中的 PICO 浏览器应用内打开。本文档介绍使用 PDC 推送 URL 的具体步骤。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27546%27%20height=%27310%27/%3e)\n\n\n前提条件​\n\n你已经安装了 PDC 工具并连接到你的 PICO 设备。详细步骤可参考安装 ..."
+  },
+  {
+    "id": "document_unreal_seethrough",
+    "url": "https://developer-cn.picoxr.com/document/unreal/seethrough",
+    "title": "视频透视",
+    "category": "Unreal SDK",
+    "summary": "视频透视\n\n\n视频透视（Video Seethrough, VST）技术可以打破 VR 头显提供的全封闭式虚拟环境。该技术可通过头显上的摄像机实时采集周围环境的视图，然后通过图像处理算法将真实场景画面呈现在头显屏幕上，给用户一种可以直接通过头显屏幕浏览现实场景的感觉。最终，透视画面可以与应用内的虚拟场景融合，呈现混合现实效果。​\n\n透视画面由 PICO 系统直接处理并上屏展示，应用程序无法获取用户的任何物理环境信息。​\n\n\n![](data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271...."
+  },
+  {
+    "id": "document_unreal_set-up-development-environment",
+    "url": "https://developer-cn.picoxr.com/document/unreal/set-up-development-environment",
+    "title": "准备开发环境",
+    "category": "Unreal SDK",
+    "summary": "准备开发环境\n\n\nPICO Unreal Integration SDK 支持基于虚幻引擎开发运行在 PICO 设备上的 XR 应用。本文档介绍置开发环境的具体步骤。​\n\n准备软硬件​\n\n你需要按照开发 PICO 应用的硬件和软件规格要求准备开发环境。​\n\n准备安卓开发环境​\n\nPICO VR 一体机基于安卓系统，你需要将项目打包成 APK 文件，再安装到一体机中进行测试。为了确保你能在虚幻引擎中成功打包 APK 文件，请参考 UE 官方文档 Android 开发要求和设置 Android SDK 和 NDK 配置。以下为示例步骤。​\n\n安装 Android Studio ​\n\n根据 UE 官..."
+  },
+  {
+    "id": "document_unreal_social-interaction-api-list",
+    "url": "https://developer-cn.picoxr.com/document/unreal/social-interaction-api-list",
+    "title": "社交互动-接口列表",
+    "category": "Unreal SDK",
+    "summary": "社交互动-接口列表\n\n\n本文罗列 “社交互动” 服务涉及的主要接口，并提供接口功能说明。若想了解各个接口的入参和返回说明，请阅读 API 参考。​\n\n好友互动​\n\n接口​\n\n\n功能​\n\n\n备注​\n\n\nPresenceSet​\n\n\n设置用户的所有 Presence 信息，包括 Destination、可加入状态、Lobby Session ID、Match Session ID 和额外信息。​\n\n\n-​\n\n\nPresenceSetDestination​\n\n\n设置用户的 Destination。​\n\n\n-​\n\n\nPresenceSetIsJoinable​\n\n\n设置用户的可加入状态。​\n\n\n-​..."
+  },
+  {
+    "id": "document_unreal_social-interaction-demo",
+    "url": "https://developer-cn.picoxr.com/document/unreal/social-interaction-demo",
+    "title": "太空竞技场",
+    "category": "Unreal SDK",
+    "summary": "太空竞技场\n\n\n太空竞技场是展示玩家在 VR 世界中进行社交互动的 Demo，带你快速体验 PICO SDK 提供的“账号&好友” 服务、“社交互动”服务和“房间&匹配”服务。具体而言，玩家可以在 Demo 中体验创建房间、邀请他人进入房间、加入他人房间、在房间内发起好友申请等功能。​\n\n预览视频​\n\n你可以通过以下视频快速了解该 Demo 的主要功能。​\n\n\n    \n    \n    \n    \n      \n       \n       \n      \n\n    \n      \n  \n\n    \n      \n  \n重播\n    \n    \n      \n      \n    \n    ..."
+  },
+  {
+    "id": "document_unreal_social-interaction-key-concepts",
+    "url": "https://developer-cn.picoxr.com/document/unreal/social-interaction-key-concepts",
+    "title": "社交互动-核心概念",
+    "category": "Unreal SDK",
+    "summary": "社交互动-核心概念\n\n\n本文档介绍 “社交互动” 功能中涉及的核心概念及其在 PICO SDK 中的实现逻辑，如 Destination、Presence、Deeplink 等。​\n\nDestination​\n\n在真实世界中，人们的社交活动通常需要一个具体的聚会场所，例如餐馆、音乐厅等。在 VR 应用里，这种聚会场所被称为 Destination，即跳转目的地。更具象地说，Destination 可以是游戏大厅、游戏关卡、房间等地点。用户可以向好友展示和分享自己的 Destination，并邀请对方加入。​\n\n你可在 PICO 开发者平台中为应用创建多个 Destination，并为 Dest..."
+  },
+  {
+    "id": "document_unreal_social-interaction-platform-service-setups",
+    "url": "https://developer-cn.picoxr.com/document/unreal/social-interaction-platform-service-setups",
+    "title": "社交互动-平台接入",
+    "category": "Unreal SDK",
+    "summary": "社交互动-平台接入\n\n\n使用 “社交互动” 服务前，你需要在 PICO 开发者平台完成平台接入，具体包括创建 Destination 和上传应用包。本文档主要介绍如何创建 Destination。​\n\n前提条件​\n\n创建 Destination 前，你需要先为 UE 项目配置平台服务。参考配置平台服务。​\n\n创建 Destination​\n\n在真实世界中，人们的社交活动通常需要一个具体的聚会场所，例如餐馆、音乐厅等。在 VR 应用里，这种聚会场所被称为 Destination，即跳转目的地。更具象地说，Destination 可以是游戏大厅、游戏关卡、房间等地点。用户可以向好友展示和分享自己的..."
+  },
+  {
+    "id": "document_unreal_social-interaction-use-cases",
+    "url": "https://developer-cn.picoxr.com/document/unreal/social-interaction-use-cases",
+    "title": "社交互动-场景教学",
+    "category": "Unreal SDK",
+    "summary": "社交互动-场景教学\n\n\n本文档介绍 PICO 提供的社交互动服务中具体的场景及其代码示例。你可以根据你的场景需求，参考代码示例和 API 文档，在你的应用中开发更多丰富的场景。​\n\n设置/清空 Presence 信息​\n\nPresence 用来描述玩家的位置和状态信息。玩家的 Presence 可显示在好友列表中，他的好友可以快速定位该玩家。若玩家的 Presence 数据超过 4 个小时未设置或更新，该玩家的 Presence 状态将失效。​\n\n当玩家进入某个 Destination 或者开启一局游戏时，调用 PresenceSet 接口设置所有的 Presence 信息，代码示例如下：​\n..."
+  },
+  {
+    "id": "document_unreal_spatial-audio",
+    "url": "https://developer-cn.picoxr.com/document/unreal/spatial-audio",
+    "title": "空间音频",
+    "category": "Unreal SDK",
+    "summary": "空间音频\n\n\n本文档介绍如何在虚幻引擎中使用 PicoSpatialAudio 插件，即 PICO 空间音频渲染器（Spatial Audio Renderer）。该渲染器提供一系列空间音频功能，如：点声源空间化、声源体积模拟、环境声学模拟等。你可以将该插件无缝集成到 PICO 应用的开发流程中，实现声音与虚拟环境的交互，创造具有沉浸感的听觉体验。 ​\n\n体验 Demo​\n\nPICO 提供空间音频 PICOSpatialAudioDev Demo。你可基于虚幻引擎 4.27 在编辑器中打开 Demo，进行直观的空间音频效果体验。​\n\nPicoSpatialAudioDev 包含若干个测试场景。..."
+  },
+  {
+    "id": "document_unreal_splash-screen",
+    "url": "https://developer-cn.picoxr.com/document/unreal/splash-screen",
+    "title": "应用内过渡画面",
+    "category": "Unreal SDK",
+    "summary": "应用内过渡画面\n\n\n在应用启动并加载完成后，你可以自定义应用内过渡画面（Game Splash Screen）在切换关卡使用，用于突出应用或公司品牌效果或掩饰过渡，提升用户体验。该应用内过渡画面本质上为 Quad 类型的 VR 合成层。​\n\n本文档介绍如何在 UE 引擎编辑器或在蓝图中添加应用内过渡画面。你也可观看此视频了解如何设置自定义应用内启动画面。​\n\n启用功能​\n\n你可以参考以下步骤添加应用内过渡画面。​\n\n在 UE 编辑器中添加​\n\n1.在 UE 编辑器中打开项目。​\n\n\n2.在上方工具栏，点击 编辑（Edit） > 项目设置（Project Settings） > 插件（Plugi..."
+  },
+  {
+    "id": "document_unreal_subscription",
+    "url": "https://developer-cn.picoxr.com/document/unreal/subscription",
+    "title": "订阅",
+    "category": "Unreal SDK",
+    "summary": "订阅\n\n\n提示\n对于中国大陆地区，若应用类型为“游戏”且未取得版号，则无法在应用中使用 IAP 服务。非中国大陆地区可正常使用。​\n\n\n订阅（Subscription）是一种周期性支付的机制，可让用户购买应用中的付费内容。PICO 提供的订阅服务为“自动续订类订阅 (Auto-Renewable Subscription)”。开发者接入订阅服务后，自动履约与扣款的过程将由 PICO 系统完成。​\n\n订阅服务是 IAP 服务的一部分，当前 IAP 服务已支持创建“消耗类”、“非消耗类”和“订阅类” Add-on。订阅类 Add-on 拥有有效期，例如月度 VIP 会员，购买了订阅类 Add-On..."
+  },
+  {
+    "id": "document_unreal_test-and-build",
+    "url": "https://developer-cn.picoxr.com/document/unreal/test-and-build",
+    "title": "调试与预览",
+    "category": "Unreal SDK",
+    "summary": "调试与预览\n\n\n在搭建 XR 场景文档中，你已经构建了一个简单的场景。接下来你可以通过 PICO 提供的 PDC 工具来查看场景搭建效果，方便调试。你也可以将项目打包成为 APK 文件，传输到 PICO 设备中实机运行。​\n\n开启开发者模式​\n\n在进行调试前，你需要为 PICO 设备开启开发者模式，让你的电脑可以在 PICO VR 一体机中读取/写入数据。步骤如下：​\n\n1.开启 PICO VR 一体机。​\n\n\n2.前往 设置 > 通用 > 关于本机。​\n\n\n3.光标移至 软件版本号 并连续点击多次，直到左侧导航栏下方出现 开发者 选项。​\n\n\n![](data:image/svg+xml,%..."
+  }
+]
