@@ -1,6 +1,88 @@
 # Pico XR 开发文档 MCP 知识库服务器
 
-> 将 PICO XR 官方开发文档整合成 FastMCP 知识库，供 AI 助手（WorkBuddy / Claude Desktop）查询使用
+## 先看这里：普通用户怎么启动
+
+如果你只是想把这个 MCP 加到 Claude Code / Claude Desktop / 其他支持 MCP 的工具里，**只需要用一个文件**：
+
+```text
+dist\pico-xr-docs-mcp.exe
+```
+
+不要双击它来判断是否成功。这个程序默认是 **stdio MCP**，就是给 Claude 这类客户端自动拉起用的；你手动双击看到黑窗口、一闪而过、或者像卡住一样，通常不是坏了。
+
+### 用法 1：Claude Code 添加 stdio MCP（推荐）
+
+在 Claude Code 里运行：
+
+```bash
+claude mcp add pico-xr-docs -- "G:\\Ai_Agent\\pico-mcp-server\\dist\\pico-xr-docs-mcp.exe"
+```
+
+如果你把项目放到了别的位置，只改 exe 路径即可。
+
+添加后重启 Claude Code，或在 Claude Code 里运行：
+
+```bash
+claude mcp list
+```
+
+看到 `pico-xr-docs` 就说明配置已写入。
+
+Claude Desktop 或其他 MCP 客户端可使用同样的 stdio 配置：
+
+```json
+{
+  "mcpServers": {
+    "pico-xr-docs": {
+      "command": "G:\\Ai_Agent\\pico-mcp-server\\dist\\pico-xr-docs-mcp.exe",
+      "args": []
+    }
+  }
+}
+```
+
+如果你把项目放到了别的位置，只改 `command` 这一行路径即可。
+
+### 用法 2：Claude Code 添加 HTTP MCP
+
+如果你的客户端要填 HTTP 地址，双击根目录的：
+
+```text
+start.bat
+```
+
+它会启动本地 HTTP 服务，然后在 Claude Code 里运行：
+
+```bash
+claude mcp add --transport http pico-xr-docs http://127.0.0.1:8000/mcp
+```
+
+如果你的客户端是界面配置，就填这个地址：
+
+```text
+http://127.0.0.1:8000/mcp
+```
+
+这个窗口要保持开着；关掉窗口，HTTP MCP 就停了。
+
+### 哪些文件不用管
+
+| 文件 | 普通用户要不要点 |
+|---|---|
+| `dist\pico-xr-docs-mcp.exe` | stdio 配置用它，不需要双击 |
+| `start.bat` | 只在你要 HTTP 模式时双击 |
+| `setup.bat` | 不用管，源码开发/重新爬文档才需要 |
+| `start_mcp_windows.bat` | 不用管，源码运行才需要 |
+| `build_exe_windows.bat` | 不用管，维护者重新打包才需要 |
+| `crawl_docs*.py` | 不用管，维护者更新知识库才需要 |
+
+---
+
+> 将 PICO XR 官方开发文档整合成 FastMCP 知识库，供 AI 助手（WorkBuddy / Claude Desktop / Claude Code）查询使用
+
+## 维护者说明
+
+下面内容给需要重新爬取、源码运行或重新打包的人看；普通用户只看上面的“先看这里”即可。
 
 ## 当前项目状态
 
